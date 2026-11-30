@@ -1,0 +1,35 @@
+go: downloading github.com/gin-gonic/gin v1.12.0
+go: downloading gorm.io/gorm v1.31.2
+go: downloading gorm.io/driver/postgres v1.6.3
+go: downloading github.com/jackc/pgx/v5 v5.10.0
+go: downloading github.com/jinzhu/now v1.1.5
+go: downloading github.com/gin-contrib/sse v1.1.0
+go: downloading github.com/mattn/go-isatty v0.0.20
+go: downloading github.com/quic-go/quic-go v0.59.0
+go: downloading golang.org/x/net v0.56.0
+go: downloading github.com/jinzhu/inflection v1.0.0
+go: downloading golang.org/x/text v0.38.0
+go: downloading github.com/go-playground/validator/v10 v10.30.1
+go: downloading github.com/goccy/go-yaml v1.19.2
+go: downloading github.com/pelletier/go-toml/v2 v2.2.4
+go: downloading github.com/ugorji/go/codec v1.3.1
+go: downloading go.mongodb.org/mongo-driver/v2 v2.5.0
+go: downloading google.golang.org/protobuf v1.36.11
+go: downloading golang.org/x/sys v0.50.0
+go: downloading github.com/jackc/pgpassfile v1.0.0
+go: downloading github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761
+go: downloading github.com/quic-go/qpack v0.6.0
+go: downloading github.com/gabriel-vasile/mimetype v1.4.12
+go: downloading github.com/go-playground/universal-translator v0.18.1
+go: downloading github.com/leodido/go-urn v1.4.0
+go: downloading golang.org/x/crypto v0.53.0
+go: downloading github.com/jackc/puddle/v2 v2.2.2
+go: downloading github.com/go-playground/locales v0.14.1
+go: downloading golang.org/x/sync v0.21.0
+# ecommerce.local/base/internal/config [ecommerce.local/base/internal/config.test]
+internal/config/config_test.go:50:25: c.TrustedProxies undefined (type Config has no field or method TrustedProxies)
+FAIL	ecommerce.local/base/internal/config [build failed]
+# ecommerce.local/base/internal/httpserver [ecommerce.local/base/internal/httpserver.test]
+internal/httpserver/server_test.go:22:52: unknown field TrustedProxies in struct literal of type config.Config
+FAIL	ecommerce.local/base/internal/httpserver [build failed]
+FAIL

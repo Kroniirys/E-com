@@ -1,0 +1,11 @@
+{
+  "base_revision": "7db008c5dbaf5d5981736b28c066dcfb7f3db68f",
+  "branch": "feat/phase-06-verification-handover",
+  "state": "uncommitted Phase06 working tree",
+  "cpu_logical": 8,
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "memory": "MemTotal:       24341540 kB",
+  "go": "go version go1.27.4 linux/amd64",
+  "node": "v24.22.3",
+  "chrome": "Google Chrome 157.0.8103.78"
+}

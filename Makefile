@@ -10,7 +10,7 @@ up:
 down:
 	docker compose down
 
-build run worker migrate-up seed test reset-test format test-integration:
+build run worker migrate-up seed test reset-test format test-integration test-helper:
 	$(MAKE) -C was GO="$(GO)" $@
 
 was-check:
@@ -34,10 +34,10 @@ frontend-check: viewer-check
 check: was-check viewer-check
 
 test-db-up:
-	docker compose --env-file .env.example --profile test up -d --wait postgres-test
+	RABBITMQ_PASSWORD=unused_test_profile_only docker compose --env-file .env.example --profile test up -d --wait postgres-test
 
 test-db-down:
-	docker compose --env-file .env.example --profile test stop postgres-test
+	RABBITMQ_PASSWORD=unused_test_profile_only docker compose --env-file .env.example --profile test stop postgres-test
 
 test-e2e: build
 	$(MAKE) -C was GO="$(GO)" test-helper

@@ -1,0 +1,1 @@
+{"forced_api_restart": "PASS", "exact_response_replay": "PASS", "order_count": 1, "stock_deductions": 1, "cart_empty": true, "order_id": "65cd3c7e-4b20-42d6-a10f-a56dd8785ee7"}

@@ -1,0 +1,10 @@
+Measured login-1
+Measured catalog-cold-50
+Measured catalog-warm-50
+Measured catalog-cold-100
+Measured catalog-warm-100
+Measured checkout-50
+Measured checkout-100
+Measured mixed-50
+Measured mixed-100
+Post-load invariants: PASS

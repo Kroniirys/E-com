@@ -1,14 +1,14 @@
 name: ecommerce-base
 
 x-backend: &backend
-  image: ecommerce-base-api:phase05
+  image: ecommerce-base-api:phase06
   build:
     context: ./was
     dockerfile: Dockerfile
   environment: &app-environment
     APP_ENV: development
     HTTP_ADDR: :8080
-    APP_VERSION: phase05
+    APP_VERSION: phase06
     GIN_MODE: release
     RABBITMQ_URL: amqp://ecom:${RABBITMQ_PASSWORD:?Generate broker password in .env}@rabbitmq:5672/
     BROKER_PREFIX: ${BROKER_PREFIX:-ecommerce}
@@ -68,6 +68,10 @@ services:
 
   app:
     <<: *backend
+    environment:
+      <<: *app-environment
+      TRUSTED_PROXIES: ${FRONTEND_PROXY_IP:-172.30.60.10}/32
+    networks: [default, viewer-proxy]
     ports:
       - 127.0.0.1:${API_PORT:-8080}:8080
     depends_on:
@@ -80,6 +84,9 @@ services:
       retries: 10
 
   frontend:
+    networks:
+      viewer-proxy:
+        ipv4_address: ${FRONTEND_PROXY_IP:-172.30.60.10}
     build:
       context: .
       dockerfile: viewer/Dockerfile
@@ -161,3 +168,9 @@ volumes:
   postgres-data:
   redis-data:
   rabbitmq-data:
+
+networks:
+  viewer-proxy:
+    ipam:
+      config:
+        - subnet: ${VIEWER_PROXY_SUBNET:-172.30.60.0/24}

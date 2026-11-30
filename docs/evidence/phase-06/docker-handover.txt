@@ -1,0 +1,1 @@
+{"nginx_distinct_client_quota_and_spoof_header_overwrite": "PASS", "security_headers": "PASS", "viewer_does_not_proxy_metrics": "PASS", "seed_twice_preserves_all_rows": "PASS", "backup_restore_all_table_counts_and_content_hashes": "PASS", "restored_database_application_readiness": "PASS"}

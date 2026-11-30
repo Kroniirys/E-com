@@ -3,10 +3,10 @@ title: "E-commerce Base — Plan tổng theo phase"
 artifact: implementation-plan
 role: fullstack
 status: draft
-version: 1.8
+version: 1.9
 owner: "datnguyen <dat01687241584@gmail.com>"
 approvers: []
-last_updated: 2026-11-26
+last_updated: 2026-11-30
 ---
 
 # E-commerce Base — Plan tổng theo phase
@@ -155,9 +155,9 @@ Thứ tự: chốt nghiệp vụ → thiết kế và nền tảng → tài kho�
 - Chốt chính sách auth/rate limit, cache, retry, môi trường test và fixture bằng cấu hình có kiểm thử; không bịa cam kết hiệu năng khi chưa đo.
 - Ghi owner thật khi có thông tin Git; không suy từ tên tài khoản máy.
 
-## 8. Trạng thái thực hiện (2026-11-26)
+## 8. Trạng thái thực hiện (2026-11-30)
 
-Phase01–05 đã hoàn thành mã nguồn và kiểm chứng. Phase05 đã bổ sung kiểm Docker thật trên stack riêng, thay trạng thái tạm hoãn trước đó. Phase06 chưa bắt đầu. Xem [progress](../docs/PROGRESS.md), [review độc lập](../docs/review-phase-01.md) và [hướng dẫn chạy](../README.md). Không có ước lượng thời gian được bổ sung.
+Phase01–06 đã hoàn thành triển khai và kiểm chứng Base trên môi trường local cô lập. Phase06 bổ sung nghiệm thu tổng hợp, security/dependency fixes, benchmark50/100VU và backup/restore. Không suy ra chứng nhận production hoặc SLO từ kết quả local. Xem [báo cáo kiểm thử](../docs/testing-report.md) và [bàn giao](../docs/handover.md). Xem [progress](../docs/PROGRESS.md), [review độc lập](../docs/review-phase-01.md) và [hướng dẫn chạy](../README.md). Không có ước lượng thời gian được bổ sung.
 
 ## 9. Quy ước cấu trúc mã nguồn
 

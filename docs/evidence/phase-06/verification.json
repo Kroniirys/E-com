@@ -1,0 +1,17 @@
+{
+  "go_unit_race": 21,
+  "integration": 42,
+  "native_e2e_distinct_specs": 5,
+  "native_notification_recheck": 1,
+  "docker_browser": 1,
+  "viewer_unit": 13,
+  "scope_setup_unit": 4,
+  "docker_fault_checks": 9,
+  "docker_handover_checks": 6,
+  "benchmark_cases": 9,
+  "schema_version": 5,
+  "application_tables": 27,
+  "tables_in_backup_including_migration_state": 28,
+  "api_operations": 67,
+  "status": "PASS_WITH_DOCUMENTED_LIMITS"
+}

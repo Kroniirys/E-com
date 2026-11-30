@@ -1,0 +1,6 @@
+{
+  "users": 203,
+  "products": 25,
+  "orders": 16944,
+  "outbox_events": 33939
+}

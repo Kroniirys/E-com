@@ -1,0 +1,9 @@
+test_local_setup_randomizes_database_password_consistently (test_verification_scope.VerificationScopeTest.test_local_setup_randomizes_database_password_consistently) ... ok
+test_private_setup_never_overwrites_existing_file (test_verification_scope.VerificationScopeTest.test_private_setup_never_overwrites_existing_file) ... ok
+test_rejects_other_database_host_port_and_schema (test_verification_scope.VerificationScopeTest.test_rejects_other_database_host_port_and_schema) ... ok
+test_restore_with_and_without_query (test_verification_scope.VerificationScopeTest.test_restore_with_and_without_query) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.118s
+
+OK

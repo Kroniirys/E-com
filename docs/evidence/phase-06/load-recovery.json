@@ -1,0 +1,35 @@
+{
+  "observed_drain_seconds": 64.20082357199999,
+  "queues_after_drain": [
+    {
+      "name": "ecom_phase06_verify.catalog.v1",
+      "messages_ready": 0,
+      "messages_unacknowledged": 0
+    },
+    {
+      "name": "ecom_phase06_verify.catalog.v1.dlq",
+      "messages_ready": 0,
+      "messages_unacknowledged": 0
+    },
+    {
+      "name": "ecom_phase06_verify.catalog.v1.retry",
+      "messages_ready": 0,
+      "messages_unacknowledged": 0
+    },
+    {
+      "name": "ecom_phase06_verify.notifications.v1",
+      "messages_ready": 0,
+      "messages_unacknowledged": 0
+    },
+    {
+      "name": "ecom_phase06_verify.notifications.v1.dlq",
+      "messages_ready": 0,
+      "messages_unacknowledged": 0
+    },
+    {
+      "name": "ecom_phase06_verify.notifications.v1.retry",
+      "messages_ready": 0,
+      "messages_unacknowledged": 0
+    }
+  ]
+}

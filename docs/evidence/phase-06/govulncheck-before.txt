@@ -1,0 +1,103 @@
+=== Symbol Results ===
+
+Vulnerability #1: GO-2026-6629
+    Panic parsing crafted input in x/text/secure/precis in golang.org/x/text
+  More info: https://pkg.go.dev/vuln/GO-2026-6629
+  Module: golang.org/x/text
+    Found in: golang.org/x/text@v0.38.0
+    Fixed in: golang.org/x/text@v0.41.0
+    Example traces found:
+      #1: internal/database/database.go:51:28: database.CheckReady calls sql.DB.PingContext, which eventually calls precis.Profile.String
+
+Vulnerability #2: GO-2026-6617
+    HTTP/2 server crash due to HPACK encoder race in net/http
+  More info: https://pkg.go.dev/vuln/GO-2026-6617
+  Module: golang.org/x/net
+    Found in: golang.org/x/net@v0.56.0
+    Fixed in: golang.org/x/net@v0.60.0
+    Example traces found:
+      #1: cmd/loadfixture/main.go:35:15: loadfixture.main calls fmt.Fprintln, which eventually calls http2.FrameType.String
+      #2: cmd/healthcheck/main.go:15:29: healthcheck.main calls http.Client.Get, which eventually calls http2.Transport.RoundTrip
+
+Vulnerability #3: GO-2026-6612
+    Double flow control refund on HTTP/2 server streams in net/http
+  More info: https://pkg.go.dev/vuln/GO-2026-6612
+  Module: golang.org/x/net
+    Found in: golang.org/x/net@v0.56.0
+    Fixed in: golang.org/x/net@v0.60.0
+    Example traces found:
+      #1: cmd/loadfixture/main.go:35:15: loadfixture.main calls fmt.Fprintln, which eventually calls http2.FrameType.String
+      #2: cmd/healthcheck/main.go:15:29: healthcheck.main calls http.Client.Get, which eventually calls http2.Transport.RoundTrip
+
+Vulnerability #4: GO-2026-6611
+    Excessive CPU consumption from repeated initial window changes in net/http
+  More info: https://pkg.go.dev/vuln/GO-2026-6611
+  Module: golang.org/x/net
+    Found in: golang.org/x/net@v0.56.0
+    Fixed in: golang.org/x/net@v0.60.0
+    Example traces found:
+      #1: cmd/loadfixture/main.go:35:15: loadfixture.main calls fmt.Fprintln, which eventually calls http2.FrameType.String
+      #2: cmd/healthcheck/main.go:15:29: healthcheck.main calls http.Client.Get, which eventually calls http2.Transport.RoundTrip
+
+Vulnerability #5: GO-2026-6610
+    HTTP/2 transport accepts malformed framing-related headers in net/http
+  More info: https://pkg.go.dev/vuln/GO-2026-6610
+  Module: golang.org/x/net
+    Found in: golang.org/x/net@v0.56.0
+    Fixed in: golang.org/x/net@v0.60.0
+    Example traces found:
+      #1: cmd/healthcheck/main.go:15:29: healthcheck.main calls http.Client.Get, which eventually calls http2.Transport.RoundTrip
+
+Vulnerability #6: GO-2026-6603
+    HTTP/2 server memory exhaustion due to Trailer headers in net/http
+  More info: https://pkg.go.dev/vuln/GO-2026-6603
+  Module: golang.org/x/net
+    Found in: golang.org/x/net@v0.56.0
+    Fixed in: golang.org/x/net@v0.60.0
+    Example traces found:
+      #1: cmd/loadfixture/main.go:35:15: loadfixture.main calls fmt.Fprintln, which eventually calls http2.FrameType.String
+      #2: cmd/healthcheck/main.go:15:29: healthcheck.main calls http.Client.Get, which eventually calls http2.Transport.RoundTrip
+
+Vulnerability #7: GO-2026-5970
+    Infinite loop on invalid input in golang.org/x/text
+  More info: https://pkg.go.dev/vuln/GO-2026-5970
+  Module: golang.org/x/text
+    Found in: golang.org/x/text@v0.38.0
+    Fixed in: golang.org/x/text@v0.39.0
+    Example traces found:
+      #1: cmd/healthcheck/main.go:15:29: healthcheck.main calls http.Client.Get, which eventually calls norm.Form.Bytes
+      #2: cmd/healthcheck/main.go:15:29: healthcheck.main calls http.Client.Get, which eventually calls norm.Form.IsNormalString
+      #3: internal/worker/events.go:15:2: worker.init calls gorm.init, which eventually calls norm.Form.Properties
+      #4: cmd/healthcheck/main.go:15:29: healthcheck.main calls http.Client.Get, which eventually calls norm.Form.QuickSpan
+      #5: internal/database/database.go:51:28: database.CheckReady calls sql.DB.PingContext, which eventually calls norm.Form.Span
+      #6: cmd/healthcheck/main.go:15:29: healthcheck.main calls http.Client.Get, which eventually calls norm.Form.String
+      #7: internal/database/database.go:51:28: database.CheckReady calls sql.DB.PingContext, which eventually calls norm.Form.Transform
+
+Vulnerability #8: GO-2026-5676
+    HTTP/3 QPACK Trailer Expansion Memory Exhaustion in
+    github.com/quic-go/quic-go
+  More info: https://pkg.go.dev/vuln/GO-2026-5676
+  Module: github.com/quic-go/quic-go
+    Found in: github.com/quic-go/quic-go@v0.59.0
+    Fixed in: github.com/quic-go/quic-go@v0.59.1
+    Example traces found:
+      #1: internal/infrastructure/rabbitmq/broker.go:23:28: rabbitmq.Open calls amqp091.DialConfig, which eventually calls http3.ConfigureTLSConfig
+      #2: internal/modules/auth/auth.go:91:21: auth.opaque calls rand.Read, which calls http3.Error.Error
+      #3: internal/modules/auth/auth.go:288:42: auth.Service.ChangePassword calls bcrypt.GenerateFromPassword, which eventually calls http3.countingByteReader.Read
+      #4: internal/modules/auth/auth.go:91:21: auth.opaque calls rand.Read, which calls http3.qpackError.Error
+
+Vulnerability #9: GO-2026-5026
+    Invoking failure to reject ASCII-only Punycode-encoded labels in
+    golang.org/x/net/idna
+  More info: https://pkg.go.dev/vuln/GO-2026-5026
+  Module: golang.org/x/net
+    Found in: golang.org/x/net@v0.56.0
+    Fixed in: golang.org/x/net@v0.57.0
+    Example traces found:
+      #1: cmd/healthcheck/main.go:15:29: healthcheck.main calls http.Client.Get, which eventually calls idna.ToASCII
+
+Your code is affected by 9 vulnerabilities from 3 modules.
+This scan also found 0 vulnerabilities in packages you import and 6
+vulnerabilities in modules you require, but your code doesn't appear to call
+these vulnerabilities.
+Use '-show verbose' for more details.

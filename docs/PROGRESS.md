@@ -179,3 +179,16 @@ Docker attempt đầu bị lỗi compile Viewer từ snapshot cũ, không đư�
 Phase04 đã push/merge develop848579d trước lượt này. Phase05 ở branch local feat/phase-05-cache-events-workers, chưa commit/push. Phase06 còn nghiệm thu tổng hợp/benchmark/backup-restore/handover.
 
 Kiểm tra cuối sau rebuild: API/worker/Nginx readiness và hai Prometheus target đạt; [smoke evidence](evidence/phase-05/final-smoke.json). Không còn schema native test. Đã dừng PostgreSQL/Redis native và dọn container/network Docker test bằng down, giữ nguyên named volume; [cleanup log](evidence/phase-05/cleanup.txt). Secret sinh riêng trong /tmp không xuất hiện trong thay đổi Git.
+
+## Phase 06 — Kiểm chứng và bàn giao (2026-11-30)
+
+Hoàn thành P06-01–07 trên branch feat/phase-06-verification-handover, đầu vào develop7db008c. [Ma trận nghiệm thu](acceptance-matrix.md) phủ §5 plan tổng; [testing report](testing-report.md), [benchmark](benchmark-report.md), [handover](handover.md) và [review](review-phase-06.md) là đầu ra bàn giao. Schema vẫn v5 với27bảng ứng dụng, OpenAPI0.5.0/67operation; không thêm API nghiệp vụ mới.
+
+- Đã đóng BE-R01-01 bằng TRUSTED_PROXIES, Nginx overwrite và network /32; có unit/integration/haiIP Docker thật.
+- Nâng dependency Go theo scan: quic-go0.59.1, x/net0.62.0, x/crypto0.59.0, x/text0.44.0; scan cuối0warning, npm audit0. Setup mới random PostgreSQL password nhất quán URL, giữ file0600/không overwrite.
+- Đạt21Go unit/race,42integration không skip,13Viewer unit,5nativeE2E +notification kiểm lại,1Dockerbrowser,4Python setup/scope tests; build/vet/contract/lint/typecheck/format đạt. [Tổng kết](evidence/phase-06/verification.json).
+- Docker clean-start/image cuối,9fault/recovery checks và6handover checks đạt. Backup/restore28bảng gồm migration state khớp count/content hash, chạy API trên DB phục hồi; schema4→5/seed lặp/restart giữ dữ liệu đạt.
+- k6 có9case cuối, catalog/checkout/mixed50/100VU và login probe;0HTTP outcome ngoài dự kiến. Peak outbox pending14553, drain64.20giây sau tải; stock/tổng tiền/ledger/dedupe/notification/outbox invariant về0. Không có SLO, không đo300VU; không che lượt timeout60giây ban đầu.
+- Secret scan local kiểm history/files theo pattern và secret env test, không có finding; phạm vi/giới hạn và việc container Gitleaks bị automatic approval review từ chối ghi rõ trong testing report.
+
+Không xóa queue/volume vận hành, không reset dữ liệu hoặc ghi đè evidence cũ. Chỉ dọn schema và container/network test riêng, giữ named volume. Phase06 chưa commit/push. Base local đã hoàn tất bộ6phase; không đồng nghĩa phát hành public hay tự phê duyệt artifact.

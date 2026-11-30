@@ -17,7 +17,7 @@ parser.add_argument('--env-file', required=True)
 parser.add_argument('--project', default='ecom-phase05-verify')
 parser.add_argument('--evidence', default='docs/evidence/phase-05')
 args = parser.parse_args()
-if not re.fullmatch(r'ecom-phase05-[a-z0-9-]+', args.project):
+if not re.fullmatch(r'ecom-phase0[56]-[a-z0-9-]+', args.project):
     raise SystemExit('Refusing to operate on a project outside the Phase05 test namespace')
 root = Path(__file__).resolve().parents[1]
 values = dict(line.split('=', 1) for line in Path(args.env_file).read_text().splitlines() if '=' in line and not line.startswith('#'))

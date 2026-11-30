@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "nginx_distinct_client_quota_and_spoof_header_overwrite": "PASS",
+    "security_headers": "PASS",
+    "viewer_does_not_proxy_metrics": "PASS",
+    "seed_twice_preserves_all_rows": "PASS",
+    "backup_restore_all_table_counts_and_content_hashes": "PASS",
+    "restored_database_application_readiness": "PASS"
+  },
+  "table_count": 28,
+  "source_snapshot": {
+    "auth_sessions": "211:d3f597044427004d6886e4ecd97bcd73",
+    "cart_items": "0:d41d8cd98f00b204e9800998ecf8427e",
+    "carts": "202:8326497176d9b2654a6ea0b483ef2c25",
+    "catalog_generation": "1:15997afe547cc61fe131b1018cf741b1",
+    "categories": "2:441b353194d914894c766e9c3bcc5a96",
+    "coupon_usages": "0:d41d8cd98f00b204e9800998ecf8427e",
+    "coupons": "0:d41d8cd98f00b204e9800998ecf8427e",
+    "idempotency_records": "34109:52e760057dbc3508e8ce281cb8d4a476",
+    "inventory": "25:73c913976036ec5fd396117148fccc4a",
+    "inventory_transactions": "34109:016434db8a179263a529c1d01f216609",
+    "notifications": "34085:e506882f3247418936d699ee04268e0a",
+    "order_items": "34085:a12216790ead6cff560ce5f7901344b9",
+    "order_status_history": "34085:0e49f2439187f7029971531c09532d6b",
+    "orders": "34085:fe02e6429512952cdef31e93cc6c9a11",
+    "outbox_events": "68221:b041f951853f73550b4da804cb5ece22",
+    "payment_attempts": "0:d41d8cd98f00b204e9800998ecf8427e",
+    "payments": "34085:3e8f620802b4db138d9f6b7a15c1667e",
+    "processed_events": "68221:4cd0d77565ca27391f0aa57bb0b8d53f",
+    "product_categories": "5:d2d00e83db2dac0dae210a86de1dd0c8",
+    "product_images": "0:d41d8cd98f00b204e9800998ecf8427e",
+    "products": "25:fa435dcd670e8a5c3c5e454c6203b17c",
+    "refresh_tokens": "12:49e307923a9a9b42e4657eefb1fc1db6",
+    "reviews": "0:d41d8cd98f00b204e9800998ecf8427e",
+    "roles": "2:0168841820801487fea5092f25dcef2b",
+    "schema_migrations": "1:424ab05aabbc9b1c3691ab533431851f",
+    "store_settings": "1:9ceb3cabd90f9432795e61e31f88c7bd",
+    "user_addresses": "203:e571b14793f99881b2810a7175174035",
+    "users": "205:a64d248d08f872caac10e1c8081ded7a"
+  },
+  "equal_restored_snapshot": true
+}

@@ -1,0 +1,4 @@
+/ecom-phase06-verify-app-1 image=sha256:834a43425cecbc4630a7fa37483b287c4444ad84d2d5d9e40e760f696da6ffba cpu_limit=0 memory_limit=0
+/ecom-phase06-verify-worker-1 image=sha256:834a43425cecbc4630a7fa37483b287c4444ad84d2d5d9e40e760f696da6ffba cpu_limit=0 memory_limit=0
+/ecom-phase06-verify-frontend-1 image=sha256:7a3cfde7ef29bd7709d442678d50b4f819b6c8de4ca7df638f5e5e4fe39533b6 cpu_limit=0 memory_limit=0
+/ecom-phase06-verify-postgres-1 image=sha256:1eff563f6c868b9b433566e9f3cf6e5c79fbd3b95bf70ec7277d376cdbfc50d7 cpu_limit=0 memory_limit=0

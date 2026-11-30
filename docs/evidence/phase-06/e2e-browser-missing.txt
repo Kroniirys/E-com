@@ -1,0 +1,65 @@
+Running isolated E2E spec: e2e/foundation.spec.ts
+2026/11/30 10:37:24 INFO outbox event staged event_id=916cff2d-efe7-4e50-82bd-6702caa986f4 event_type=category.changed aggregate_id=f334069a-b4ba-48bb-8fbc-1bc7b8df03c7 request_id=""
+2026/11/30 10:37:24 INFO outbox event staged event_id=b1d7c176-ec51-4919-acb7-b10436364602 event_type=category.changed aggregate_id=4099c94a-6932-41c0-b966-a5a540ffe179 request_id=""
+2026/11/30 10:37:24 INFO outbox event staged event_id=5115fe37-0dc5-4518-895e-9977e048f8a5 event_type=product.changed aggregate_id=7cfaefe8-e3d0-4ccb-8430-d50c42ab6f4c request_id=""
+2026/11/30 10:37:24 INFO outbox event staged event_id=f8278485-3c16-4966-a817-6f1624f45642 event_type=inventory.updated aggregate_id=7cfaefe8-e3d0-4ccb-8430-d50c42ab6f4c request_id=""
+2026/11/30 10:37:24 INFO outbox event staged event_id=6759ba15-c466-4fc0-8a4d-7cac64840667 event_type=product.changed aggregate_id=40029c9f-9c9d-4b5d-a946-2ab57073ffd7 request_id=""
+2026/11/30 10:37:24 INFO outbox event staged event_id=67b58032-374e-48b7-94d3-8ba3ce0823fb event_type=inventory.updated aggregate_id=40029c9f-9c9d-4b5d-a946-2ab57073ffd7 request_id=""
+2026/11/30 10:37:24 INFO outbox event staged event_id=961c926f-5600-41a0-a7b9-2e97ced97567 event_type=product.changed aggregate_id=462c2738-a64d-4532-9111-3898600656e3 request_id=""
+2026/11/30 10:37:24 INFO outbox event staged event_id=f08320cf-e5c6-4853-a143-9158d351c74f event_type=product.changed aggregate_id=cfbb102e-d47c-4963-84d0-8cac6d8a152d request_id=""
+2026/11/30 10:37:24 INFO outbox event staged event_id=bb8a15f2-844c-4946-9d25-3e747abd8008 event_type=inventory.updated aggregate_id=cfbb102e-d47c-4963-84d0-8cac6d8a152d request_id=""
+2026/11/30 10:37:24 INFO outbox event staged event_id=8325c5d6-efcc-4172-a828-b56a4b3bb1d3 event_type=product.changed aggregate_id=12e8e24f-ebbf-47c2-941c-7c8ca538db71 request_id=""
+2026/11/30 10:37:24 INFO outbox event staged event_id=a6957f03-7d35-4d8e-b523-efb018643b22 event_type=inventory.updated aggregate_id=12e8e24f-ebbf-47c2-941c-7c8ca538db71 request_id=""
+store settings seeded without overwriting existing data
+
+> ecommerce-base-viewer@0.1.0 test:e2e
+> playwright test e2e/foundation.spec.ts
+
+[WebServer] (node:55726) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:55757) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:55806) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 [chromium] › e2e/foundation.spec.ts:2:1 › UI đọc backend/database thật và tài liệu API local hoạt động (2ms)
+
+
+  1) [chromium] › e2e/foundation.spec.ts:2:1 › UI đọc backend/database thật và tài liệu API local hoạt động 
+
+    Error: browserType.launch: Executable doesn't exist at /home/dat.nguyen19/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64/chrome-headless-shell
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results/foundation-UI-đọc-backend--18d99-ài-liệu-API-local-hoạt-động-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/foundation-UI-đọc-backend--18d99-ài-liệu-API-local-hoạt-động-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/foundation-UI-đọc-backend--18d99-ài-liệu-API-local-hoạt-động-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › e2e/foundation.spec.ts:2:1 › UI đọc backend/database thật và tài liệu API local hoạt động 
+Traceback (most recent call last):
+  File "/home/dat.nguyen19/personal/E-com/scripts/run-e2e.py", line 87, in <module>
+    subprocess.run(["npm", "run", "test:e2e", "--", selected], env=env, cwd=root/"viewer", check=True)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['npm', 'run', 'test:e2e', '--', 'e2e/foundation.spec.ts']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "/home/dat.nguyen19/personal/E-com/scripts/run-e2e.py", line 26, in <module>
+    subprocess.run([sys.executable, str(Path(__file__).resolve())], env={**os.environ, "E2E_SPEC": spec}, check=True)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '/home/dat.nguyen19/personal/E-com/scripts/run-e2e.py']' returned non-zero exit status 1.

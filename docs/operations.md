@@ -41,3 +41,9 @@ Integration dùng database *_test/schema riêng, TEST_REDIS_URL và TEST_RABBITM
 Sau lỗi: phục hồi dependency, chờ pending/age và retry giảm; inspect DLQ và nguyên nhân trước replay. Khi đổi event schema không tương thích, giữ worker cũ hoặc viết migration/adapter; không xóa inbox/outbox còn cần dedupe. Down migration5 từ chối khi có inbox hoặc notification; dữ liệu thật dùng sửa tiến.
 
 Tham khảo transport: [AMQP client chính thức RabbitMQ](https://pkg.go.dev/github.com/rabbitmq/amqp091-go). Kết quả thực chạy tại [progress](PROGRESS.md).
+
+## Proxy và kiểm chứng Phase 06
+
+Native API mặc định không tin forwarded header. TRUSTED_PROXIES chỉ nhận IP/CIDR tường minh, từ chối wildcard/default route. Compose đặt frontend trên network proxy riêng, IP FRONTEND_PROXY_IP; app chỉ trust IP đó /32, Nginx ghi đè X-Forwarded-For và X-Real-IP bằng remote_addr. Khi đổi subnet, đổi VIEWER_PROXY_SUBNET và FRONTEND_PROXY_IP đồng bộ. Không dùng header từ client trực tiếp làm rate key. Nếu có proxy ngoài Nginx phải thiết kế lại trust chain đúng môi trường, không thêm trust-all.
+
+Phase06 đã kiểm hai địa chỉ container độc lập và header giả: quota login không bị gộp vào IP proxy; direct spoof vẫn bị giới hạn. Vite local vẫn là development proxy mặc định không được trust; không coi đó là topology triển khai public. Quy trình clean-start/backup/restore và fixture load cô lập tại [bàn giao](handover.md). Dependency Go đã nâng theo vulnerability scan; không dùng log Phase05 thay kết quả Phase06.

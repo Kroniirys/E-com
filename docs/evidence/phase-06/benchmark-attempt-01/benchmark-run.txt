@@ -1,0 +1,16 @@
+Measured login-1
+Measured catalog-cold-50
+Measured catalog-warm-50
+Measured catalog-cold-100
+Measured catalog-warm-100
+Measured checkout-50
+Measured checkout-100
+Measured mixed-50
+Measured mixed-100
+Traceback (most recent call last):
+  File "/home/dat.nguyen19/personal/E-com/scripts/verify-phase06.py", line 189, in <module>
+    stats = docker('stats', '--no-stream', '--format', '{{json .}}', a.project + '-app-1', a.project + '-worker-1', a.project + '-postgres-1', capture_output=True, text=True).stdout
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dat.nguyen19/personal/E-com/scripts/verify-phase06.py", line 77, in wait
+    raise RuntimeError('Bounded readiness/invariant wait failed')
+RuntimeError: Bounded readiness/invariant wait failed

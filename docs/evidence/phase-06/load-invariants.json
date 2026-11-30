@@ -1,0 +1,9 @@
+{
+  "negative_stock": "0",
+  "incorrect_order_total": "0",
+  "duplicate_notification": "0",
+  "stock_ledger_mismatch": "0",
+  "pending_outbox": "0",
+  "missing_order_notifications": "0",
+  "orders": "34084"
+}

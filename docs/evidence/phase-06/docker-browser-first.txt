@@ -1,0 +1,40 @@
+
+> ecommerce-base-viewer@0.1.0 test:e2e
+> playwright test e2e/phase05.spec.ts
+
+
+Running 1 test using 1 worker
+
+(node:155576) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  1 [chromium] › e2e/phase05.spec.ts:2:1 › Phase05: order event → worker → notification UI và đánh dấu đã đọc (11.3s)
+
+
+  1) [chromium] › e2e/phase05.spec.ts:2:1 › Phase05: order event → worker → notification UI và đánh dấu đã đọc 
+
+    TimeoutError: locator.click: Timeout 10000ms exceeded.
+    Call log:
+      - waiting for getByRole('heading', { name: 'Đèn bàn Halo', exact: true })
+
+
+      17 |   await expect(page.getByText('Địa chỉ kiểm thử worker', { exact: true })).toBeVisible()
+      18 |   await page.getByRole('link', { name: 'Cửa hàng', exact: true }).click()
+    > 19 |   await page.getByRole('heading', { name: 'Đèn bàn Halo', exact: true }).click()
+         |                                                                          ^
+      20 |   await page.getByRole('button', { name: 'Thêm vào giỏ hàng', exact: true }).click()
+      21 |   await expect(page.getByText('Đã thêm vào giỏ hàng.', { exact: false })).toBeVisible()
+      22 |   await page.getByRole('link', { name: 'Giỏ hàng', exact: true }).click()
+        at /home/dat.nguyen19/personal/E-com/viewer/e2e/phase05.spec.ts:19:74
+
+    Error Context: test-results/phase05-Phase05-order-even-907d8-ation-UI-và-đánh-dấu-đã-đọc-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/phase05-Phase05-order-even-907d8-ation-UI-và-đánh-dấu-đã-đọc-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/phase05-Phase05-order-even-907d8-ation-UI-và-đánh-dấu-đã-đọc-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › e2e/phase05.spec.ts:2:1 › Phase05: order event → worker → notification UI và đánh dấu đã đọc 

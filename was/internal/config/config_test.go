@@ -39,3 +39,17 @@ func TestValidConfiguration(t *testing.T) {
 		t.Fatalf("bad defaults: %+v", c)
 	}
 }
+
+func TestTrustedProxyConfiguration(t *testing.T) {
+	for _, value := range []string{"*", "0.0.0.0/0", "::/0", "proxy.local", "172.30.60.10/99"} {
+		env := map[string]string{"DATABASE_URL": "postgres://u:p@localhost/ecom_test", "TRUSTED_PROXIES": value}
+		if _, err := Load(func(k string) string { return env[k] }); err == nil {
+			t.Errorf("accepted proxy %q", value)
+		}
+	}
+	env := map[string]string{"DATABASE_URL": "postgres://u:p@localhost/ecom_test", "TRUSTED_PROXIES": "172.30.60.10/32, ::1"}
+	c, err := Load(func(k string) string { return env[k] })
+	if err != nil || len(c.TrustedProxies) != 2 {
+		t.Fatalf("proxy configuration rejected: %v", err)
+	}
+}

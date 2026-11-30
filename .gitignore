@@ -2,6 +2,7 @@
 .env.*
 !.env.example
 bin/
+__pycache__/
 *.log
 coverage.out
 viewer/node_modules/

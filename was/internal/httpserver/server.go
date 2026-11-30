@@ -37,7 +37,7 @@ func failure(c *gin.Context, status int, code, message string) {
 func router(cfg config.Config, deps dependencies, log *slog.Logger, registrations ...func(*gin.Engine)) *gin.Engine {
 	r := gin.New()
 	r.HandleMethodNotAllowed = true
-	_ = r.SetTrustedProxies(nil)
+	_ = r.SetTrustedProxies(cfg.TrustedProxies)
 	r.Use(func(c *gin.Context) {
 		id := c.GetHeader("X-Request-ID")
 		if !validRequestID.MatchString(id) {

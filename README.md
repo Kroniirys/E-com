@@ -1,6 +1,6 @@
 # E-commerce Base
 
-Workspace tách rõ hai phần: **WAS là backend Go**, **Viewer là frontend React**. Phase 05 đã có cache Redis, relay/consumer RabbitMQ, notification và monitoring trên nền nghiệp vụ Phase01–04. Docker đã được kiểm chứng trong Phase05.
+Workspace tách rõ hai phần: **WAS là backend Go**, **Viewer là frontend React**. Phase 01–06 đã triển khai và kiểm chứng Base local: tài khoản/catalog/tồn kho, mua hàng COD/mock, coupon/review/admin, cache/events/notification và monitoring. Phase06 bổ sung security fixes, benchmark và backup/restore. Hướng dẫn chạy/demo/test tại [handover](docs/handover.md); kết quả và giới hạn tại [testing](docs/testing-report.md), [benchmark](docs/benchmark-report.md).
 
 ## Cấu trúc
 
@@ -192,3 +192,9 @@ Native API cần Redis cho auth; CACHE_ENABLED=false chỉ bypass cache catalog.
 Integration và E2E cần thêm TEST_RABBITMQ_URL bên cạnh TEST_DATABASE_URL (*_test) và TEST_REDIS_URL. Mỗi test có schema/namespace riêng. Runner E2E khởi chạy API + worker, kiểm readiness/version và dọn topology test; không dùng RabbitMQ queue vận hành. Thông báo ở /#/notifications, có unread/read/làm mới; không cần WebSocket.
 
 CLI sau build: was/bin/events inspect notifications, was/bin/events replay notifications (hoặc catalog), mỗi lần một message DLQ, giữ event ID. Xem [hướng dẫn retry/cache/metrics và phục hồi](docs/operations.md). Dữ liệu producer/inbox/notification đã bền; benchmark, backup/restore và nghiệm thu tổng hợp vẫn thuộc Phase06.
+
+## Phase 06 — Nghiệm thu và bàn giao
+
+Đã sửa rate limit qua Nginx bằng proxy IP tin cậy /32 riêng, overwrite forwarded header; native vẫn mặc định không trust proxy. Setup .env mới sinh ngẫu nhiên PostgreSQL/JWT/RabbitMQ/demo passwords và không ghi đè file cũ. Dependency Go đã nâng theo scan; không sửa credential/volume đã có.
+
+[Ma trận nghiệm thu](docs/acceptance-matrix.md) phủ phạm vi Base, [testing report](docs/testing-report.md) lưu kết quả thật và các lượt lỗi/sửa. Benchmark50/100VU có raw/CPU/memory/pool/queue/invariant; relay có thể tạo backlog và notification trễ dưới tải. Không có SLO hay chứng nhận public từ bài đo local. Các bước clean-start/migration/seed/demo/test/backup/restore tại [handover](docs/handover.md).

@@ -16,6 +16,7 @@ type Config struct {
 	Version         string
 	DatabaseURL     string
 	AllowedOrigins  []string
+	TrustedProxies  []string
 	RequestTimeout  time.Duration
 	ShutdownTimeout time.Duration
 	DBTimeout       time.Duration
@@ -43,6 +44,23 @@ func Load(get func(string) string) (Config, error) {
 	u, _ := url.Parse(c.DatabaseURL)
 	if c.Environment == "production" && u.Query().Get("sslmode") != "verify-full" {
 		return c, errors.New("production DATABASE_URL requires sslmode=verify-full")
+	}
+	for _, entry := range strings.Split(get("TRUSTED_PROXIES"), ",") {
+		proxy := strings.TrimSpace(entry)
+		if proxy == "" {
+			continue
+		}
+		if net.ParseIP(proxy) == nil {
+			_, network, err := net.ParseCIDR(proxy)
+			if err != nil {
+				return c, errors.New("TRUSTED_PROXIES requires explicit IP addresses or CIDRs")
+			}
+			ones, _ := network.Mask.Size()
+			if ones == 0 {
+				return c, errors.New("TRUSTED_PROXIES must not trust every address")
+			}
+		}
+		c.TrustedProxies = append(c.TrustedProxies, proxy)
 	}
 	for _, entry := range strings.Split(get("ALLOWED_ORIGINS"), ",") {
 		origin := strings.TrimSpace(entry)

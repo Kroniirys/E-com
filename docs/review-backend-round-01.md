@@ -34,3 +34,7 @@ Không ghi style hoặc giả thuyết chưa đủ bằng chứng thành finding
 - Chương trình httptest kiểm chứng phân giải IP proxy: hai địa chỉ client khác nhau đều thành IP proxy, xác nhận BE-R01-01.
 - Không chạy lại integration PostgreSQL/Redis/RabbitMQ, browser hay Docker fault injection trong vòng review này. Kết quả 39 integration và Docker của Phase05 là bằng chứng từ lượt triển khai trước, không gán thành kết quả mới.
 - Không thay đổi mã nguồn triển khai, không commit/push. Chỉ bổ sung báo cáo này.
+
+## Khắc phục trong Phase 06 — 2026-11-30
+
+BE-R01-01 đã được xử lý bằng TRUSTED_PROXIES mặc định rỗng, proxy /32 riêng trong Compose và Nginx overwrite địa chỉ nguồn. Regression unit, TestPhase06TrustedProxyRateIsolation (login/refresh/hạn mức/direct spoof) và hai IP container thật qua Nginx đạt; xem [evidence](evidence/phase-06/docker-handover.txt). Kết luận finding ban đầu được giữ làm lịch sử; trạng thái hiện tại: đã khắc phục.

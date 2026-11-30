@@ -3,10 +3,10 @@ title: "Phase 06 — Kiểm chứng và bàn giao"
 artifact: implementation-plan
 role: fullstack
 status: draft
-version: 0.2
-owner: "TBD"
+version: 0.3
+owner: "datnguyen <dat01687241584@gmail.com>"
 approvers: []
-last_updated: 2026-11-25
+last_updated: 2026-11-30
 ---
 
 # Phase 06 — Kiểm chứng và bàn giao
@@ -91,18 +91,28 @@ Bất kỳ lỗi làm sai tiền/stock, vượt quyền, lộ secret, mất sự
 
 ## 5. Tiêu chí hoàn thành
 
-- [ ] Ma trận phủ toàn bộ phạm vi nguồn, mỗi nhóm có evidence phù hợp.
-- [ ] Build/unit/integration/E2E/concurrency/recovery và security đạt; không còn blocker bắt buộc.
-- [ ] Benchmark có dữ liệu thật, môi trường/script/raw result để chạy lại.
-- [ ] Clean-start, migration/seed, restart và backup/restore đã kiểm chứng.
-- [ ] Docs/API/ERD/reports khớp revision source bàn giao; không secret hoặc số liệu giả.
-- [ ] Customer/admin có thể thực hiện demo Base mà không cần AI hỗ trợ khởi chạy.
+- [x] Ma trận phủ toàn bộ phạm vi nguồn, mỗi nhóm có evidence phù hợp.
+- [x] Build/unit/integration/E2E/concurrency/recovery và security đạt; không còn blocker bắt buộc.
+- [x] Benchmark có dữ liệu thật, môi trường/script/raw result để chạy lại.
+- [x] Clean-start, migration/seed, restart và backup/restore đã kiểm chứng.
+- [x] Docs/API/ERD/reports khớp revision source bàn giao; không secret hoặc số liệu giả.
+- [x] Customer/admin có thể thực hiện demo Base mà không cần AI hỗ trợ khởi chạy.
 
 ## 6. Checklist review
 
-- [ ] Không lấy thiếu môi trường hoặc test skipped làm lý do báo pass.
-- [ ] Report đối chiếu được với command log, dữ liệu và revision.
-- [ ] Không bổ sung tính năng ngoài Base để né việc sửa lỗi hiện có.
-- [ ] Bản bàn giao chỉ có một nguồn mã chuẩn và hướng dẫn chạy đủ rõ.
+- [x] Không lấy thiếu môi trường hoặc test skipped làm lý do báo pass.
+- [x] Report đối chiếu được với command log, dữ liệu và revision.
+- [x] Không bổ sung tính năng ngoài Base để né việc sửa lỗi hiện có.
+- [x] Bản bàn giao chỉ có một nguồn mã chuẩn và hướng dẫn chạy đủ rõ.
 
 Đối chiếu hoàn thành toàn bộ với [plan tổng](00-master-plan.md).
+
+## Implementation Result
+
+### Lần 1 (2026-11-30)
+
+Đã hoàn tất P06-01–07 trên develop7db008c + working tree Phase06: ma trận nghiệm thu, proxy rate-limit fix/regression, security dependency updates, hồi quy/concurrency/faults, k6 benchmark, clean-start/upgrade/seed/restart/backup-restore và tài liệu bàn giao. Không thêm API nghiệp vụ ngoài Base hoặc sửa migration đã phát hành.
+
+Kết quả:21Go unit/race,42integration không skip,13Viewer unit,5nativeE2E (notification kiểm lại1lượt),1Dockerbrowser,4Python unit,9Dockerfault +6handover checks. k6 có9case cuối,0HTTP outcome ngoài dự kiến; dữ liệu/inbox/outbox sau drain khớp, recovery quan sát64.20giây. Lượt timeout60giây trước giữ raw và hạn chế relay được công bố; không tự đặt SLO. Backup/restore28bảng gồm migration state khớp count/content hash, app chạy thật trên DB đích.
+
+[Ma trận](../docs/acceptance-matrix.md), [testing](../docs/testing-report.md), [benchmark](../docs/benchmark-report.md), [handover](../docs/handover.md), [review](../docs/review-phase-06.md). Status giữ draft, không tự phê duyệt artifact; Phase06 chưa commit/push.

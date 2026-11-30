@@ -12,9 +12,32 @@ import (
 	"testing"
 	"time"
 
+	"github.com/gin-gonic/gin"
+
 	"ecommerce.local/base/internal/config"
 	"ecommerce.local/base/internal/database"
 )
+
+func TestTrustedProxySeparatesClientsAndRejectsDirectSpoof(t *testing.T) {
+	cfg := config.Config{RequestTimeout: time.Second, TrustedProxies: []string{"172.30.60.10/32"}}
+	r := router(cfg, dependencies{}, slog.New(slog.NewJSONHandler(io.Discard, nil)), func(r *gin.Engine) {
+		r.GET("/client-ip", func(c *gin.Context) { c.String(200, c.ClientIP()) })
+	})
+	for _, tc := range []struct{ remote, forwarded, want string }{
+		{"172.30.60.10:1234", "198.51.100.10", "198.51.100.10"},
+		{"172.30.60.10:1234", "203.0.113.20", "203.0.113.20"},
+		{"192.0.2.1:1234", "203.0.113.20", "192.0.2.1"},
+	} {
+		req := httptest.NewRequest("GET", "/client-ip", nil)
+		req.RemoteAddr = tc.remote
+		req.Header.Set("X-Forwarded-For", tc.forwarded)
+		w := httptest.NewRecorder()
+		r.ServeHTTP(w, req)
+		if w.Body.String() != tc.want {
+			t.Fatalf("remote=%s got=%s want=%s", tc.remote, w.Body.String(), tc.want)
+		}
+	}
+}
 
 func TestLivenessSurvivesUnavailableDatabase(t *testing.T) {
 	cfg := config.Config{RequestTimeout: time.Second, AllowedOrigins: []string{"http://localhost:5173"}}

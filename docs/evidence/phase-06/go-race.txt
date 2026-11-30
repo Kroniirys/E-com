@@ -1,0 +1,124 @@
+?   	ecommerce.local/base/api	[no test files]
+?   	ecommerce.local/base/cmd/api	[no test files]
+?   	ecommerce.local/base/cmd/events	[no test files]
+?   	ecommerce.local/base/cmd/healthcheck	[no test files]
+?   	ecommerce.local/base/cmd/loadfixture	[no test files]
+?   	ecommerce.local/base/cmd/migrate	[no test files]
+?   	ecommerce.local/base/cmd/seed	[no test files]
+?   	ecommerce.local/base/cmd/testscope	[no test files]
+?   	ecommerce.local/base/cmd/worker	[no test files]
+?   	ecommerce.local/base/internal/bootstrap	[no test files]
+=== RUN   TestConfigurationRejectsInvalidInputsWithoutLeakingSecrets
+--- PASS: TestConfigurationRejectsInvalidInputsWithoutLeakingSecrets (0.00s)
+=== RUN   TestValidConfiguration
+--- PASS: TestValidConfiguration (0.00s)
+=== RUN   TestTrustedProxyConfiguration
+--- PASS: TestTrustedProxyConfiguration (0.00s)
+=== RUN   TestSecurityConfiguration
+--- PASS: TestSecurityConfiguration (0.00s)
+=== RUN   TestMockPaymentPolicy
+--- PASS: TestMockPaymentPolicy (0.00s)
+=== RUN   TestWorkerConfiguration
+--- PASS: TestWorkerConfiguration (0.00s)
+PASS
+ok  	ecommerce.local/base/internal/config	1.013s
+?   	ecommerce.local/base/internal/database	[no test files]
+?   	ecommerce.local/base/internal/httpapi	[no test files]
+=== RUN   TestTrustedProxySeparatesClientsAndRejectsDirectSpoof
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health/live              --> ecommerce.local/base/internal/httpserver.router.func3 (3 handlers)
+[GIN-debug] GET    /health/ready             --> ecommerce.local/base/internal/httpserver.router.func4 (3 handlers)
+[GIN-debug] GET    /api/v1/foundation        --> ecommerce.local/base/internal/httpserver.router.func5 (3 handlers)
+[GIN-debug] GET    /openapi.json             --> ecommerce.local/base/internal/httpserver.router.func6 (3 handlers)
+[GIN-debug] GET    /client-ip                --> ecommerce.local/base/internal/httpserver.TestTrustedProxySeparatesClientsAndRejectsDirectSpoof.func1.1 (3 handlers)
+--- PASS: TestTrustedProxySeparatesClientsAndRejectsDirectSpoof (0.00s)
+=== RUN   TestLivenessSurvivesUnavailableDatabase
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health/live              --> ecommerce.local/base/internal/httpserver.router.func3 (3 handlers)
+[GIN-debug] GET    /health/ready             --> ecommerce.local/base/internal/httpserver.router.func4 (3 handlers)
+[GIN-debug] GET    /api/v1/foundation        --> ecommerce.local/base/internal/httpserver.router.func5 (3 handlers)
+[GIN-debug] GET    /openapi.json             --> ecommerce.local/base/internal/httpserver.router.func6 (3 handlers)
+--- PASS: TestLivenessSurvivesUnavailableDatabase (0.00s)
+=== RUN   TestMiddlewareRejectsOriginAndRecoversPanic
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health/live              --> ecommerce.local/base/internal/httpserver.router.func3 (3 handlers)
+[GIN-debug] GET    /health/ready             --> ecommerce.local/base/internal/httpserver.router.func4 (3 handlers)
+[GIN-debug] GET    /api/v1/foundation        --> ecommerce.local/base/internal/httpserver.router.func5 (3 handlers)
+[GIN-debug] GET    /openapi.json             --> ecommerce.local/base/internal/httpserver.router.func6 (3 handlers)
+--- PASS: TestMiddlewareRejectsOriginAndRecoversPanic (0.00s)
+=== RUN   TestOpenAPIIsValidJSONAndMatchesPhaseOneRoutes
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health/live              --> ecommerce.local/base/internal/httpserver.router.func3 (3 handlers)
+[GIN-debug] GET    /health/ready             --> ecommerce.local/base/internal/httpserver.router.func4 (3 handlers)
+[GIN-debug] GET    /api/v1/foundation        --> ecommerce.local/base/internal/httpserver.router.func5 (3 handlers)
+[GIN-debug] GET    /openapi.json             --> ecommerce.local/base/internal/httpserver.router.func6 (3 handlers)
+--- PASS: TestOpenAPIIsValidJSONAndMatchesPhaseOneRoutes (0.01s)
+PASS
+ok  	ecommerce.local/base/internal/httpserver	1.032s
+=== RUN   TestHandshakeTimeout
+--- PASS: TestHandshakeTimeout (3.00s)
+PASS
+ok  	ecommerce.local/base/internal/infrastructure/rabbitmq	4.009s
+=== RUN   TestDateRangeTimezoneAndDST
+--- PASS: TestDateRangeTimezoneAndDST (0.00s)
+PASS
+ok  	ecommerce.local/base/internal/modules/admin	1.012s
+?   	ecommerce.local/base/internal/modules/auth	[no test files]
+?   	ecommerce.local/base/internal/modules/cart	[no test files]
+=== RUN   TestProductValidation
+--- PASS: TestProductValidation (0.00s)
+PASS
+ok  	ecommerce.local/base/internal/modules/catalog	1.014s
+=== RUN   TestDiscountPolicy
+--- PASS: TestDiscountPolicy (0.00s)
+PASS
+ok  	ecommerce.local/base/internal/modules/coupons	1.013s
+?   	ecommerce.local/base/internal/modules/inventory	[no test files]
+?   	ecommerce.local/base/internal/modules/notifications	[no test files]
+=== RUN   TestTransitions
+--- PASS: TestTransitions (0.00s)
+PASS
+ok  	ecommerce.local/base/internal/modules/orders	1.015s
+?   	ecommerce.local/base/internal/modules/payments	[no test files]
+=== RUN   TestReviewValidation
+--- PASS: TestReviewValidation (0.00s)
+PASS
+ok  	ecommerce.local/base/internal/modules/reviews	1.012s
+=== RUN   TestValidationAndLiteralSearch
+--- PASS: TestValidationAndLiteralSearch (0.00s)
+PASS
+ok  	ecommerce.local/base/internal/modules/users	1.014s
+?   	ecommerce.local/base/internal/platform/cache	[no test files]
+?   	ecommerce.local/base/internal/platform/idempotency	[no test files]
+?   	ecommerce.local/base/internal/platform/limit	[no test files]
+?   	ecommerce.local/base/internal/platform/metrics	[no test files]
+=== RUN   TestBoundedMoney
+--- PASS: TestBoundedMoney (0.00s)
+PASS
+ok  	ecommerce.local/base/internal/platform/money	1.011s
+?   	ecommerce.local/base/internal/platform/outbox	[no test files]
+?   	ecommerce.local/base/internal/platform/problem	[no test files]
+=== RUN   TestShutdownDrainsInFlightRequest
+--- PASS: TestShutdownDrainsInFlightRequest (0.03s)
+PASS
+ok  	ecommerce.local/base/internal/runtime	1.043s
+=== RUN   TestEnvelopeValidation
+--- PASS: TestEnvelopeValidation (0.00s)
+PASS
+ok  	ecommerce.local/base/internal/worker	1.012s
+=== RUN   TestResetGuardRejectsDatabaseOverrides
+--- PASS: TestResetGuardRejectsDatabaseOverrides (0.00s)
+PASS
+ok  	ecommerce.local/base/migrations	1.008s
