@@ -1,10 +1,11 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
 import SessionProvider from './SessionProvider'
 import { errorMessage } from './api'
 import { useSession } from './session'
 import { useRoute } from './hooks'
 import { Failure, Loading } from './ui'
+import Icon from './components/Icon'
 import AccountPage from './pages/AccountPage'
 import NotificationsPage from './pages/NotificationsPage'
 import CartPage from './pages/CartPage'
@@ -23,9 +24,14 @@ export default function App() {
   )
 }
 function Workspace() {
-  const route = useRoute()
+  const location = useRoute()
+  const route = location.split('?')[0]
   const session = useSession()
   const [error, setError] = useState('')
+  useEffect(() => {
+    window.scrollTo(0, 0)
+    document.getElementById('main-content')?.focus({ preventScroll: true })
+  }, [route])
   const logout = async () => {
     setError('')
     try {
@@ -63,7 +69,10 @@ function Workspace() {
           <section className="panel">
             <h1 className="text-2xl font-medium">Bạn cần đăng nhập</h1>
             <p className="mt-4 text-stone-600">Vui lòng đăng nhập để truy cập khu vực này.</p>
-            <a className="button-primary mt-6 inline-block" href="#/login">
+            <a
+              className="button-primary mt-6 inline-block"
+              href={`#/login?next=${encodeURIComponent(location)}`}
+            >
               Đến trang đăng nhập
             </a>
           </section>
@@ -98,85 +107,135 @@ function Workspace() {
       </main>
     )
   return (
-    <div className="min-h-screen bg-[#f7f8f2] text-[#183c32]">
-      <header className="border-b border-[#dae1d4] bg-[#f7f8f2]">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-5 px-6 py-5 lg:px-10">
-          <a
-            href="#/"
-            className="flex items-center gap-3 font-semibold tracking-tight"
-            aria-label="E-commerce Base, trang chủ"
-          >
-            <span
-              aria-hidden="true"
-              className="grid size-10 place-items-center rounded-xl bg-[#183c32] text-xl text-[#d5ef91]"
-            >
-              e.
-            </span>
-            <span>
-              E-commerce <span className="font-normal text-stone-500">/ Base</span>
-            </span>
-          </a>
-          <nav aria-label="Điều hướng chính" className="flex flex-wrap items-center gap-4 text-sm">
-            <a href="#/" className="hover:underline">
-              Cửa hàng
-            </a>
-            <a href="#/system" className="hover:underline">
-              Trạng thái
-            </a>
-            {session.user ? (
-              <>
-                <a href="#/notifications" className="hover:underline">
-                  Thông báo
-                </a>
-                <a href="#/cart" className="hover:underline">
-                  Giỏ hàng
-                </a>
-                <a href="#/orders" className="hover:underline">
-                  Đơn hàng
-                </a>
-                <a href="#/account" className="hover:underline">
-                  Tài khoản
-                </a>
-                {session.user.role === 'Admin' && (
-                  <a href="#/admin/products" className="hover:underline">
-                    Quản trị
-                  </a>
-                )}
-                <button className="button-secondary" onClick={() => void logout()}>
-                  Đăng xuất
-                </button>
-              </>
-            ) : (
-              <>
-                <a href="#/login" className="hover:underline">
-                  Đăng nhập
-                </a>
-                <a href="#/register" className="button-primary">
-                  Đăng ký
-                </a>
-              </>
-            )}
-          </nav>
-        </div>
-        {session.user && (
-          <div className="mx-auto max-w-6xl px-6 pb-3 text-xs text-stone-500 lg:px-10">
-            Xin chào, {session.user.name} ·{' '}
-            {session.user.role === 'Admin' ? 'Quản trị viên' : 'Khách hàng'}
-          </div>
-        )}
-      </header>
+    <div className="site-shell">
+      <a
+        className="skip-link"
+        href="#main-content"
+        onClick={(event) => {
+          event.preventDefault()
+          document.getElementById('main-content')?.focus()
+        }}
+      >
+        Bỏ qua điều hướng
+      </a>
+      <SiteHeader key={location} route={route} logout={() => void logout()} />
       {(error || session.sessionError) && (
         <div className="page !py-4">
           <Failure message={error || session.sessionError || ''} />
         </div>
       )}
-      {content}
-      <footer className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 border-t border-[#dae1d4] px-6 py-7 text-xs text-[#68796f] lg:px-10">
-        <span>E-commerce Base · Phase 05</span>
-        <a className="underline" href="/api-docs/index.html">
-          Tài liệu API ↗
-        </a>
+      <div id="main-content" tabIndex={-1} className="content-slot">
+        {content}
+      </div>
+      <footer className="site-footer">
+        <div>
+          <a href="#/" className="footer-brand">
+            E-commerce / Base
+          </a>
+          <p>Chọn những điều giản dị cho không gian của bạn.</p>
+        </div>
+        <nav aria-label="Liên kết cuối trang">
+          <a href="#/">Khám phá bộ sưu tập</a>
+          <a href="#/system">Trạng thái hệ thống</a>
+          <a href="/api-docs/index.html">Tài liệu API ↗</a>
+        </nav>
+        <p className="footer-note">Dự án thương mại điện tử · Phiên bản đồ án</p>
       </footer>
     </div>
+  )
+}
+function SiteHeader({ route, logout }: { route: string; logout: () => void }) {
+  const session = useSession()
+  const [open, setOpen] = useState(false)
+  const toggle = useRef<HTMLButtonElement>(null)
+  const link = (path: string, label: string) => (
+    <a
+      href={`#${path}`}
+      className="nav-link"
+      aria-current={
+        (
+          path === '/'
+            ? route === '/' || route.startsWith('/products/')
+            : route === path || route.startsWith(path + '/')
+        )
+          ? 'page'
+          : undefined
+      }
+    >
+      {label}
+    </a>
+  )
+  return (
+    <header className="site-header">
+      <div className="header-inner">
+        <a href="#/" className="brand" aria-label="E-commerce Base, trang chủ">
+          <span className="brand-mark" aria-hidden="true">
+            e.
+          </span>
+          <span>
+            E-commerce <span className="brand-suffix">/ Base</span>
+          </span>
+        </a>
+        <button
+          ref={toggle}
+          type="button"
+          className="menu-toggle"
+          aria-expanded={open}
+          aria-controls="primary-navigation"
+          aria-label={open ? 'Đóng menu' : 'Mở menu'}
+          onClick={() => setOpen(!open)}
+        >
+          <Icon name={open ? 'close' : 'menu'} />
+          Menu
+        </button>
+        <nav
+          id="primary-navigation"
+          className="main-nav"
+          data-open={open}
+          aria-label="Điều hướng chính"
+          onKeyDown={(event) => {
+            if (event.key === 'Escape') {
+              setOpen(false)
+              toggle.current?.focus()
+            }
+          }}
+        >
+          {link('/', 'Cửa hàng')}
+          {link('/system', 'Trạng thái')}
+          {!session.ready ? (
+            <span className="nav-pending" role="status">
+              Đang mở phiên…
+            </span>
+          ) : session.user ? (
+            <>
+              {link('/notifications', 'Thông báo')}
+              {link('/cart', 'Giỏ hàng')}
+              {link('/orders', 'Đơn hàng')}
+              {link('/account', 'Tài khoản')}
+              {session.user.role === 'Admin' && (
+                <a
+                  className="nav-link"
+                  href="#/admin/products"
+                  aria-current={route.startsWith('/admin/') ? 'page' : undefined}
+                >
+                  Quản trị
+                </a>
+              )}
+              <button className="button-secondary" onClick={logout}>
+                Đăng xuất
+              </button>
+              <span className="mobile-greeting">Xin chào, {session.user.name}</span>
+            </>
+          ) : (
+            <>
+              {link('/login', 'Đăng nhập')}
+              <a href="#/register" className="button-primary">
+                Đăng ký
+              </a>
+            </>
+          )}
+        </nav>
+      </div>
+    </header>
   )
 }

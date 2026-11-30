@@ -1,0 +1,29 @@
+2026/11/30 11:32:10 INFO outbox event staged event_id=092290d2-cb28-4b37-b76d-da8ced390f4d event_type=category.changed aggregate_id=15eae515-20a3-437e-88b2-364bf7ebff79 request_id=""
+2026/11/30 11:32:10 INFO outbox event staged event_id=111d25bd-039c-463b-ad78-8bcfccbadb2c event_type=category.changed aggregate_id=71acd60e-e91a-4ca0-a226-945c1ccc2409 request_id=""
+2026/11/30 11:32:10 INFO outbox event staged event_id=30188b55-0829-44b9-982e-f718ba7b5798 event_type=product.changed aggregate_id=4f29d478-62be-491d-b0e9-4bfcbb0a8c44 request_id=""
+2026/11/30 11:32:10 INFO outbox event staged event_id=0e675af0-91f7-4494-ad11-4b28cf631703 event_type=inventory.updated aggregate_id=4f29d478-62be-491d-b0e9-4bfcbb0a8c44 request_id=""
+2026/11/30 11:32:10 INFO outbox event staged event_id=85b33a38-59d5-4f63-ad41-d180e14ff591 event_type=product.changed aggregate_id=02112603-0102-4b0b-9f26-c08c923a6496 request_id=""
+2026/11/30 11:32:10 INFO outbox event staged event_id=a1bfd041-c575-40d9-a0a6-36a792fa57d3 event_type=inventory.updated aggregate_id=02112603-0102-4b0b-9f26-c08c923a6496 request_id=""
+2026/11/30 11:32:10 INFO outbox event staged event_id=951023ce-30d4-4240-880f-4538dc155560 event_type=product.changed aggregate_id=2d413c66-c4c8-4cef-9aa1-2a99de4c5771 request_id=""
+2026/11/30 11:32:10 INFO outbox event staged event_id=4b8d4786-cdc4-4a09-b1a6-1607ac240f7f event_type=product.changed aggregate_id=c521eca2-a68e-433b-8730-b336cf223836 request_id=""
+2026/11/30 11:32:10 INFO outbox event staged event_id=70367f5d-8a8f-4ff6-87ab-6e8232556e75 event_type=inventory.updated aggregate_id=c521eca2-a68e-433b-8730-b336cf223836 request_id=""
+2026/11/30 11:32:10 INFO outbox event staged event_id=c529bb34-df16-4087-9b0c-98f89d367f61 event_type=product.changed aggregate_id=4302485d-aa6d-46f5-94f4-887ccfdd1e03 request_id=""
+2026/11/30 11:32:10 INFO outbox event staged event_id=0413dd2b-7038-4ad9-8aa7-0a6a179b141f event_type=inventory.updated aggregate_id=4302485d-aa6d-46f5-94f4-887ccfdd1e03 request_id=""
+store settings seeded without overwriting existing data
+
+> ecommerce-base-viewer@0.1.0 test:e2e
+> playwright test e2e/frontend-polish.spec.ts
+
+[WebServer] (node:214901) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:214933) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 2 tests using 1 worker
+
+(node:214972) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [chromium] › e2e/frontend-polish.spec.ts:3:1 › FE: menu mobile, bàn phím, mật khẩu và bố cục 320/375px (852ms)
+  ✓  2 [chromium] › e2e/frontend-polish.spec.ts:52:1 › FE: bộ lọc URL, gallery, đăng nhập quay lại, checkout và quản trị mobile (3.1s)
+
+  2 passed (5.3s)

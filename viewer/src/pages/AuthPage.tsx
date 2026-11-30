@@ -2,10 +2,15 @@ import { useState } from 'react'
 import type { FormEvent } from 'react'
 import { errorMessage } from '../api'
 import { useSession } from '../session'
-import { navigate } from '../hooks'
+import { navigate, useRoute } from '../hooks'
+import { authReturnRoute } from '../catalog-filters'
+import RoomIllustration from '../components/RoomIllustration'
 import { Failure, Field } from '../ui'
 export default function AuthPage({ register }: { register: boolean }) {
   const session = useSession()
+  const route = useRoute()
+  const next = new URLSearchParams(route.split('?')[1] ?? '').get('next')
+  const [showPassword, setShowPassword] = useState(false)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
   const submit = async (event: FormEvent<HTMLFormElement>) => {
@@ -23,7 +28,10 @@ export default function AuthPage({ register }: { register: boolean }) {
       const user = register
         ? await session.register(String(values.get('name')), email, password)
         : await session.login(email, password)
-      navigate(user.role === 'Admin' ? '/admin/products' : '/')
+      navigate(
+        authReturnRoute(route, user.role === 'Admin') ??
+          (user.role === 'Admin' ? '/admin/products' : '/'),
+      )
     } catch (error) {
       setError(errorMessage(error))
     } finally {
@@ -31,8 +39,8 @@ export default function AuthPage({ register }: { register: boolean }) {
     }
   }
   return (
-    <main className="page grid gap-10 lg:grid-cols-2">
-      <section className="py-8">
+    <main className="page auth-layout">
+      <section className="auth-intro">
         <p className="eyebrow">Tài khoản cửa hàng</p>
         <h1 className="mt-4 text-4xl font-medium tracking-tight">
           {register ? 'Tạo một khởi đầu mới.' : 'Chào mừng bạn trở lại.'}
@@ -42,8 +50,11 @@ export default function AuthPage({ register }: { register: boolean }) {
             ? 'Đăng ký để quản lý thông tin cá nhân và địa chỉ nhận hàng của bạn.'
             : 'Đăng nhập để quản lý tài khoản hoặc truy cập khu vực quản trị theo quyền được cấp.'}
         </p>
+        <div className="auth-art">
+          <RoomIllustration />
+        </div>
       </section>
-      <section className="panel">
+      <section className="panel auth-form-panel">
         <h2 className="mb-6 text-xl font-medium">{register ? 'Đăng ký tài khoản' : 'Đăng nhập'}</h2>
         <form className="space-y-5" onSubmit={submit}>
           {register && (
@@ -68,13 +79,21 @@ export default function AuthPage({ register }: { register: boolean }) {
             <input
               className="input"
               name="password"
-              type="password"
+              type={showPassword ? 'text' : 'password'}
               autoComplete={register ? 'new-password' : 'current-password'}
               required
               minLength={register ? 12 : 1}
               maxLength={72}
             />
           </Field>
+          <label className="password-toggle">
+            <input
+              type="checkbox"
+              checked={showPassword}
+              onChange={(e) => setShowPassword(e.target.checked)}
+            />
+            Hiện mật khẩu
+          </label>
           {error && <Failure message={error} />}
           <button className="button-primary w-full" disabled={busy}>
             {busy ? 'Đang xử lý…' : register ? 'Tạo tài khoản' : 'Đăng nhập'}
@@ -84,7 +103,7 @@ export default function AuthPage({ register }: { register: boolean }) {
           {register ? 'Đã có tài khoản?' : 'Chưa có tài khoản?'}{' '}
           <a
             className="font-medium text-[#183c32] underline"
-            href={register ? '#/login' : '#/register'}
+            href={`${register ? '#/login' : '#/register'}${next ? '?next=' + encodeURIComponent(next) : ''}`}
           >
             {register ? 'Đăng nhập' : 'Đăng ký ngay'}
           </a>

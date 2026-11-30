@@ -21,7 +21,7 @@ const messages: Record<string, string> = {
   RATE_LIMITED: 'Bạn đã thử quá nhiều lần. Vui lòng chờ rồi thử lại.',
   LAST_ADMIN: 'Cần giữ ít nhất một quản trị viên đang hoạt động.',
   IDEMPOTENCY_CONFLICT: 'Yêu cầu đã được gửi với nội dung khác. Hãy kiểm tra lại tồn kho.',
-  INSUFFICIENT_STOCK: 'Điều chỉnh này sẽ làm tồn kho âm.',
+  INSUFFICIENT_STOCK: 'Số lượng trong kho không đủ. Vui lòng giảm số lượng rồi thử lại.',
   STOCK_LIMIT: 'Số lượng vượt giới hạn cho phép.',
   COUPON_UNAVAILABLE: 'Coupon đã tắt, hết hạn, hết lượt hoặc đơn chưa đạt mức tối thiểu.',
   COUPON_LIMIT_CONFLICT: 'Giới hạn không được nhỏ hơn số lượt đã sử dụng.',

@@ -20,22 +20,36 @@ export default function ProductReviews({ id }: { id: string }) {
       ) : (
         state.data && (
           <>
-            <p>
-              {state.data.summary.average_rating.toFixed(2)} / 5 · {state.data.summary.count} đánh
-              giá
-            </p>
+            {state.data.summary.count > 0 ? (
+              <p>
+                <span aria-hidden="true" className="text-amber-600">
+                  ★
+                </span>{' '}
+                {state.data.summary.average_rating.toFixed(2)} / 5 · {state.data.summary.count} đánh
+                giá
+              </p>
+            ) : (
+              <div className="rounded-xl bg-stone-50 p-5">
+                <p className="font-medium">Chưa có đánh giá cho sản phẩm này.</p>
+                <p className="mt-2 text-sm text-stone-500">
+                  Đánh giá của khách đã mua sẽ giúp bạn có thêm thông tin khi lựa chọn.
+                </p>
+              </div>
+            )}
             {state.data.items.map((r) => (
               <article className="border-b py-4" key={r.id}>
                 <strong>{r.rating} / 5 · Khách đã mua hàng</strong>
                 <p className="mt-2 whitespace-pre-wrap break-words">{r.content}</p>
               </article>
             ))}
-            <Pagination
-              page={page}
-              pageSize={state.data.page_size}
-              total={state.data.total}
-              change={setPage}
-            />
+            {state.data.total > 0 && (
+              <Pagination
+                page={page}
+                pageSize={state.data.page_size}
+                total={state.data.total}
+                change={setPage}
+              />
+            )}
           </>
         )
       )}

@@ -16,6 +16,8 @@ test('Phase05: order event → worker → notification UI và đánh dấu đã 
   await page.getByRole('button', { name: 'Lưu địa chỉ', exact: true }).click()
   await expect(page.getByText('Địa chỉ kiểm thử worker', { exact: true })).toBeVisible()
   await page.getByRole('link', { name: 'Cửa hàng', exact: true }).click()
+  await page.getByLabel('Tìm sản phẩm', { exact: true }).fill('Halo')
+  await page.getByRole('button', { name: 'Tìm kiếm', exact: true }).click()
   await page.getByRole('heading', { name: 'Đèn bàn Halo', exact: true }).click()
   await page.getByRole('button', { name: 'Thêm vào giỏ hàng', exact: true }).click()
   await expect(page.getByText('Đã thêm vào giỏ hàng.', { exact: false })).toBeVisible()

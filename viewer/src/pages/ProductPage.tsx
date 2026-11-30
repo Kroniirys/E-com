@@ -3,9 +3,13 @@ import ProductReviews from './ProductReviews'
 import { money, errorMessage } from '../api'
 import { useSession } from '../session'
 import type { Product } from '../api'
-import { useCategoryOptions, useLoad } from '../hooks'
+import { useCategoryOptions, useLoad, useRoute } from '../hooks'
+import { catalogReturnHref } from '../catalog-filters'
+import ProductGallery from '../components/ProductGallery'
+import Icon from '../components/Icon'
 import { Failure, Field, Loading, Notice } from '../ui'
 export default function ProductPage({ id }: { id: string }) {
+  const route = useRoute()
   const state = useLoad<Product>(`/api/v1/products/${encodeURIComponent(id)}`, false)
   const categories = useCategoryOptions()
   const { api, user } = useSession()
@@ -27,41 +31,12 @@ export default function ProductPage({ id }: { id: string }) {
   const product = state.data
   return (
     <main className="page">
-      <a href="#/" className="text-sm text-stone-500 hover:underline">
+      <a href={catalogReturnHref(route)} className="breadcrumb-link">
         ← Về danh mục
       </a>
       <div className="mt-7 grid gap-10 lg:grid-cols-2">
-        <div>
-          <div className="grid aspect-square place-items-center overflow-hidden rounded-3xl bg-[#e8edde]">
-            {product.images[0] ? (
-              <img
-                className="size-full object-cover"
-                src={product.images[0].url}
-                alt={product.images[0].alt || product.name}
-                referrerPolicy="no-referrer"
-              />
-            ) : (
-              <span className="text-9xl text-[#80966c]" aria-hidden="true">
-                {product.name.charAt(0)}
-              </span>
-            )}
-          </div>
-          {product.images.length > 1 && (
-            <div className="mt-4 grid grid-cols-3 gap-3">
-              {product.images.slice(1).map((image, index) => (
-                <img
-                  className="aspect-square w-full rounded-xl object-cover"
-                  key={`${image.url}-${index}`}
-                  src={image.url}
-                  alt={image.alt || product.name}
-                  loading="lazy"
-                  referrerPolicy="no-referrer"
-                />
-              ))}
-            </div>
-          )}
-        </div>
-        <section className="py-4">
+        <ProductGallery images={product.images} name={product.name} />
+        <section className="product-details">
           <p className="eyebrow">{product.sku}</p>
           <h1 className="mt-4 text-4xl font-medium tracking-tight">{product.name}</h1>
           <div className="my-6 flex items-center gap-4">
@@ -70,7 +45,8 @@ export default function ProductPage({ id }: { id: string }) {
               <del className="text-stone-400">{money(product.original_price_minor)}</del>
             )}
           </div>
-          <p className="rounded-xl border border-stone-200 bg-white p-4 text-sm">
+          <p className={`product-availability ${product.out_of_stock ? 'is-empty' : ''}`}>
+            <Icon name="box" />
             {product.out_of_stock
               ? 'Sản phẩm hiện đã hết hàng.'
               : `Còn ${product.stock} sản phẩm trong kho.`}
@@ -87,7 +63,7 @@ export default function ProductPage({ id }: { id: string }) {
                 </span>
               ))}
           </div>
-          <div className="mt-8 border-t border-stone-200 pt-5">
+          <div className="product-purchase">
             {error && <Failure message={error} />}
             {added && (
               <Notice>
@@ -136,11 +112,18 @@ export default function ProductPage({ id }: { id: string }) {
                 </button>
               </form>
             ) : (
-              <a href="#/login" className="button-primary inline-block">
+              <a
+                href={`#/login?next=${encodeURIComponent(route)}`}
+                className="button-primary inline-flex"
+              >
                 Đăng nhập để mua hàng
               </a>
             )}
           </div>
+          <p className="purchase-note">
+            <Icon name="check" className="size-4" /> Giá và tồn kho được kiểm tra lại trước khi đặt
+            hàng.
+          </p>
         </section>
       </div>
       <ProductReviews id={id} />

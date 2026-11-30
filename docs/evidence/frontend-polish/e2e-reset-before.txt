@@ -1,0 +1,109 @@
+Running isolated E2E spec: e2e/foundation.spec.ts
+2026/11/30 11:35:53 INFO outbox event staged event_id=5ac6040c-fba1-40fd-aee1-bc0e15873c26 event_type=category.changed aggregate_id=07ff5e9b-0b04-4173-9d73-f53e5fb816ed request_id=""
+2026/11/30 11:35:53 INFO outbox event staged event_id=9d7e87eb-c035-4f7f-944d-0381518628e5 event_type=category.changed aggregate_id=31f01fce-7f0e-4285-a622-d463f878688b request_id=""
+2026/11/30 11:35:53 INFO outbox event staged event_id=0a1a060e-a4b2-4dc4-8f73-ccfe946366de event_type=product.changed aggregate_id=587881bb-ad56-4de1-8416-54e65a946eb5 request_id=""
+2026/11/30 11:35:53 INFO outbox event staged event_id=0ec0a743-e8f7-4df0-83af-d891b225336b event_type=inventory.updated aggregate_id=587881bb-ad56-4de1-8416-54e65a946eb5 request_id=""
+2026/11/30 11:35:53 INFO outbox event staged event_id=3e6713cc-a21b-4fda-9855-dacd53505dce event_type=product.changed aggregate_id=f6065ff7-3e57-4b04-9328-32e556d3aa2d request_id=""
+2026/11/30 11:35:53 INFO outbox event staged event_id=1c9bc920-09e1-4f4b-a2e8-cf66be47c50a event_type=inventory.updated aggregate_id=f6065ff7-3e57-4b04-9328-32e556d3aa2d request_id=""
+2026/11/30 11:35:53 INFO outbox event staged event_id=f25b427a-6c0f-4f85-ba99-5e64d82be02c event_type=product.changed aggregate_id=9e50b1e5-ef57-43e9-ae12-da62db8c5c8f request_id=""
+2026/11/30 11:35:53 INFO outbox event staged event_id=ebde32d7-7b9f-41a3-bf6c-eef39d03a8f4 event_type=product.changed aggregate_id=742d5fab-fbeb-4206-a378-463f721abecb request_id=""
+2026/11/30 11:35:53 INFO outbox event staged event_id=615b44a6-59dd-4699-8d10-ee6504e328a5 event_type=inventory.updated aggregate_id=742d5fab-fbeb-4206-a378-463f721abecb request_id=""
+2026/11/30 11:35:53 INFO outbox event staged event_id=4a87cbf2-5049-47ca-8862-05acf74c964a event_type=product.changed aggregate_id=f8d1da40-0b7b-4f5a-bab2-cb0f5e0391fa request_id=""
+2026/11/30 11:35:53 INFO outbox event staged event_id=262d67cb-c9c0-4196-8df5-9d5df62ac748 event_type=inventory.updated aggregate_id=f8d1da40-0b7b-4f5a-bab2-cb0f5e0391fa request_id=""
+store settings seeded without overwriting existing data
+
+> ecommerce-base-viewer@0.1.0 test:e2e
+> playwright test e2e/foundation.spec.ts
+
+[WebServer] (node:223407) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:223421) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:223545) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [chromium] › e2e/foundation.spec.ts:2:1 › UI đọc backend/database thật và tài liệu API local hoạt động (1.1s)
+
+  1 passed (3.6s)
+Running isolated E2E spec: e2e/frontend-polish.spec.ts
+2026/11/30 11:35:58 INFO outbox event staged event_id=93f58711-f54a-4ef6-82bf-f459f4ef4271 event_type=category.changed aggregate_id=d3de07c2-dd72-4d76-85c5-b8c68efec56d request_id=""
+2026/11/30 11:35:58 INFO outbox event staged event_id=6394e523-fefc-47c5-bfbe-918bbef0cd7b event_type=category.changed aggregate_id=7ffdd2cb-27e1-44f8-80d3-dd12e07e5e9b request_id=""
+2026/11/30 11:35:58 INFO outbox event staged event_id=a6ec7c64-aff4-436b-bab3-5e031c3d0fd2 event_type=product.changed aggregate_id=33aef51d-41eb-41f1-b36f-f34ad18df24e request_id=""
+2026/11/30 11:35:58 INFO outbox event staged event_id=7355f801-dada-4f6b-8f1f-e5f04f6d5e14 event_type=inventory.updated aggregate_id=33aef51d-41eb-41f1-b36f-f34ad18df24e request_id=""
+2026/11/30 11:35:58 INFO outbox event staged event_id=d70fc8f8-d8e5-45a4-868c-1520d276f731 event_type=product.changed aggregate_id=a88ed31e-205f-4fb5-8d1e-d9f5adf9fca2 request_id=""
+2026/11/30 11:35:58 INFO outbox event staged event_id=6ca46578-1602-4bd0-991d-99a9650d350b event_type=inventory.updated aggregate_id=a88ed31e-205f-4fb5-8d1e-d9f5adf9fca2 request_id=""
+2026/11/30 11:35:58 INFO outbox event staged event_id=a7c0d841-fdcf-4a8f-bd58-0afd213c0852 event_type=product.changed aggregate_id=a2eb12b6-4894-42b2-b086-8edac4a5bb21 request_id=""
+2026/11/30 11:35:58 INFO outbox event staged event_id=02c472af-fbc1-4df6-8a46-047f28e36f20 event_type=product.changed aggregate_id=ceb419d9-7fec-46fa-a6a8-b76ce42a4444 request_id=""
+2026/11/30 11:35:58 INFO outbox event staged event_id=a01452db-b7de-4d21-b6d8-96579f82e416 event_type=inventory.updated aggregate_id=ceb419d9-7fec-46fa-a6a8-b76ce42a4444 request_id=""
+2026/11/30 11:35:58 INFO outbox event staged event_id=47732046-ba11-46b2-af60-d8d120cadf07 event_type=product.changed aggregate_id=928c20dc-7dbe-49aa-a6fb-f0a90b467362 request_id=""
+2026/11/30 11:35:58 INFO outbox event staged event_id=be9ec707-69a9-4015-a903-2d9cbd93e8e6 event_type=inventory.updated aggregate_id=928c20dc-7dbe-49aa-a6fb-f0a90b467362 request_id=""
+store settings seeded without overwriting existing data
+
+> ecommerce-base-viewer@0.1.0 test:e2e
+> playwright test e2e/frontend-polish.spec.ts
+
+[WebServer] (node:224004) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:224017) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 2 tests using 1 worker
+
+(node:224052) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [chromium] › e2e/frontend-polish.spec.ts:3:1 › FE: menu mobile, bàn phím, mật khẩu và bố cục 320/375px (841ms)
+  ✘  2 [chromium] › e2e/frontend-polish.spec.ts:52:1 › FE: bộ lọc URL, gallery, đăng nhập quay lại, checkout và quản trị mobile (7.5s)
+
+
+  1) [chromium] › e2e/frontend-polish.spec.ts:52:1 › FE: bộ lọc URL, gallery, đăng nhập quay lại, checkout và quản trị mobile 
+
+    Error: expect(locator).toHaveValue(expected) failed
+
+    Locator:  getByLabel('Tìm sản phẩm', { exact: true })
+    Expected: ""
+    Received: "Từ khóa chưa gửi"
+    Timeout:  5000ms
+
+    Call log:
+      - Expect "toHaveValue" getByLabel('Tìm sản phẩm', { exact: true }) with timeout 5000ms
+      - waiting for getByLabel('Tìm sản phẩm', { exact: true })
+        14 × locator resolved to <input value="" name="q" id="_r_d_" class="input" type="search" maxlength="200" placeholder="Tên sản phẩm hoặc SKU"/>
+           - unexpected value "Từ khóa chưa gửi"
+
+
+      180 |   await page.getByLabel('Tìm sản phẩm', { exact: true }).fill('Từ khóa chưa gửi')
+      181 |   await page.getByRole('button', { name: 'Xóa bộ lọc', exact: true }).click()
+    > 182 |   await expect(page.getByLabel('Tìm sản phẩm', { exact: true })).toHaveValue('')
+          |                                                                  ^
+      183 |   await expect(page).toHaveURL(/#\/$/)
+      184 |   await page.setViewportSize({ width: 1440, height: 1000 })
+      185 |   await page.getByRole('link', { name: 'Tài khoản', exact: true }).click()
+        at /home/dat.nguyen19/personal/E-com/viewer/e2e/frontend-polish.spec.ts:182:66
+
+    Error Context: test-results/frontend-polish-FE-bộ-lọc--0d716-checkout-và-quản-trị-mobile-chromium/error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/frontend-polish-FE-bộ-lọc--0d716-checkout-và-quản-trị-mobile-chromium/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/frontend-polish-FE-bộ-lọc--0d716-checkout-và-quản-trị-mobile-chromium/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › e2e/frontend-polish.spec.ts:52:1 › FE: bộ lọc URL, gallery, đăng nhập quay lại, checkout và quản trị mobile 
+  1 passed (9.9s)
+Traceback (most recent call last):
+  File "/home/dat.nguyen19/personal/E-com/scripts/run-e2e.py", line 87, in <module>
+    subprocess.run(["npm", "run", "test:e2e", "--", selected], env=env, cwd=root/"viewer", check=True)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['npm', 'run', 'test:e2e', '--', 'e2e/frontend-polish.spec.ts']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "/home/dat.nguyen19/personal/E-com/scripts/run-e2e.py", line 26, in <module>
+    subprocess.run([sys.executable, str(Path(__file__).resolve())], env={**os.environ, "E2E_SPEC": spec}, check=True)
+  File "/usr/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/usr/bin/python3', '/home/dat.nguyen19/personal/E-com/scripts/run-e2e.py']' returned non-zero exit status 1.

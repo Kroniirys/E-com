@@ -192,3 +192,11 @@ Hoàn thành P06-01–07 trên branch feat/phase-06-verification-handover, đầ
 - Secret scan local kiểm history/files theo pattern và secret env test, không có finding; phạm vi/giới hạn và việc container Gitleaks bị automatic approval review từ chối ghi rõ trong testing report.
 
 Không xóa queue/volume vận hành, không reset dữ liệu hoặc ghi đè evidence cũ. Chỉ dọn schema và container/network test riêng, giữ named volume. Phase06 chưa commit/push. Base local đã hoàn tất bộ6phase; không đồng nghĩa phát hành public hay tự phê duyệt artifact.
+
+## Hoàn thiện frontend phục vụ đồ án (2026-11-30)
+
+Theo yêu cầu giữ phạm vi cá nhân/đồ án, tiếp tục trau chuốt Viewer thay vì mở rộng vận hành public. [Plan](../plans/07-frontend-polish-plan.md), [báo cáo và ảnh](frontend-polish.md).
+
+- Hoàn thiện storefront, điều hướng mobile, active state, bộ lọc URL/reset, gallery/fallback, auth-return/show password, order progress, notification và quản trị responsive. Không thêm API/dependency hoặc thay logic tiền/stock/idempotency.
+- Đạt 20 unit, contract/lint/typecheck/build/format, 7 native E2E/6 spec và 1 browser E2E qua Nginx. Kiểm bàn phím và 320/375px, long text 120 ký tự, ảnh lỗi, filter back/reload/reset và các luồng mua hàng/admin cũ.
+- Review độc lập không còn finding cụ thể sau sửa lặp. Evidence riêng docs/evidence/frontend-polish, không ghi đè Phase01–06. Branch feat/frontend-polish giữ cả thay đổi Phase06 chưa commit; chưa commit/push.

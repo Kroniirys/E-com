@@ -48,7 +48,9 @@ test('Phase 03: COD, mất response/reload/retry, admin giao hàng và mock th�
   await page.getByRole('button', { name: 'Đặt hàng', exact: true }).click()
   await expect(page.getByRole('button', { name: 'Kiểm tra yêu cầu đặt hàng trước' })).toBeVisible()
   await page.reload()
-  await expect(page.getByText('Giỏ hàng đang trống.', { exact: true })).toBeVisible()
+  await expect(
+    page.getByRole('heading', { name: 'Giỏ hàng đang trống', exact: true }),
+  ).toBeVisible()
   await page.getByRole('button', { name: 'Kiểm tra yêu cầu đặt hàng trước' }).click()
   await expect(page).toHaveURL(new RegExp(`#/orders/${committedOrder}$`))
   await expect(page.getByText('Chưa thanh toán', { exact: true })).toBeVisible()

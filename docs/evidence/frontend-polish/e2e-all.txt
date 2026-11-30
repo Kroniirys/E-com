@@ -1,0 +1,175 @@
+Running isolated E2E spec: e2e/foundation.spec.ts
+2026/11/30 11:37:44 INFO outbox event staged event_id=678f15fa-d631-48f0-878a-6849591d0f92 event_type=category.changed aggregate_id=0300c705-912f-451d-b69f-558c18631292 request_id=""
+2026/11/30 11:37:44 INFO outbox event staged event_id=339fb482-ce5c-4889-a927-cb57a9d5ff11 event_type=category.changed aggregate_id=eb2291fa-7e98-44f5-a37c-b7383d17dc87 request_id=""
+2026/11/30 11:37:44 INFO outbox event staged event_id=4f0e342c-bd4d-4849-93f1-6af23314348b event_type=product.changed aggregate_id=39f7bf25-8005-487c-b9a3-73c380b0fb5b request_id=""
+2026/11/30 11:37:44 INFO outbox event staged event_id=90728cc8-22b7-40d9-9e87-8479f7d45382 event_type=inventory.updated aggregate_id=39f7bf25-8005-487c-b9a3-73c380b0fb5b request_id=""
+2026/11/30 11:37:44 INFO outbox event staged event_id=ef03b98f-8a9d-426a-8ac4-97d5057cf288 event_type=product.changed aggregate_id=5a865410-3db6-487a-936a-e4c4be3ed704 request_id=""
+2026/11/30 11:37:44 INFO outbox event staged event_id=57dc086a-953c-4b28-9ade-b41ebcf3e820 event_type=inventory.updated aggregate_id=5a865410-3db6-487a-936a-e4c4be3ed704 request_id=""
+2026/11/30 11:37:44 INFO outbox event staged event_id=599a65af-44ad-4111-93ad-63f12aa77024 event_type=product.changed aggregate_id=2f79bcfe-44a2-4a0a-bdb3-7f4dcbbb2e45 request_id=""
+2026/11/30 11:37:44 INFO outbox event staged event_id=357c6444-6e00-4480-a179-bcdad9b9eb92 event_type=product.changed aggregate_id=cf1c1a43-5b0d-4acd-98f8-168ee2c1b04f request_id=""
+2026/11/30 11:37:44 INFO outbox event staged event_id=203cff81-ae44-4b1c-bdda-59df1ffc4ac8 event_type=inventory.updated aggregate_id=cf1c1a43-5b0d-4acd-98f8-168ee2c1b04f request_id=""
+2026/11/30 11:37:44 INFO outbox event staged event_id=015494fc-372d-413d-91af-bb29bcaa6675 event_type=product.changed aggregate_id=76b2ac5b-1917-4816-b918-2503f0655c5e request_id=""
+2026/11/30 11:37:44 INFO outbox event staged event_id=1ab7a35b-fb14-424d-8c34-3d66343b257f event_type=inventory.updated aggregate_id=76b2ac5b-1917-4816-b918-2503f0655c5e request_id=""
+store settings seeded without overwriting existing data
+
+> ecommerce-base-viewer@0.1.0 test:e2e
+> playwright test e2e/foundation.spec.ts
+
+[WebServer] (node:228068) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:228081) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:228108) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [chromium] › e2e/foundation.spec.ts:2:1 › UI đọc backend/database thật và tài liệu API local hoạt động (1.1s)
+
+  1 passed (2.4s)
+Running isolated E2E spec: e2e/frontend-polish.spec.ts
+2026/11/30 11:37:48 INFO outbox event staged event_id=14aaef66-6ba9-4416-8b29-20f943ea3a34 event_type=category.changed aggregate_id=cbaa155e-367c-46d1-87dd-4b9b12f88b72 request_id=""
+2026/11/30 11:37:48 INFO outbox event staged event_id=bc0906d9-94bb-4ae5-a1cb-fde7e1f4542f event_type=category.changed aggregate_id=e71d9619-b60d-4146-b6e0-31890213597c request_id=""
+2026/11/30 11:37:48 INFO outbox event staged event_id=1b651963-4b25-46a9-97b4-36f8a9e12f9c event_type=product.changed aggregate_id=8b323064-6108-4cac-afb3-46f96ce82c7c request_id=""
+2026/11/30 11:37:48 INFO outbox event staged event_id=ea24bd6b-126a-443c-a7da-505f8495d21c event_type=inventory.updated aggregate_id=8b323064-6108-4cac-afb3-46f96ce82c7c request_id=""
+2026/11/30 11:37:48 INFO outbox event staged event_id=8e0ece27-f8ac-4afc-ae1c-de91b25b45a2 event_type=product.changed aggregate_id=10076cf9-b1ee-44e8-8cbc-32bf4eceba80 request_id=""
+2026/11/30 11:37:48 INFO outbox event staged event_id=1774fbc6-4bee-4503-a7ed-ac54260facc9 event_type=inventory.updated aggregate_id=10076cf9-b1ee-44e8-8cbc-32bf4eceba80 request_id=""
+2026/11/30 11:37:48 INFO outbox event staged event_id=8607b65b-1dbc-4232-b91e-285f9eec98bd event_type=product.changed aggregate_id=5c492fec-e39b-4a43-ba4d-682b3d673cf0 request_id=""
+2026/11/30 11:37:48 INFO outbox event staged event_id=7b05d448-f226-4338-ab1c-d66942510cc4 event_type=product.changed aggregate_id=b54e5bb2-54c3-4e8b-a26a-a19de60ae8c5 request_id=""
+2026/11/30 11:37:48 INFO outbox event staged event_id=7160197c-5ca0-4c9d-b348-15ca4a120556 event_type=inventory.updated aggregate_id=b54e5bb2-54c3-4e8b-a26a-a19de60ae8c5 request_id=""
+2026/11/30 11:37:48 INFO outbox event staged event_id=89c707f7-119b-40f4-a896-469cdcc545c5 event_type=product.changed aggregate_id=bb4dc692-359a-4ec3-92a8-77f22dc56939 request_id=""
+2026/11/30 11:37:48 INFO outbox event staged event_id=329528a7-a538-4285-9c2d-5df9d1dfa70f event_type=inventory.updated aggregate_id=bb4dc692-359a-4ec3-92a8-77f22dc56939 request_id=""
+store settings seeded without overwriting existing data
+
+> ecommerce-base-viewer@0.1.0 test:e2e
+> playwright test e2e/frontend-polish.spec.ts
+
+[WebServer] (node:228474) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:228531) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 2 tests using 1 worker
+
+(node:228566) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [chromium] › e2e/frontend-polish.spec.ts:3:1 › FE: menu mobile, bàn phím, mật khẩu và bố cục 320/375px (939ms)
+  ✓  2 [chromium] › e2e/frontend-polish.spec.ts:52:1 › FE: bộ lọc URL, gallery, đăng nhập quay lại, checkout và quản trị mobile (3.6s)
+
+  2 passed (6.0s)
+Running isolated E2E spec: e2e/phase02.spec.ts
+2026/11/30 11:37:55 INFO outbox event staged event_id=04b1f8e9-5ba3-4888-83a2-e53005d8a8e0 event_type=category.changed aggregate_id=b422d80a-b041-4676-bae0-c765e045a683 request_id=""
+2026/11/30 11:37:55 INFO outbox event staged event_id=ed58770c-913b-4317-8a7b-9dbbe4c0d5f5 event_type=category.changed aggregate_id=e387bb45-eea6-4c93-b603-67c7daa97455 request_id=""
+2026/11/30 11:37:55 INFO outbox event staged event_id=4a5daa5c-9b24-44f4-b118-46a71c16fc84 event_type=product.changed aggregate_id=7972d4ae-c890-432d-a529-04b8d796455d request_id=""
+2026/11/30 11:37:55 INFO outbox event staged event_id=e0e0a479-32ea-4c87-b2b9-fc1a59aeeab6 event_type=inventory.updated aggregate_id=7972d4ae-c890-432d-a529-04b8d796455d request_id=""
+2026/11/30 11:37:55 INFO outbox event staged event_id=d9275b4e-f737-4b44-ad0d-d5821852b1d4 event_type=product.changed aggregate_id=22c992df-f5f5-4027-b937-5e508b10c219 request_id=""
+2026/11/30 11:37:55 INFO outbox event staged event_id=c599635b-341c-4670-a7fd-eeb2e9c2060f event_type=inventory.updated aggregate_id=22c992df-f5f5-4027-b937-5e508b10c219 request_id=""
+2026/11/30 11:37:55 INFO outbox event staged event_id=18f84621-3858-4ec7-9a54-654d33990d56 event_type=product.changed aggregate_id=886cc01a-7e52-46e8-855d-25b3fd454514 request_id=""
+2026/11/30 11:37:55 INFO outbox event staged event_id=a021353e-ad38-4513-972b-573a99571b61 event_type=product.changed aggregate_id=68f2053e-bf04-4f07-9933-2c657258d921 request_id=""
+2026/11/30 11:37:55 INFO outbox event staged event_id=c2024e83-343e-4fea-9949-60a88c41892e event_type=inventory.updated aggregate_id=68f2053e-bf04-4f07-9933-2c657258d921 request_id=""
+2026/11/30 11:37:55 INFO outbox event staged event_id=c54c0d79-641a-489e-98a9-18a96b704f4e event_type=product.changed aggregate_id=085813d7-755f-4ba6-8614-d60a36b8f85a request_id=""
+2026/11/30 11:37:55 INFO outbox event staged event_id=bcd6b4c7-d9f3-44d3-b88a-bca68d11b5ca event_type=inventory.updated aggregate_id=085813d7-755f-4ba6-8614-d60a36b8f85a request_id=""
+store settings seeded without overwriting existing data
+
+> ecommerce-base-viewer@0.1.0 test:e2e
+> playwright test e2e/phase02.spec.ts
+
+[WebServer] (node:229122) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:229135) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:229183) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [chromium] › e2e/phase02.spec.ts:3:1 › Phase 02: admin CRUD và tồn kho, customer profile, session nhiều tab (6.0s)
+
+  1 passed (7.4s)
+Running isolated E2E spec: e2e/phase03.spec.ts
+2026/11/30 11:38:04 INFO outbox event staged event_id=f3ec1db4-76f6-40f5-af35-f81cbfebb99d event_type=category.changed aggregate_id=d5883441-44e1-434a-8487-9a43d9bd3e1a request_id=""
+2026/11/30 11:38:04 INFO outbox event staged event_id=00875f48-d392-4af2-8978-c6ea9b51a3e7 event_type=category.changed aggregate_id=568c9949-4977-425f-a167-929838ff8236 request_id=""
+2026/11/30 11:38:04 INFO outbox event staged event_id=1d7b0abd-ebf5-461e-9506-b1cea95e8806 event_type=product.changed aggregate_id=35de2d74-efdd-48e7-89e7-6adcf67f11fd request_id=""
+2026/11/30 11:38:04 INFO outbox event staged event_id=ab5693d8-524b-49f4-9e76-6110913d7a30 event_type=inventory.updated aggregate_id=35de2d74-efdd-48e7-89e7-6adcf67f11fd request_id=""
+2026/11/30 11:38:04 INFO outbox event staged event_id=32a59902-6ce7-495c-abf8-8c5b4c56c90e event_type=product.changed aggregate_id=3a6cfa62-176a-4df3-8ede-621b8c9dd5a0 request_id=""
+2026/11/30 11:38:04 INFO outbox event staged event_id=38d89147-a666-4ddd-b2f8-599f0ebe31af event_type=inventory.updated aggregate_id=3a6cfa62-176a-4df3-8ede-621b8c9dd5a0 request_id=""
+2026/11/30 11:38:04 INFO outbox event staged event_id=2130dbc8-c198-4235-bdff-6d1fcf222c8f event_type=product.changed aggregate_id=89d8be21-29b6-4a42-acf2-5c394a937fb8 request_id=""
+2026/11/30 11:38:04 INFO outbox event staged event_id=dc0f1015-8f31-4689-b335-1bcf03b06795 event_type=product.changed aggregate_id=48a1d67c-3df5-4664-b026-4cf441a0fbff request_id=""
+2026/11/30 11:38:04 INFO outbox event staged event_id=8018aa38-ed6c-40fe-8a31-e6645e2f1b01 event_type=inventory.updated aggregate_id=48a1d67c-3df5-4664-b026-4cf441a0fbff request_id=""
+2026/11/30 11:38:04 INFO outbox event staged event_id=5a4ac9ab-b89a-4ade-9aa1-43f4bb193564 event_type=product.changed aggregate_id=3df33441-861a-41ff-9f60-a6f0b1d76b61 request_id=""
+2026/11/30 11:38:04 INFO outbox event staged event_id=97b055e8-4579-4d08-9750-633df47c41e3 event_type=inventory.updated aggregate_id=3df33441-861a-41ff-9f60-a6f0b1d76b61 request_id=""
+store settings seeded without overwriting existing data
+
+> ecommerce-base-viewer@0.1.0 test:e2e
+> playwright test e2e/phase03.spec.ts
+
+[WebServer] (node:229791) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:229804) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:229839) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [chromium] › e2e/phase03.spec.ts:3:1 › Phase 03: COD, mất response/reload/retry, admin giao hàng và mock thất bại rồi thành công (4.3s)
+
+  1 passed (5.8s)
+Running isolated E2E spec: e2e/phase04.spec.ts
+2026/11/30 11:38:11 INFO outbox event staged event_id=0e164e52-2f5b-498d-8a4f-3479fa77d592 event_type=category.changed aggregate_id=8d6a99a0-0cdb-4d25-8b9e-bd23343f33b2 request_id=""
+2026/11/30 11:38:11 INFO outbox event staged event_id=fa5aebba-9765-4cdc-a9cc-b3a206bf7009 event_type=category.changed aggregate_id=3a020ec8-6718-4665-916a-839ccbae47b9 request_id=""
+2026/11/30 11:38:11 INFO outbox event staged event_id=bfc29a7d-bce1-4c61-a8d8-de2adb5f5a3c event_type=product.changed aggregate_id=668ef77e-003e-4345-956d-3b621aa988b1 request_id=""
+2026/11/30 11:38:11 INFO outbox event staged event_id=25616a0b-1f5e-4179-8a23-081796ba27b7 event_type=inventory.updated aggregate_id=668ef77e-003e-4345-956d-3b621aa988b1 request_id=""
+2026/11/30 11:38:11 INFO outbox event staged event_id=ef3ffbd9-04a5-4aba-9db0-dc0b66f556ca event_type=product.changed aggregate_id=2b26361a-398e-4188-8663-0ba9b0346c42 request_id=""
+2026/11/30 11:38:11 INFO outbox event staged event_id=15518174-6cbf-42c1-9ce4-d702228d13f2 event_type=inventory.updated aggregate_id=2b26361a-398e-4188-8663-0ba9b0346c42 request_id=""
+2026/11/30 11:38:11 INFO outbox event staged event_id=a0e5bd14-bd2c-4abd-b561-2f8ad90efccd event_type=product.changed aggregate_id=399d90e0-91a9-4211-b0ad-913409921950 request_id=""
+2026/11/30 11:38:11 INFO outbox event staged event_id=d43839cd-c945-49ee-b69a-606a7e0b5b7c event_type=product.changed aggregate_id=3de6a99e-e215-4cd0-a2b3-23b480c15d5a request_id=""
+2026/11/30 11:38:11 INFO outbox event staged event_id=cb90e9aa-cf14-4481-b396-1f7dbf2fc947 event_type=inventory.updated aggregate_id=3de6a99e-e215-4cd0-a2b3-23b480c15d5a request_id=""
+2026/11/30 11:38:11 INFO outbox event staged event_id=aee6d304-6265-456b-9048-269759b6f389 event_type=product.changed aggregate_id=b0c79759-4910-40ab-b0f2-2ca3a7ef494d request_id=""
+2026/11/30 11:38:11 INFO outbox event staged event_id=18697561-08e2-4860-ab66-4ec3e172a156 event_type=inventory.updated aggregate_id=b0c79759-4910-40ab-b0f2-2ca3a7ef494d request_id=""
+store settings seeded without overwriting existing data
+
+> ecommerce-base-viewer@0.1.0 test:e2e
+> playwright test e2e/phase04.spec.ts
+
+[WebServer] (node:230334) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:230377) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:230408) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [chromium] › e2e/phase04.spec.ts:2:1 › Phase04: coupon checkout, Delivered review, moderation và dashboard (4.0s)
+
+  1 passed (5.4s)
+Running isolated E2E spec: e2e/phase05.spec.ts
+2026/11/30 11:38:18 INFO outbox event staged event_id=de73c2d0-e5ce-40d7-8ea6-ad2c0eeab111 event_type=category.changed aggregate_id=f415b3ac-fecd-4519-a262-7159a480411a request_id=""
+2026/11/30 11:38:18 INFO outbox event staged event_id=12d854f3-ab16-4db8-b539-5c3d6fc95079 event_type=category.changed aggregate_id=f4bfe352-aa42-4f3c-a577-694c7c6cbb0f request_id=""
+2026/11/30 11:38:18 INFO outbox event staged event_id=135bc6ca-c8d7-40cf-b6d5-872b8348add3 event_type=product.changed aggregate_id=d9d5a88a-2bb2-4aae-9750-2c1040245136 request_id=""
+2026/11/30 11:38:18 INFO outbox event staged event_id=b976640a-ed05-4999-a918-6533bb284239 event_type=inventory.updated aggregate_id=d9d5a88a-2bb2-4aae-9750-2c1040245136 request_id=""
+2026/11/30 11:38:18 INFO outbox event staged event_id=1373df20-86aa-4255-8a58-4f234fb853d9 event_type=product.changed aggregate_id=8c7c2e4e-9146-4f18-b9bc-df46ebd3dd6d request_id=""
+2026/11/30 11:38:18 INFO outbox event staged event_id=af671832-45b2-426f-8447-bd05a198761f event_type=inventory.updated aggregate_id=8c7c2e4e-9146-4f18-b9bc-df46ebd3dd6d request_id=""
+2026/11/30 11:38:18 INFO outbox event staged event_id=b571e61a-6d82-45f9-845c-632db92d3e28 event_type=product.changed aggregate_id=a33c0ccb-f883-423b-ab18-047349aadeeb request_id=""
+2026/11/30 11:38:18 INFO outbox event staged event_id=7c1e7e64-5afb-42c2-9cfa-b61054bc7fed event_type=product.changed aggregate_id=5887d29c-0d75-4610-bc69-81bd688cedb3 request_id=""
+2026/11/30 11:38:18 INFO outbox event staged event_id=962cab66-e748-478a-a40e-647072556967 event_type=inventory.updated aggregate_id=5887d29c-0d75-4610-bc69-81bd688cedb3 request_id=""
+2026/11/30 11:38:18 INFO outbox event staged event_id=d05f5525-3bab-409a-b8b1-eac82e1ad2a5 event_type=product.changed aggregate_id=28d6a9ea-a987-4c2b-ab8f-c008beb5bf45 request_id=""
+2026/11/30 11:38:18 INFO outbox event staged event_id=4278863b-e70a-4638-8739-c468f1c7e11e event_type=inventory.updated aggregate_id=28d6a9ea-a987-4c2b-ab8f-c008beb5bf45 request_id=""
+store settings seeded without overwriting existing data
+
+> ecommerce-base-viewer@0.1.0 test:e2e
+> playwright test e2e/phase05.spec.ts
+
+[WebServer] (node:230894) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:230907) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 1 test using 1 worker
+
+(node:230975) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 [chromium] › e2e/phase05.spec.ts:2:1 › Phase05: order event → worker → notification UI và đánh dấu đã đọc (2.4s)
+
+  1 passed (3.7s)

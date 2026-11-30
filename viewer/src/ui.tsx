@@ -1,11 +1,36 @@
 import { Children, cloneElement, useId } from 'react'
 import type { ReactElement, ReactNode } from 'react'
 import type { Page } from './api'
+import Icon from './components/Icon'
 
 export function Loading() {
   return (
-    <div className="rounded-2xl border border-stone-200 bg-white p-8 text-stone-500" role="status">
-      Đang tải dữ liệu…
+    <div className="loading-state" role="status" aria-label="Đang tải dữ liệu">
+      <span className="loading-spinner" aria-hidden="true" />
+      <div>
+        <p>Đang tải dữ liệu…</p>
+        <span className="loading-line" aria-hidden="true" />
+      </div>
+    </div>
+  )
+}
+export function EmptyState({
+  title,
+  description,
+  children,
+}: {
+  title: string
+  description: string
+  children?: ReactNode
+}) {
+  return (
+    <div className="empty-state">
+      <span className="empty-state-icon">
+        <Icon name="bag" className="size-7" />
+      </span>
+      <h2>{title}</h2>
+      <p>{description}</p>
+      {children && <div className="mt-5">{children}</div>}
     </div>
   )
 }
@@ -47,14 +72,25 @@ export function Pagination({
 }) {
   const pages = Math.max(1, Math.ceil(total / pageSize))
   return (
-    <div className="flex flex-wrap items-center justify-between gap-3 py-5 text-sm text-stone-600">
+    <nav aria-label="Phân trang" className="pagination">
       <span>
-        {total} kết quả · Trang {page}/{pages}
+        {total
+          ? `${page <= pages ? (page - 1) * pageSize + 1 : 0}–${page <= pages ? Math.min(page * pageSize, total) : 0}`
+          : '0'}{' '}
+        trên {total} kết quả
       </span>
       <div className="flex gap-2">
-        <button className="button-secondary" disabled={page <= 1} onClick={() => change(page - 1)}>
+        <button
+          className="button-secondary"
+          disabled={page <= 1}
+          onClick={() => change(Math.min(page - 1, pages))}
+        >
           Trang trước
         </button>
+        <span className="pagination-current" aria-live="polite">
+          Trang {page}
+          {page <= pages ? `/${pages}` : ' (đã thay đổi)'}
+        </span>
         <button
           className="button-secondary"
           disabled={page >= pages}
@@ -63,7 +99,7 @@ export function Pagination({
           Trang sau
         </button>
       </div>
-    </div>
+    </nav>
   )
 }
 export function ListState<T>({
@@ -118,13 +154,18 @@ export function Status({ value }: { value: string }) {
     Admin: 'Quản trị viên',
     Customer: 'Khách hàng',
     PaymentPending: 'Chưa thanh toán',
+    Pending: 'Chờ xác nhận',
+    Confirmed: 'Đã xác nhận',
+    Processing: 'Đang xử lý',
+    Shipped: 'Đang giao',
+    Delivered: 'Đã giao',
     Paid: 'Đã thanh toán',
     Failed: 'Thất bại',
     Cancelled: 'Đã hủy',
   }
   return (
     <span
-      className={`inline-flex rounded-full px-2.5 py-1 text-xs ${value === 'Active' ? 'bg-emerald-50 text-emerald-800' : 'bg-stone-100 text-stone-600'}`}
+      className={`status-badge ${['Active', 'Paid', 'Delivered'].includes(value) ? 'status-positive' : ['Pending', 'PaymentPending', 'Confirmed', 'Processing', 'Shipped'].includes(value) ? 'status-pending' : value === 'Failed' ? 'status-negative' : ''}`}
     >
       {labels[value] ?? value}
     </span>

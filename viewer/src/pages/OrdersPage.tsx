@@ -5,7 +5,8 @@ import type { components } from '../api.generated'
 import { useSession } from '../session'
 import { useLoad } from '../hooks'
 import { performIntent, readIntent } from '../intent'
-import { Failure, Field, ListState, Loading, Notice, Pagination, Status } from '../ui'
+import { EmptyState, Failure, Field, ListState, Loading, Notice, Pagination, Status } from '../ui'
+import Icon from '../components/Icon'
 
 type Order = components['schemas']['Order']
 type Attempt = components['schemas']['PaymentAttempt']
@@ -30,7 +31,20 @@ export default function OrdersPage({ id, admin = false }: { id?: string; admin?:
         {(data) => (
           <>
             {data.items.length === 0 ? (
-              <p className="panel">Chưa có đơn hàng.</p>
+              <EmptyState
+                title="Chưa có đơn hàng"
+                description={
+                  admin
+                    ? 'Đơn hàng của khách sẽ xuất hiện tại đây.'
+                    : 'Khám phá cửa hàng và chọn một món đồ bạn yêu thích để bắt đầu.'
+                }
+              >
+                {!admin && (
+                  <a href="#/" className="button-primary">
+                    Tiếp tục mua sắm
+                  </a>
+                )}
+              </EmptyState>
             ) : (
               data.items.map((order) => (
                 <a
@@ -47,7 +61,7 @@ export default function OrdersPage({ id, admin = false }: { id?: string; admin?:
                       </p>
                     </div>
                     <div className="text-right">
-                      <p>{statusNames[order.status]}</p>
+                      <Status value={order.status} />
                       <p className="mt-2 font-semibold">{money(order.total_minor)}</p>
                     </div>
                   </div>
@@ -115,6 +129,15 @@ function OrderDetail({ id, admin }: { id: string; admin: boolean }) {
           {statusNames[o.status]} · {new Date(o.created_at).toLocaleString('vi-VN')}
         </p>
       </header>
+      {!['Cancelled', 'Failed'].includes(o.status) && <OrderProgress status={o.status} />}
+      {['Cancelled', 'Failed'].includes(o.status) && (
+        <div className="panel flex flex-wrap items-center gap-3">
+          <Status value={o.status} />
+          <p className="text-sm text-stone-600">
+            Đơn hàng đã kết thúc. Bạn có thể xem chi tiết ở lịch sử bên dưới.
+          </p>
+        </div>
+      )}
       {error && <Failure message={error} />}
       {notice && <Notice>{notice}</Notice>}
       {pending && (
@@ -288,5 +311,27 @@ function OrderDetail({ id, admin }: { id: string; admin: boolean }) {
         </ol>
       </section>
     </section>
+  )
+}
+
+function OrderProgress({ status }: { status: string }) {
+  const steps = ['Pending', 'Confirmed', 'Processing', 'Shipped', 'Delivered']
+  const current = steps.indexOf(status)
+  return (
+    <ol className="order-progress" aria-label="Tiến trình đơn hàng">
+      {steps.map((step, index) => (
+        <li
+          key={step}
+          className="order-step"
+          data-complete={index <= current}
+          aria-current={index === current ? 'step' : undefined}
+        >
+          <span className="order-step-icon">
+            {index < current ? <Icon name="check" className="size-4" /> : index + 1}
+          </span>
+          <span>{statusNames[step]}</span>
+        </li>
+      ))}
+    </ol>
   )
 }

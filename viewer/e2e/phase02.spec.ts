@@ -43,7 +43,7 @@ test('Phase 02: admin CRUD và tồn kho, customer profile, session nhiều tab'
   await page.getByLabel(/^Danh mục sản phẩm/).selectOption({ label: categoryName })
   await page
     .getByLabel('Mô tả', { exact: true })
-    .fill('Sản phẩm được tạo qua UI và đọc lại từ PostgreSQL thật.')
+    .fill('Sản phẩm <img src=x onerror="window.__xss=1"> từ PostgreSQL thật.')
   await page.getByRole('button', { name: 'Thêm ảnh URL' }).click()
   await page
     .getByLabel('URL ảnh 1', { exact: true })
@@ -126,6 +126,13 @@ test('Phase 02: admin CRUD và tồn kho, customer profile, session nhiều tab'
   await page.screenshot({ path: `${output}/storefront-mobile.png`, fullPage: true })
   await page.getByRole('heading', { name: productName, exact: true }).click()
   await expect(page.getByText('Còn 3 sản phẩm trong kho.', { exact: true })).toBeVisible()
+  await expect(
+    page.getByText('Sản phẩm <img src=x onerror="window.__xss=1"> từ PostgreSQL thật.', {
+      exact: true,
+    }),
+  ).toBeVisible()
+  expect(await page.evaluate(() => '__xss' in window)).toBe(false)
+  await expect(page.locator('img[src="x"]')).toHaveCount(0)
   await expect(page.getByText('150.000 ₫', { exact: true })).toBeVisible()
   const publicProducts = await request.get(`/api/v1/products?q=${encodeURIComponent(productName)}`)
   expect(publicProducts.ok()).toBeTruthy()

@@ -1,0 +1,43 @@
+export type CatalogFilters = { query: string; category: string; sort: string; page: number }
+export function readCatalogFilters(route: string): CatalogFilters {
+  const p = new URLSearchParams(route.split('?')[1] ?? '')
+  const page = Number(p.get('page') || 1)
+  const sort = p.get('sort') || 'created_at'
+  const category = p.get('category_id') || ''
+  return {
+    query: [...(p.get('q') || '').trim()].slice(0, 200).join(''),
+    category: /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(category)
+      ? category
+      : '',
+    sort: ['created_at', 'name', 'price_asc', 'price_desc'].includes(sort) ? sort : 'created_at',
+    page: Number.isInteger(page) && page > 0 && page <= 100000 ? page : 1,
+  }
+}
+export function catalogHref(filters: CatalogFilters): string {
+  const p = new URLSearchParams()
+  if (filters.query) p.set('q', filters.query)
+  if (filters.category) p.set('category_id', filters.category)
+  if (filters.sort !== 'created_at') p.set('sort', filters.sort)
+  if (filters.page > 1) p.set('page', String(filters.page))
+  return '#/' + (p.size ? '?' + p : '')
+}
+export function catalogReturnHref(route: string): string {
+  const from = new URLSearchParams(route.split('?')[1] ?? '').get('from')
+  return from === '/' || from?.startsWith('/?') ? catalogHref(readCatalogFilters(from)) : '#/'
+}
+export function authReturnRoute(route: string, admin: boolean): string | undefined {
+  const next = new URLSearchParams(route.split('?')[1] ?? '').get('next')
+  if (!next) return undefined
+  const path = next.split('?')[0]
+  if (
+    ['/', '/cart', '/orders', '/account', '/notifications'].includes(path) ||
+    /^\/products\/[0-9a-f-]{36}$/i.test(path) ||
+    /^\/orders\/[0-9a-f-]{36}$/i.test(path) ||
+    (admin &&
+      /^\/admin\/(products|categories|inventory|users|orders|coupons|reviews|dashboard)(\/[0-9a-f-]{36})?$/i.test(
+        path,
+      ))
+  )
+    return next
+  return undefined
+}

@@ -1,0 +1,14 @@
+{
+  "unit_tests": 20,
+  "native_e2e_tests": 7,
+  "native_specs": 6,
+  "docker_browser_tests": 1,
+  "lint_typecheck_contract_build_format": "PASS",
+  "responsive_widths": [
+    320,
+    375,
+    1440
+  ],
+  "review": "no remaining concrete finding in reviewed FE scope",
+  "backend_changed_in_this_followup": false
+}

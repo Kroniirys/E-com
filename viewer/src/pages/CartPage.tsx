@@ -5,7 +5,8 @@ import type { Address, Page } from '../api'
 import { useSession } from '../session'
 import { navigate, useLoad } from '../hooks'
 import { performIntent, readIntent } from '../intent'
-import { Failure, Field, Loading } from '../ui'
+import { EmptyState, Failure, Field, Loading } from '../ui'
+import ProductImage from '../components/ProductImage'
 
 type Cart = components['schemas']['Cart']
 type Order = components['schemas']['Order']
@@ -91,12 +92,14 @@ export default function CartPage() {
         state.data && (
           <>
             {state.data.items.length === 0 ? (
-              <section className="panel">
-                <p>Giỏ hàng đang trống.</p>
-                <a className="mt-4 inline-block underline" href="#/">
+              <EmptyState
+                title="Giỏ hàng đang trống"
+                description="Chọn một vài món đồ yêu thích. Bạn có thể xem lại sản phẩm và tổng tiền trước khi đặt hàng."
+              >
+                <a className="button-primary" href="#/">
                   Tiếp tục mua sắm
                 </a>
-              </section>
+              </EmptyState>
             ) : (
               <>
                 <div className="space-y-3">
@@ -105,21 +108,26 @@ export default function CartPage() {
                       className="panel flex flex-wrap items-center justify-between gap-4"
                       key={item.id}
                     >
-                      <div>
-                        <a
-                          className="font-semibold underline"
-                          href={`#/products/${item.product_id}`}
-                        >
-                          {item.name}
-                        </a>
-                        <p className="mt-2 text-sm text-stone-500">
-                          {money(item.unit_price_minor)} / sản phẩm · Tồn kho {item.stock}
-                        </p>
-                        {!item.available && (
-                          <p className="mt-2 text-red-700">
-                            Không đủ hàng hoặc sản phẩm đã ngừng bán. Vui lòng sửa hoặc xóa.
+                      <div className="flex min-w-0 items-center gap-4">
+                        <div className="cart-item-image">
+                          <ProductImage src={item.image_url} alt={item.name} />
+                        </div>
+                        <div className="min-w-0">
+                          <a
+                            className="cart-item-title font-semibold underline"
+                            href={`#/products/${item.product_id}`}
+                          >
+                            {item.name}
+                          </a>
+                          <p className="mt-2 text-sm text-stone-500">
+                            {money(item.unit_price_minor)} / sản phẩm · Tồn kho {item.stock}
                           </p>
-                        )}
+                          {!item.available && (
+                            <p className="mt-2 text-red-700">
+                              Không đủ hàng hoặc sản phẩm đã ngừng bán. Vui lòng sửa hoặc xóa.
+                            </p>
+                          )}
+                        </div>
                       </div>
                       <form
                         className="flex flex-wrap items-end gap-3"

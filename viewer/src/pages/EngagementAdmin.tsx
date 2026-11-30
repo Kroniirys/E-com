@@ -1,10 +1,10 @@
 import { useState } from 'react'
-import { errorMessage } from '../api'
+import { errorMessage, money } from '../api'
 import type { Page } from '../api'
 import type { components } from '../api.generated'
 import { useSession } from '../session'
 import { useLoad } from '../hooks'
-import { Failure, Field, ListState, Loading, Pagination } from '../ui'
+import { EmptyState, Failure, Field, ListState, Loading, Pagination } from '../ui'
 type Coupon = components['schemas']['Coupon']
 type AdminReview = components['schemas']['AdminReview']
 type Dashboard = components['schemas']['Dashboard']
@@ -40,7 +40,7 @@ function DashboardPanel() {
         <Field label="Đến ngày (không bao gồm)">
           <input className="input" name="to" type="date" />
         </Field>
-        <Field label="Múi giờ IANA">
+        <Field label="Múi giờ" hint="Ví dụ: Asia/Ho_Chi_Minh hoặc UTC.">
           <input className="input" name="timezone" defaultValue="Asia/Ho_Chi_Minh" />
         </Field>
         <button className="button-primary">Áp dụng khoảng ngày</button>
@@ -202,13 +202,19 @@ function CouponsPanel() {
       <ListState state={state}>
         {(data) => (
           <>
+            {data.items.length === 0 && (
+              <EmptyState
+                title="Chưa có coupon"
+                description="Tạo mã giảm giá đầu tiên để khách hàng có thể áp dụng khi đặt hàng."
+              />
+            )}
             {data.items.map((c) => (
               <div className="panel flex flex-wrap justify-between gap-4" key={c.id}>
                 <div>
                   <strong>{c.code}</strong>
                   <p>
-                    {c.kind} · {c.value} · Đã dùng {c.used_count}/{c.usage_limit} ·{' '}
-                    {c.enabled ? 'Đang bật' : 'Đang tắt'}
+                    {c.kind === 'Percentage' ? `Giảm ${c.value}%` : `Giảm ${money(c.value)}`} · Đã
+                    dùng {c.used_count}/{c.usage_limit} · {c.enabled ? 'Đang bật' : 'Đang tắt'}
                   </p>
                 </div>
                 <div className="flex gap-3">
@@ -273,6 +279,12 @@ function ReviewsPanel() {
       <ListState state={state}>
         {(data) => (
           <>
+            {data.items.length === 0 && (
+              <EmptyState
+                title="Chưa có đánh giá phù hợp"
+                description="Đánh giá của khách sau khi nhận hàng sẽ xuất hiện tại đây để bạn kiểm duyệt."
+              />
+            )}
             {data.items.map((r) => (
               <article className="panel space-y-4" key={r.id}>
                 <a className="underline break-all" href={`#/products/${r.product_id}`}>

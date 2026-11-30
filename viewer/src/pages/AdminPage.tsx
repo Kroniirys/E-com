@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import OrdersPage from './OrdersPage'
 import EngagementAdmin from './EngagementAdmin'
 import type { FormEvent } from 'react'
@@ -19,45 +19,52 @@ const tabs = [
   { key: 'dashboard', title: 'Tổng quan' },
 ]
 export default function AdminPage({ tab }: { tab: string }) {
+  const activeLink = useRef<HTMLAnchorElement>(null)
+  useEffect(() => {
+    activeLink.current?.scrollIntoView({ block: 'nearest', inline: 'nearest' })
+  }, [tab])
   return (
     <main className="page space-y-7">
       <div>
         <p className="eyebrow">Khu vực quản trị</p>
         <h1 className="mt-3 text-3xl font-medium">Quản lý cửa hàng</h1>
       </div>
-      <nav
-        aria-label="Quản trị cửa hàng"
-        className="flex gap-2 overflow-x-auto rounded-xl border border-stone-200 bg-white p-2"
-      >
-        {tabs.map((item) => (
-          <a
-            href={`#/admin/${item.key}`}
-            key={item.key}
-            aria-current={tab.split('/')[0] === item.key ? 'page' : undefined}
-            className={`shrink-0 rounded-lg px-5 py-3 text-sm ${tab === item.key ? 'bg-[#183c32] text-white' : 'hover:bg-stone-100'}`}
-          >
-            {item.title}
-          </a>
-        ))}
-      </nav>
-      {['coupons', 'reviews', 'dashboard'].includes(tab) ? (
-        <EngagementAdmin key={tab} tab={tab} />
-      ) : tab === 'orders' || tab.startsWith('orders/') ? (
-        <OrdersPage
-          admin
-          id={tab.startsWith('orders/') ? tab.slice('orders/'.length) : undefined}
-        />
-      ) : tab === 'products' ? (
-        <Products />
-      ) : tab === 'categories' ? (
-        <Categories />
-      ) : tab === 'inventory' ? (
-        <Inventory />
-      ) : tab === 'users' ? (
-        <Users />
-      ) : (
-        <Failure message="Không tìm thấy mục quản trị." />
-      )}
+      <div className="admin-layout">
+        <nav aria-label="Quản trị cửa hàng" className="admin-nav">
+          <p className="admin-nav-caption">Không gian quản trị</p>
+          {tabs.map((item) => (
+            <a
+              href={`#/admin/${item.key}`}
+              ref={tab.split('/')[0] === item.key ? activeLink : undefined}
+              key={item.key}
+              aria-current={tab.split('/')[0] === item.key ? 'page' : undefined}
+              className="admin-nav-link"
+            >
+              {item.title}
+            </a>
+          ))}
+        </nav>
+        <div className="admin-content">
+          {['coupons', 'reviews', 'dashboard'].includes(tab) ? (
+            <EngagementAdmin key={tab} tab={tab} />
+          ) : tab === 'orders' || tab.startsWith('orders/') ? (
+            <OrdersPage
+              admin
+              id={tab.startsWith('orders/') ? tab.slice('orders/'.length) : undefined}
+            />
+          ) : tab === 'products' ? (
+            <Products />
+          ) : tab === 'categories' ? (
+            <Categories />
+          ) : tab === 'inventory' ? (
+            <Inventory />
+          ) : tab === 'users' ? (
+            <Users />
+          ) : (
+            <Failure message="Không tìm thấy mục quản trị." />
+          )}
+        </div>
+      </div>
     </main>
   )
 }
@@ -141,7 +148,12 @@ function Products() {
             {data.items.length === 0 ? (
               <div className="empty">Chưa có sản phẩm phù hợp.</div>
             ) : (
-              <div className="table-wrap">
+              <div
+                className="table-wrap"
+                role="region"
+                aria-label="Bảng dữ liệu có thể cuộn"
+                tabIndex={0}
+              >
                 <table>
                   <caption className="sr-only">Danh sách sản phẩm quản trị</caption>
                   <thead>
@@ -420,7 +432,12 @@ function Categories() {
             {data.items.length === 0 ? (
               <div className="empty">Chưa có danh mục.</div>
             ) : (
-              <div className="table-wrap">
+              <div
+                className="table-wrap"
+                role="region"
+                aria-label="Bảng dữ liệu có thể cuộn"
+                tabIndex={0}
+              >
                 <table>
                   <caption className="sr-only">Danh sách danh mục</caption>
                   <thead>
@@ -585,7 +602,12 @@ function Users() {
             {data.items.length === 0 ? (
               <div className="empty">Chưa có người dùng phù hợp.</div>
             ) : (
-              <div className="table-wrap">
+              <div
+                className="table-wrap"
+                role="region"
+                aria-label="Bảng dữ liệu có thể cuộn"
+                tabIndex={0}
+              >
                 <table>
                   <caption className="sr-only">Danh sách người dùng</caption>
                   <thead>
@@ -773,7 +795,12 @@ function Inventory() {
             {data.items.length === 0 ? (
               <div className="empty">Chưa có sản phẩm để quản lý tồn kho.</div>
             ) : (
-              <div className="table-wrap">
+              <div
+                className="table-wrap"
+                role="region"
+                aria-label="Bảng dữ liệu có thể cuộn"
+                tabIndex={0}
+              >
                 <table>
                   <caption className="sr-only">Tồn kho sản phẩm</caption>
                   <thead>
@@ -905,7 +932,12 @@ function StockPanel({
             {data.items.length === 0 ? (
               <div className="empty">Chưa có điều chỉnh nào.</div>
             ) : (
-              <div className="table-wrap">
+              <div
+                className="table-wrap"
+                role="region"
+                aria-label="Bảng dữ liệu có thể cuộn"
+                tabIndex={0}
+              >
                 <table>
                   <caption className="sr-only">Lịch sử điều chỉnh tồn kho</caption>
                   <thead>
