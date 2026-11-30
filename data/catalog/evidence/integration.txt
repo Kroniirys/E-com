@@ -1,0 +1,88 @@
+=== RUN   TestCatalogImportPreviewRepeatAndRollback
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health/live              --> ecommerce.local/base/internal/httpserver.router.func3 (3 handlers)
+[GIN-debug] GET    /health/ready             --> ecommerce.local/base/internal/httpserver.router.func4 (3 handlers)
+[GIN-debug] GET    /api/v1/foundation        --> ecommerce.local/base/internal/httpserver.router.func5 (3 handlers)
+[GIN-debug] GET    /openapi.json             --> ecommerce.local/base/internal/httpserver.router.func6 (3 handlers)
+[GIN-debug] GET    /api/v1/notifications     --> ecommerce.local/base/internal/httpapi.(*API).notificationRoutes.func1 (4 handlers)
+[GIN-debug] POST   /api/v1/notifications/:id/read --> ecommerce.local/base/internal/httpapi.(*API).notificationRoutes.func2 (4 handlers)
+[GIN-debug] GET    /internal/metrics         --> github.com/gin-gonic/gin.WrapF.func1 (3 handlers)
+[GIN-debug] POST   /api/v1/coupons/validate  --> ecommerce.local/base/internal/httpapi.(*API).engagement.func1 (4 handlers)
+[GIN-debug] GET    /api/v1/products/:id/review-eligibility --> ecommerce.local/base/internal/httpapi.(*API).engagement.func2 (4 handlers)
+[GIN-debug] POST   /api/v1/products/:id/reviews --> ecommerce.local/base/internal/httpapi.(*API).engagement.func3 (4 handlers)
+[GIN-debug] GET    /api/v1/me/reviews        --> ecommerce.local/base/internal/httpapi.(*API).engagement.func4 (4 handlers)
+[GIN-debug] DELETE /api/v1/reviews/:id       --> ecommerce.local/base/internal/httpapi.(*API).engagement.func5 (4 handlers)
+[GIN-debug] GET    /api/v1/products/:id/reviews --> ecommerce.local/base/internal/httpapi.(*API).engagement.func6 (3 handlers)
+[GIN-debug] GET    /api/v1/admin/coupons     --> ecommerce.local/base/internal/httpapi.(*API).engagement.func7 (4 handlers)
+[GIN-debug] GET    /api/v1/admin/coupons/:id --> ecommerce.local/base/internal/httpapi.(*API).engagement.func8 (4 handlers)
+[GIN-debug] POST   /api/v1/admin/coupons     --> ecommerce.local/base/internal/httpapi.(*API).engagement.func9 (4 handlers)
+[GIN-debug] PUT    /api/v1/admin/coupons/:id --> ecommerce.local/base/internal/httpapi.(*API).engagement.func10 (4 handlers)
+[GIN-debug] DELETE /api/v1/admin/coupons/:id --> ecommerce.local/base/internal/httpapi.(*API).engagement.func11 (4 handlers)
+[GIN-debug] GET    /api/v1/admin/reviews     --> ecommerce.local/base/internal/httpapi.(*API).engagement.func12 (4 handlers)
+[GIN-debug] PATCH  /api/v1/admin/reviews/:id/moderation --> ecommerce.local/base/internal/httpapi.(*API).engagement.func13 (4 handlers)
+[GIN-debug] GET    /api/v1/admin/dashboard   --> ecommerce.local/base/internal/httpapi.(*API).engagement.func14 (4 handlers)
+[GIN-debug] GET    /api/v1/cart              --> ecommerce.local/base/internal/httpapi.(*API).commerce.func1 (5 handlers)
+[GIN-debug] DELETE /api/v1/cart              --> ecommerce.local/base/internal/httpapi.(*API).commerce.func2 (5 handlers)
+[GIN-debug] POST   /api/v1/cart/items        --> ecommerce.local/base/internal/httpapi.(*API).commerce.func3 (5 handlers)
+[GIN-debug] PUT    /api/v1/cart/items/:id    --> ecommerce.local/base/internal/httpapi.(*API).commerce.func4 (5 handlers)
+[GIN-debug] DELETE /api/v1/cart/items/:id    --> ecommerce.local/base/internal/httpapi.(*API).commerce.func5 (5 handlers)
+[GIN-debug] POST   /api/v1/orders            --> ecommerce.local/base/internal/httpapi.(*API).commerce.func6 (5 handlers)
+[GIN-debug] GET    /api/v1/orders            --> ecommerce.local/base/internal/httpapi.(*API).commerce.func7 (5 handlers)
+[GIN-debug] GET    /api/v1/orders/:id        --> ecommerce.local/base/internal/httpapi.(*API).commerce.func8 (5 handlers)
+[GIN-debug] POST   /api/v1/orders/:id/cancel --> ecommerce.local/base/internal/httpapi.(*API).commerce.func9 (5 handlers)
+[GIN-debug] GET    /api/v1/admin/orders      --> ecommerce.local/base/internal/httpapi.(*API).commerce.func10 (5 handlers)
+[GIN-debug] GET    /api/v1/admin/orders/:id  --> ecommerce.local/base/internal/httpapi.(*API).commerce.func11 (5 handlers)
+[GIN-debug] PATCH  /api/v1/admin/orders/:id/status --> ecommerce.local/base/internal/httpapi.(*API).commerce.func12 (5 handlers)
+[GIN-debug] POST   /api/v1/orders/:id/payment-attempts --> ecommerce.local/base/internal/httpapi.(*API).commerce.func13 (5 handlers)
+[GIN-debug] POST   /api/v1/payment-attempts/:id/simulate --> ecommerce.local/base/internal/httpapi.(*API).commerce.func14 (5 handlers)
+[GIN-debug] POST   /api/v1/auth/register     --> ecommerce.local/base/internal/httpapi.(*API).Register.func1 (3 handlers)
+[GIN-debug] POST   /api/v1/auth/login        --> ecommerce.local/base/internal/httpapi.(*API).Register.func2 (3 handlers)
+[GIN-debug] POST   /api/v1/auth/refresh      --> ecommerce.local/base/internal/httpapi.(*API).Register.func3 (3 handlers)
+[GIN-debug] POST   /api/v1/auth/logout       --> ecommerce.local/base/internal/httpapi.(*API).Register.func4 (3 handlers)
+[GIN-debug] GET    /api/v1/auth/me           --> ecommerce.local/base/internal/httpapi.(*API).Register.func5 (4 handlers)
+[GIN-debug] POST   /api/v1/auth/change-password --> ecommerce.local/base/internal/httpapi.(*API).Register.func6 (4 handlers)
+[GIN-debug] PATCH  /api/v1/me                --> ecommerce.local/base/internal/httpapi.(*API).Register.func7 (4 handlers)
+[GIN-debug] GET    /api/v1/me/addresses      --> ecommerce.local/base/internal/httpapi.(*API).Register.func8 (4 handlers)
+[GIN-debug] POST   /api/v1/me/addresses      --> ecommerce.local/base/internal/httpapi.(*API).Register.func9 (4 handlers)
+[GIN-debug] PUT    /api/v1/me/addresses/:id  --> ecommerce.local/base/internal/httpapi.(*API).Register.func10 (4 handlers)
+[GIN-debug] DELETE /api/v1/me/addresses/:id  --> ecommerce.local/base/internal/httpapi.(*API).Register.func11 (4 handlers)
+[GIN-debug] GET    /api/v1/products          --> ecommerce.local/base/internal/httpapi.(*API).Register.func12 (3 handlers)
+[GIN-debug] GET    /api/v1/products/:id      --> ecommerce.local/base/internal/httpapi.(*API).Register.func13 (3 handlers)
+[GIN-debug] GET    /api/v1/categories        --> ecommerce.local/base/internal/httpapi.(*API).categories-fm (3 handlers)
+[GIN-debug] GET    /api/v1/categories/:id    --> ecommerce.local/base/internal/httpapi.(*API).Register.func14 (3 handlers)
+[GIN-debug] GET    /api/v1/admin/users       --> ecommerce.local/base/internal/httpapi.(*API).Register.func15 (4 handlers)
+[GIN-debug] GET    /api/v1/admin/users/:id   --> ecommerce.local/base/internal/httpapi.(*API).Register.func16 (4 handlers)
+[GIN-debug] POST   /api/v1/admin/users       --> ecommerce.local/base/internal/httpapi.(*API).Register.func17 (4 handlers)
+[GIN-debug] PUT    /api/v1/admin/users/:id   --> ecommerce.local/base/internal/httpapi.(*API).Register.func18 (4 handlers)
+[GIN-debug] DELETE /api/v1/admin/users/:id   --> ecommerce.local/base/internal/httpapi.(*API).Register.func19 (4 handlers)
+[GIN-debug] GET    /api/v1/admin/products    --> ecommerce.local/base/internal/httpapi.(*API).Register.func20 (4 handlers)
+[GIN-debug] GET    /api/v1/admin/products/:id --> ecommerce.local/base/internal/httpapi.(*API).Register.func21 (4 handlers)
+[GIN-debug] POST   /api/v1/admin/products    --> ecommerce.local/base/internal/httpapi.(*API).Register.func22 (4 handlers)
+[GIN-debug] PUT    /api/v1/admin/products/:id --> ecommerce.local/base/internal/httpapi.(*API).Register.func23 (4 handlers)
+[GIN-debug] DELETE /api/v1/admin/products/:id --> ecommerce.local/base/internal/httpapi.(*API).Register.func24 (4 handlers)
+[GIN-debug] GET    /api/v1/admin/categories  --> ecommerce.local/base/internal/httpapi.(*API).categories-fm (4 handlers)
+[GIN-debug] POST   /api/v1/admin/categories  --> ecommerce.local/base/internal/httpapi.(*API).Register.func25 (4 handlers)
+[GIN-debug] PUT    /api/v1/admin/categories/:id --> ecommerce.local/base/internal/httpapi.(*API).Register.func26 (4 handlers)
+[GIN-debug] DELETE /api/v1/admin/categories/:id --> ecommerce.local/base/internal/httpapi.(*API).Register.func27 (4 handlers)
+[GIN-debug] GET    /api/v1/admin/inventory   --> ecommerce.local/base/internal/httpapi.(*API).Register.func28 (4 handlers)
+[GIN-debug] GET    /api/v1/admin/inventory/:id/history --> ecommerce.local/base/internal/httpapi.(*API).Register.func29 (4 handlers)
+[GIN-debug] POST   /api/v1/admin/inventory/adjustments --> ecommerce.local/base/internal/httpapi.(*API).Register.func30 (4 handlers)
+2026/11/30 15:46:44 INFO outbox event staged event_id=00c57ff6-fedf-4aa0-b852-9369f086076d event_type=category.changed aggregate_id=30fa0988-4cfe-4d12-9900-f3ddde14c2a3 request_id=""
+2026/11/30 15:46:44 INFO outbox event staged event_id=a7eaf8b9-9109-4531-8e8a-bacd3c69a601 event_type=category.changed aggregate_id=08936afd-3e76-46c0-aab9-e7a0c42a2525 request_id=""
+2026/11/30 15:46:44 INFO outbox event staged event_id=105eb064-af17-48de-87e9-799bc18b4ae6 event_type=category.changed aggregate_id=ac88d820-47d0-4fa6-b172-d359ef27f536 request_id=""
+2026/11/30 15:46:44 INFO outbox event staged event_id=80eb6c71-9755-4988-9d5d-e849828dff5b event_type=category.changed aggregate_id=54c67a8d-a423-45ab-9481-2c296bb1ac4c request_id=""
+2026/11/30 15:46:44 INFO outbox event staged event_id=dc6a4391-f8c1-466e-9fa4-f106be0846f1 event_type=category.changed aggregate_id=aa467c54-55c8-45ed-9fae-dc3d96d30a77 request_id=""
+2026/11/30 15:46:44 INFO outbox event staged event_id=40f2bb7b-83c7-4cdb-be16-0ce652a6964e event_type=category.changed aggregate_id=67adb647-e35c-431f-8d6d-ca0824e4109c request_id=""
+2026/11/30 15:46:44 INFO outbox event staged event_id=580ce4cb-f9d8-4ae5-ba8c-f143a0af08f7 event_type=category.changed aggregate_id=12ca4f53-11bc-4ff5-946f-d25541462c2e request_id=""
+2026/11/30 15:46:44 INFO outbox event staged event_id=c2ef0440-521b-41d7-8de4-5def8ae054f7 event_type=category.changed aggregate_id=e839041f-85e0-415a-af4d-7826448fac2e request_id=""
+2026/11/30 15:46:44 INFO outbox event staged event_id=89158bbd-9202-4e37-ab31-42d121cef103 event_type=category.changed aggregate_id=08b154b3-d2e7-4d0b-95b4-1e1a0226fda0 request_id=""
+2026/11/30 15:46:44 INFO outbox event staged event_id=848643b0-a6b5-43ab-b2c8-391961f136d9 event_type=product.changed aggregate_id=0f5ac2d7-86ff-4c06-abe6-05b2718cc089 request_id=""
+2026/11/30 15:46:44 INFO outbox event staged event_id=90a9f7a7-3326-4f6b-8a4d-4cf907b3a23e event_type=inventory.updated aggregate_id=0f5ac2d7-86ff-4c06-abe6-05b2718cc089 request_id=""
+2026/11/30 15:46:44 INFO outbox event staged event_id=fad724d3-a195-4e98-846d-f5340c5f5c49 event_type=product.changed aggregate_id=e3f1cf43-b9c3-4c1c-92f8-cc35aef4f255 request_id=""
+2026/11/30 15:46:44 INFO outbox event staged event_id=129dfff8-c1d0-40bf-8405-72bf7e51c4dc event_type=inventory.updated aggregate_id=0f5ac2d7-86ff-4c06-abe6-05b2718cc089 request_id=""
+--- PASS: TestCatalogImportPreviewRepeatAndRollback (0.58s)
+PASS
+ok  	ecommerce.local/base/tests/integration	0.583s

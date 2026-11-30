@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "imported_products": 48,
+  "stock_matches_manifest": true,
+  "image_rows": 90,
+  "initial_stock_ledger_rows": 44,
+  "zero_stock_products": 4
+}

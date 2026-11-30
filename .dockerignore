@@ -7,3 +7,5 @@ was/bin
 docs/evidence
 
 *.tsbuildinfo
+
+viewer/public/catalog-demo

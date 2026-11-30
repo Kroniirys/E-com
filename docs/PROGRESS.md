@@ -200,3 +200,10 @@ Theo yêu cầu giữ phạm vi cá nhân/đồ án, tiếp tục trau chuốt V
 - Hoàn thiện storefront, điều hướng mobile, active state, bộ lọc URL/reset, gallery/fallback, auth-return/show password, order progress, notification và quản trị responsive. Không thêm API/dependency hoặc thay logic tiền/stock/idempotency.
 - Đạt 20 unit, contract/lint/typecheck/build/format, 7 native E2E/6 spec và 1 browser E2E qua Nginx. Kiểm bàn phím và 320/375px, long text 120 ký tự, ảnh lỗi, filter back/reload/reset và các luồng mua hàng/admin cũ.
 - Review độc lập không còn finding cụ thể sau sửa lặp. Evidence riêng docs/evidence/frontend-polish, không ghi đè Phase01–06. Branch feat/frontend-polish giữ cả thay đổi Phase06 chưa commit; chưa commit/push.
+
+## Bộ dữ liệu catalog có ảnh (2026-11-30)
+
+- Đã tổng hợp [nguồn và giấy phép](../data/catalog/SOURCES.md); chọn Amazon Berkeley Objects với giấy phép hiện tại CC BY 4.0, lưu bản giấy phép và ghi công.
+- [Thư mục catalog](../data/catalog/README.md) có 48 sản phẩm/7 nhóm/90 ảnh local, bản ghi gốc và manifest SHA-256. Giá VND và tồn kho ghi rõ giả lập; không nhập tài khoản/review/đơn hàng hoặc cam kết vận chuyển/bảo hành bên ngoài.
+- Go `cmd/importcatalog` validate offline/preview mặc định chỉ đọc, chỉ cho DB loopback `_test` được chỉ định rõ; apply tạo mới qua catalog/inventory service, transaction chung, không sửa SKU cũ hoặc reset tồn kho. Có unit/race/integration cho guard, rollback và replay sau điều chỉnh stock.
+- Viewer chuẩn bị ảnh local và ghi công khi dev/build, Docker copy assets; ảnh hiển thị trọn khung. Import thật DB test riêng đạt 48 product/90 image row/44 ledger; import lại bỏ qua 48 SKU. Browser kiểm 90 hash ảnh qua Nginx, gallery/desktop/mobile đạt. [Evidence và giới hạn](../data/catalog/evidence/README.md). Review sub-agent không có lỗi chặn; chưa commit/push.

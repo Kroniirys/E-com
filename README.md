@@ -25,6 +25,7 @@ E-com/
 │   ├── package.json / package-lock.json
 │   ├── Dockerfile
 │   └── nginx.conf
+├── data/catalog/              # Catalog demo, ảnh local, nguồn và công cụ import DB test
 ├── docs/                      # Yêu cầu, thiết kế và evidence dùng chung
 ├── plans/                     # Plan tổng và 6 phase
 ├── scripts/run-e2e.py          # Điều phối WAS + Viewer
@@ -36,6 +37,10 @@ E-com/
 Go module chỉ nằm trong `was/`; chạy lệnh Go trực tiếp từ đó. Npm project chỉ nằm trong `viewer/`. Root Makefile hỗ trợ chạy tất cả các lệnh điều phối từ thư mục gốc.
 
 Contract chuẩn: [was/api/openapi.yaml](was/api/openapi.yaml). WAS embed contract vào binary; Viewer sinh `viewer/src/api.generated.ts` từ cùng file, không giữ bản contract thứ hai. Mã nghiệp vụ của hai phần không phụ thuộc chéo vào nhau.
+
+## Dữ liệu sản phẩm có ảnh
+
+[Bộ catalog demo](data/catalog/README.md) gồm 48 sản phẩm, 7 nhóm nội thất/đồ gia dụng và 90 ảnh local từ ABO, kèm giấy phép và nguồn. Giá VND/tồn kho giả lập. Công cụ `was/cmd/importcatalog` hỗ trợ validate offline, preview chỉ đọc và import chỉ thêm mới vào DB `_test`. Không reset dữ liệu cũ. Viewer tự chuẩn bị ảnh khi dev/build và hiển thị ghi công cuối trang.
 
 ## Chạy native
 

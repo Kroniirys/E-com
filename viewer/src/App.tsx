@@ -138,6 +138,7 @@ function Workspace() {
           <a href="#/">Khám phá bộ sưu tập</a>
           <a href="#/system">Trạng thái hệ thống</a>
           <a href="/api-docs/index.html">Tài liệu API ↗</a>
+          <a href="/catalog-demo/index.html">Nguồn ảnh và dữ liệu</a>
         </nav>
         <p className="footer-note">Dự án thương mại điện tử · Phiên bản đồ án</p>
       </footer>

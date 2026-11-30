@@ -1,0 +1,20 @@
+{
+  "preview": {
+    "applied": false,
+    "categories_to_create": 7,
+    "products_to_create": 48,
+    "existing_skus_skipped": 0
+  },
+  "apply": {
+    "applied": true,
+    "categories_to_create": 7,
+    "products_to_create": 48,
+    "existing_skus_skipped": 0
+  },
+  "repeat": {
+    "applied": true,
+    "categories_to_create": 0,
+    "products_to_create": 0,
+    "existing_skus_skipped": 48
+  }
+}

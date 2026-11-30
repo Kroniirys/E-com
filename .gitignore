@@ -15,3 +15,6 @@ viewer/public/api-docs/swagger-ui.css
 viewer/public/api-docs/favicon-32x32.png
 
 *.tsbuildinfo
+
+# Generated from the attributed catalog snapshot
+viewer/public/catalog-demo/

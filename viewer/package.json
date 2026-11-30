@@ -10,16 +10,17 @@
     "prepare-docs": "node scripts/prepare-docs.mjs",
     "generate:api": "openapi-typescript ../was/api/openapi.yaml -o src/api.generated.ts",
     "validate:api": "redocly lint ../was/api/openapi.yaml --config .redocly.yaml",
-    "predev": "npm run prepare-docs && npm run generate:api",
+    "predev": "npm run prepare-docs && npm run prepare-catalog && npm run generate:api",
     "dev": "vite",
-    "prebuild": "npm run prepare-docs && npm run generate:api",
+    "prebuild": "npm run prepare-docs && npm run prepare-catalog && npm run generate:api",
     "build": "tsc -b && vite build",
     "typecheck": "tsc -b",
     "lint": "eslint .",
     "test": "vitest run",
     "test:e2e": "playwright test",
     "format": "prettier --write src e2e *.config.ts",
-    "format:check": "prettier --check src e2e *.config.ts"
+    "format:check": "prettier --check src e2e *.config.ts",
+    "prepare-catalog": "node scripts/prepare-catalog.mjs"
   },
   "dependencies": {
     "react": "19.3.1",
