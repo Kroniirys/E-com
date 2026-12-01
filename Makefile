@@ -10,7 +10,7 @@ up:
 down:
 	docker compose down
 
-build run worker migrate-up seed test reset-test format test-integration test-helper:
+build run worker migrate-up seed test reset-test format test-integration test-helper cli:
 	$(MAKE) -C was GO="$(GO)" $@
 
 was-check:

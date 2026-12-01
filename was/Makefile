@@ -2,10 +2,12 @@ GO ?= go
 -include ../.env
 export
 
-.PHONY: build run worker migrate-up seed test vet check format test-integration reset-test
+.PHONY: build run worker migrate-up seed test vet check format test-integration reset-test cli
 
 build:
 	mkdir -p bin
+	CGO_ENABLED=0 $(GO) build -trimpath -o bin/ecom ./cmd/ecom
+	CGO_ENABLED=0 $(GO) build -trimpath -o bin/importcatalog ./cmd/importcatalog
 	CGO_ENABLED=0 $(GO) build -trimpath -o bin/api ./cmd/api
 	CGO_ENABLED=0 $(GO) build -trimpath -o bin/worker ./cmd/worker
 	CGO_ENABLED=0 $(GO) build -trimpath -o bin/migrate ./cmd/migrate
@@ -14,16 +16,16 @@ build:
 	CGO_ENABLED=0 $(GO) build -trimpath -o bin/events ./cmd/events
 
 run:
-	$(GO) run ./cmd/api
+	$(GO) run ./cmd/ecom api
 
 worker:
-	$(GO) run ./cmd/worker
+	$(GO) run ./cmd/ecom worker
 
 migrate-up:
-	$(GO) run ./cmd/migrate up
+	$(GO) run ./cmd/ecom migrate up
 
 seed:
-	$(GO) run ./cmd/seed
+	$(GO) run ./cmd/ecom seed
 
 test:
 	$(GO) test ./...
@@ -45,3 +47,6 @@ reset-test:
 .PHONY: test-helper
 test-helper:
 	CGO_ENABLED=0 $(GO) build -trimpath -o bin/testscope ./cmd/testscope
+
+cli:
+	$(GO) run ./cmd/ecom $(ARGS)

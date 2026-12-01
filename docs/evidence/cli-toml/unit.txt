@@ -1,0 +1,40 @@
+?   	ecommerce.local/base/api	[no test files]
+?   	ecommerce.local/base/cmd/api	[no test files]
+?   	ecommerce.local/base/cmd/ecom	[no test files]
+?   	ecommerce.local/base/cmd/events	[no test files]
+?   	ecommerce.local/base/cmd/healthcheck	[no test files]
+?   	ecommerce.local/base/cmd/importcatalog	[no test files]
+?   	ecommerce.local/base/cmd/loadfixture	[no test files]
+?   	ecommerce.local/base/cmd/migrate	[no test files]
+?   	ecommerce.local/base/cmd/seed	[no test files]
+?   	ecommerce.local/base/cmd/testscope	[no test files]
+?   	ecommerce.local/base/cmd/worker	[no test files]
+?   	ecommerce.local/base/internal/bootstrap	[no test files]
+ok  	ecommerce.local/base/internal/catalogimport	0.187s
+ok  	ecommerce.local/base/internal/cli	0.006s
+ok  	ecommerce.local/base/internal/config	0.006s
+?   	ecommerce.local/base/internal/database	[no test files]
+?   	ecommerce.local/base/internal/httpapi	[no test files]
+ok  	ecommerce.local/base/internal/httpserver	0.005s
+ok  	ecommerce.local/base/internal/infrastructure/rabbitmq	3.008s
+ok  	ecommerce.local/base/internal/modules/admin	0.013s
+?   	ecommerce.local/base/internal/modules/auth	[no test files]
+?   	ecommerce.local/base/internal/modules/cart	[no test files]
+ok  	ecommerce.local/base/internal/modules/catalog	0.003s
+ok  	ecommerce.local/base/internal/modules/coupons	0.003s
+?   	ecommerce.local/base/internal/modules/inventory	[no test files]
+?   	ecommerce.local/base/internal/modules/notifications	[no test files]
+ok  	ecommerce.local/base/internal/modules/orders	0.003s
+?   	ecommerce.local/base/internal/modules/payments	[no test files]
+ok  	ecommerce.local/base/internal/modules/reviews	0.002s
+ok  	ecommerce.local/base/internal/modules/users	0.002s
+?   	ecommerce.local/base/internal/platform/cache	[no test files]
+?   	ecommerce.local/base/internal/platform/idempotency	[no test files]
+?   	ecommerce.local/base/internal/platform/limit	[no test files]
+?   	ecommerce.local/base/internal/platform/metrics	[no test files]
+ok  	ecommerce.local/base/internal/platform/money	0.003s
+?   	ecommerce.local/base/internal/platform/outbox	[no test files]
+?   	ecommerce.local/base/internal/platform/problem	[no test files]
+ok  	ecommerce.local/base/internal/runtime	0.038s
+ok  	ecommerce.local/base/internal/worker	0.003s
+ok  	ecommerce.local/base/migrations	0.002s

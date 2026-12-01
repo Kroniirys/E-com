@@ -18,3 +18,8 @@ viewer/public/api-docs/favicon-32x32.png
 
 # Generated from the attributed catalog snapshot
 viewer/public/catalog-demo/
+
+# Private runtime TOML files
+config.toml
+was/configs/config.toml
+was/configs/*.local.toml

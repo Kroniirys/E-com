@@ -4,3 +4,7 @@
 bin
 coverage.out
 *.log
+
+# Never include private runtime configuration in build contexts.
+**/config.toml
+**/*.local.toml

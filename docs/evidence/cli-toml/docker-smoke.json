@@ -1,0 +1,8 @@
+{
+  "api_readiness": "PASS",
+  "worker_readiness": "PASS",
+  "env_overrides_toml_version_and_port": "PASS",
+  "seed_kept_native_store_data": "PASS",
+  "config_check_both_profiles": "PASS",
+  "legacy_healthchecks_and_unified_migrate": "PASS"
+}

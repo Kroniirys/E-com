@@ -207,3 +207,10 @@ Theo yêu cầu giữ phạm vi cá nhân/đồ án, tiếp tục trau chuốt V
 - [Thư mục catalog](../data/catalog/README.md) có 48 sản phẩm/7 nhóm/90 ảnh local, bản ghi gốc và manifest SHA-256. Giá VND và tồn kho ghi rõ giả lập; không nhập tài khoản/review/đơn hàng hoặc cam kết vận chuyển/bảo hành bên ngoài.
 - Go `cmd/importcatalog` validate offline/preview mặc định chỉ đọc, chỉ cho DB loopback `_test` được chỉ định rõ; apply tạo mới qua catalog/inventory service, transaction chung, không sửa SKU cũ hoặc reset tồn kho. Có unit/race/integration cho guard, rollback và replay sau điều chỉnh stock.
 - Viewer chuẩn bị ảnh local và ghi công khi dev/build, Docker copy assets; ảnh hiển thị trọn khung. Import thật DB test riêng đạt 48 product/90 image row/44 ledger; import lại bỏ qua 48 SKU. Browser kiểm 90 hash ảnh qua Nginx, gallery/desktop/mobile đạt. [Evidence và giới hạn](../data/catalog/evidence/README.md). Review sub-agent không có lỗi chặn; chưa commit/push.
+
+## Cobra CLI và TOML runtime config (2026-12-01)
+
+- Thêm `cmd/ecom` dùng Cobra, Viper Source riêng cho từng command tree. Thứ tự flag > env > TOML > mặc định; file mẫu nhóm app/http/database/auth/redis/cache/payments/broker/worker/healthcheck/seed/test. Không dump secret, từ chối file lỗi/key lạ/type sai; không hot reload.
+- API/worker/migrate/seed/events/healthcheck/importcatalog dùng chung runner; binary cũ giữ tương thích. Makefile và Docker build thêm CLI, image đóng gói TOML mẫu; private config được loại khỏi Git/build context.
+- Toàn bộ Go unit/vet/build và race config/CLI đạt. Native TOML-only API/worker, login/catalog/health/migrate/seed và Docker read-only TOML + env override đã kiểm. Schema/contract/nghiệp vụ không đổi; chưa thêm pprof/Grafana hoặc trang monitor.
+- [Hướng dẫn](configuration.md), [plan](../plans/08-cli-toml-config-plan.md), [kết quả/giới hạn](evidence/cli-toml/README.md). Chưa commit/push.

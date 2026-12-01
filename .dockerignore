@@ -9,3 +9,7 @@ docs/evidence
 *.tsbuildinfo
 
 viewer/public/catalog-demo
+
+# Never include private runtime configuration in build contexts.
+**/config.toml
+**/*.local.toml

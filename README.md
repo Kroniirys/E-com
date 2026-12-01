@@ -8,8 +8,9 @@ Workspace tách rõ hai phần: **WAS là backend Go**, **Viewer là frontend Re
 E-com/
 ├── was/                       # Backend
 │   ├── api/                   # OpenAPI và Go embed
-│   ├── cmd/                   # api, worker, migrate, seed, healthcheck
-│   ├── internal/              # config, database, httpserver, runtime
+│   ├── cmd/                   # ecom CLI và binary tương thích
+│   ├── configs/               # TOML mẫu; file cấu hình riêng không commit
+│   ├── internal/              # CLI, config, database, httpserver, runtime
 │   ├── migrations/            # SQL migration có version
 │   ├── tests/integration/     # PostgreSQL integration tests
 │   ├── scripts/               # Runner test backend
@@ -41,6 +42,10 @@ Contract chuẩn: [was/api/openapi.yaml](was/api/openapi.yaml). WAS embed contra
 ## Dữ liệu sản phẩm có ảnh
 
 [Bộ catalog demo](data/catalog/README.md) gồm 48 sản phẩm, 7 nhóm nội thất/đồ gia dụng và 90 ảnh local từ ABO, kèm giấy phép và nguồn. Giá VND/tồn kho giả lập. Công cụ `was/cmd/importcatalog` hỗ trợ validate offline, preview chỉ đọc và import chỉ thêm mới vào DB `_test`. Không reset dữ liệu cũ. Viewer tự chuẩn bị ảnh khi dev/build và hiển thị ghi công cuối trang.
+
+## CLI và cấu hình TOML
+
+WAS đã tích hợp Cobra/Viper: `was/bin/ecom api`, `worker`, `migrate`, `seed`, `events`, `healthcheck`, `importcatalog`. Cấu hình qua `--config <file.toml>` với thứ tự flag → env → TOML → mặc định. Xem [hướng dẫn và mapping cấu hình](docs/configuration.md), [file mẫu](was/configs/config.example.toml). Binary cũ và env Docker vẫn được hỗ trợ.
 
 ## Chạy native
 

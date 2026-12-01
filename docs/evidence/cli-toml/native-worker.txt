@@ -1,0 +1,2 @@
+{"time":"2026-12-01T13:52:03.616123181+07:00","level":"INFO","msg":"worker started","mode":"relay-and-consumers"}
+{"time":"2026-12-01T13:52:04.069600534+07:00","level":"INFO","msg":"worker shutdown complete"}

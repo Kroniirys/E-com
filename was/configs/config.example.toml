@@ -1,0 +1,56 @@
+# Copy to configs/config.toml for native use. Keep private configuration out of Git.
+# Precedence: explicit CLI flag > nonempty environment variable > TOML > code defaults.
+[app]
+environment = "development"
+version = "phase06"
+
+[http]
+address = ":8080"
+allowed_origins = ["http://localhost:5173", "http://localhost:8081"]
+trusted_proxies = []
+request_timeout = "5s"
+shutdown_timeout = "10s"
+
+[database]
+# Supply DATABASE_URL through the environment or a private TOML file.
+url = ""
+timeout = "3s"
+
+[auth]
+# Supply AUTH_JWT_SECRET through the environment (at least 32 bytes).
+jwt_secret = ""
+
+[redis]
+url = "redis://127.0.0.1:56379/0"
+rate_limit_prefix = "ecommerce:rate:"
+
+[cache]
+enabled = true
+
+[payments]
+mock_enabled = true
+
+[broker]
+# Supply RABBITMQ_URL through the environment or a private TOML file.
+url = ""
+prefix = "ecommerce"
+
+[worker]
+http_address = ":8082"
+
+[healthcheck]
+url = "http://127.0.0.1:8080/health/ready"
+
+[seed]
+store_name = "E-commerce Base"
+shipping_fee_vnd = 30000
+demo_data = false
+phase04_data = false
+admin_email = "admin@example.test"
+admin_password = ""
+customer_email = "customer@example.test"
+customer_password = ""
+
+[test]
+# Only used by explicit test catalog import. Never falls back to database.url.
+database_url = ""

@@ -1,0 +1,11 @@
+{
+  "config_check_profiles": "PASS",
+  "migrate_seed_and_legacy_migrate": "PASS",
+  "reset_cleanup_and_invalid_boolean_guards": "PASS",
+  "offline_catalog": "PASS",
+  "native_api_and_legacy_worker_toml_only": "PASS",
+  "healthcheck_and_event_inspect": "PASS",
+  "toml_version_and_zero_shipping_fee": "PASS",
+  "seeded_catalog_and_login": "PASS",
+  "owned_processes_stopped": "PASS"
+}
