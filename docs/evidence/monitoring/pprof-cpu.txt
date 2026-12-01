@@ -1,0 +1,163 @@
+File: ecom
+Build ID: 2d37f517f71fae4cb7f7b1133a4839494f4c961e
+Type: cpu
+Time: 2026-12-01 14:24:43 +07
+Duration: 2s, Total samples = 210ms (10.50%)
+Showing nodes accounting for 210ms, 100% of 210ms total
+      flat  flat%   sum%        cum   cum%
+      40ms 19.05% 19.05%       40ms 19.05%  internal/runtime/syscall/linux.Syscall6
+      20ms  9.52% 28.57%       20ms  9.52%  runtime.pcvalue
+      10ms  4.76% 33.33%       10ms  4.76%  crypto/internal/fips140/hmac.(*HMAC).Sum
+      10ms  4.76% 38.10%      160ms 76.19%  ecommerce.local/base/internal/httpapi.(*API).products
+      10ms  4.76% 42.86%       10ms  4.76%  encoding/json/internal/jsonwire.ConsumeSimpleString (inline)
+      10ms  4.76% 47.62%       20ms  9.52%  encoding/json/jsontext.(*decoderState).consumeValue
+      10ms  4.76% 52.38%       50ms 23.81%  fmt.(*pp).printArg
+      10ms  4.76% 57.14%       10ms  4.76%  gorm.io/gorm.(*Statement).AddClauseIfNotExists
+      10ms  4.76% 61.90%       10ms  4.76%  runtime.(*mheap).allocSpan
+      10ms  4.76% 66.67%       10ms  4.76%  runtime.acquirem (inline)
+      10ms  4.76% 71.43%       10ms  4.76%  runtime.adjustframe
+      10ms  4.76% 76.19%       10ms  4.76%  runtime.mallocgcSmallNoScanSC4
+      10ms  4.76% 80.95%       20ms  9.52%  runtime.mallocgcSmallScanNoHeaderSC7
+      10ms  4.76% 85.71%       20ms  9.52%  runtime.mallocgcSmallScanSlowPath
+      10ms  4.76% 90.48%       20ms  9.52%  runtime.scanObject
+      10ms  4.76% 95.24%       10ms  4.76%  runtime.spanClass.sizeclass (inline)
+      10ms  4.76%   100%       10ms  4.76%  runtime.stackpoolalloc
+         0     0%   100%       20ms  9.52%  bufio.(*Writer).Flush
+         0     0%   100%       10ms  4.76%  context.WithCancel
+         0     0%   100%       10ms  4.76%  context.withCancel (inline)
+         0     0%   100%       10ms  4.76%  crypto/internal/fips140/pbkdf2.Key[go.shape.interface { BlockSize int; Reset; Size int; Sum []uint8; Write  }]
+         0     0%   100%       10ms  4.76%  crypto/pbkdf2.Key[go.shape.interface { BlockSize int; Reset; Size int; Sum []uint8; Write  }]
+         0     0%   100%       10ms  4.76%  database/sql.(*DB).BeginTx
+         0     0%   100%       10ms  4.76%  database/sql.(*DB).BeginTx.func1
+         0     0%   100%       10ms  4.76%  database/sql.(*DB).begin
+         0     0%   100%       10ms  4.76%  database/sql.(*DB).conn
+         0     0%   100%       30ms 14.29%  database/sql.(*DB).queryDC
+         0     0%   100%       30ms 14.29%  database/sql.(*DB).queryDC.func1
+         0     0%   100%       10ms  4.76%  database/sql.(*DB).retry
+         0     0%   100%       30ms 14.29%  database/sql.(*Tx).QueryContext
+         0     0%   100%       30ms 14.29%  database/sql.ctxDriverQuery
+         0     0%   100%       30ms 14.29%  database/sql.withLock
+         0     0%   100%      160ms 76.19%  ecommerce.local/base/internal/httpapi.(*API).Register.func12
+         0     0%   100%       10ms  4.76%  ecommerce.local/base/internal/httpapi.page
+         0     0%   100%      170ms 80.95%  ecommerce.local/base/internal/httpserver.router.func1
+         0     0%   100%       10ms  4.76%  ecommerce.local/base/internal/httpserver.router.func1.1
+         0     0%   100%      160ms 76.19%  ecommerce.local/base/internal/httpserver.router.func2
+         0     0%   100%      140ms 66.67%  ecommerce.local/base/internal/modules/catalog.(*Service).Products
+         0     0%   100%      140ms 66.67%  ecommerce.local/base/internal/platform/cache.Read[go.shape.struct { Items []ecommerce.local/base/internal/modules/catalog.Product "json:\"items\""; Page int "json:\"page\""; PageSize int "json:\"page_size\""; Total int64 "json:\"total\"" }]
+         0     0%   100%      130ms 61.90%  ecommerce.local/base/internal/platform/cache.Read[go.shape.struct { Items []ecommerce.local/base/internal/modules/catalog.Product "json:\"items\""; Page int "json:\"page\""; PageSize int "json:\"page_size\""; Total int64 "json:\"total\"" }].func1
+         0     0%   100%       10ms  4.76%  ecommerce.local/base/internal/platform/metrics.HTTP
+         0     0%   100%       20ms  9.52%  encoding/json.Unmarshal (inline)
+         0     0%   100%       20ms  9.52%  encoding/json/jsontext.(*decoderState).ReadValue
+         0     0%   100%       20ms  9.52%  encoding/json/v2.Unmarshal
+         0     0%   100%       10ms  4.76%  encoding/json/v2.makeSliceArshaler.func3
+         0     0%   100%       10ms  4.76%  encoding/json/v2.makeStringArshaler.func2
+         0     0%   100%       20ms  9.52%  encoding/json/v2.makeStructArshaler.func3
+         0     0%   100%       20ms  9.52%  encoding/json/v2.unmarshalDecode
+         0     0%   100%       40ms 19.05%  fmt.(*fmt).fmtS
+         0     0%   100%       40ms 19.05%  fmt.(*fmt).padString
+         0     0%   100%       10ms  4.76%  fmt.(*pp).doPrint
+         0     0%   100%       40ms 19.05%  fmt.(*pp).doPrintf
+         0     0%   100%       40ms 19.05%  fmt.(*pp).fmtString
+         0     0%   100%       40ms 19.05%  fmt.(*pp).handleMethods
+         0     0%   100%       40ms 19.05%  fmt.Errorf (inline)
+         0     0%   100%       10ms  4.76%  fmt.Sprint
+         0     0%   100%       40ms 19.05%  fmt.errorf
+         0     0%   100%       10ms  4.76%  github.com/gin-gonic/gin.(*Context).GetQuery
+         0     0%   100%       10ms  4.76%  github.com/gin-gonic/gin.(*Context).GetQueryArray (inline)
+         0     0%   100%      170ms 80.95%  github.com/gin-gonic/gin.(*Context).Next
+         0     0%   100%       10ms  4.76%  github.com/gin-gonic/gin.(*Context).Query (inline)
+         0     0%   100%       10ms  4.76%  github.com/gin-gonic/gin.(*Context).initQueryCache
+         0     0%   100%      170ms 80.95%  github.com/gin-gonic/gin.(*Engine).ServeHTTP
+         0     0%   100%      170ms 80.95%  github.com/gin-gonic/gin.(*Engine).handleHTTPRequest
+         0     0%   100%       20ms  9.52%  github.com/jackc/pgx/v5.(*Conn).Query
+         0     0%   100%       10ms  4.76%  github.com/jackc/pgx/v5.ConnectConfig
+         0     0%   100%       10ms  4.76%  github.com/jackc/pgx/v5.connect
+         0     0%   100%       20ms  9.52%  github.com/jackc/pgx/v5/pgconn.(*PgConn).ExecStatement
+         0     0%   100%       10ms  4.76%  github.com/jackc/pgx/v5/pgconn.(*PgConn).execExtendedPrefix
+         0     0%   100%       10ms  4.76%  github.com/jackc/pgx/v5/pgconn.(*PgConn).execExtendedSuffix
+         0     0%   100%       10ms  4.76%  github.com/jackc/pgx/v5/pgconn.(*PgConn).flushWithPotentialWriteReadDeadlock
+         0     0%   100%       10ms  4.76%  github.com/jackc/pgx/v5/pgconn.(*PgConn).scramAuth
+         0     0%   100%       10ms  4.76%  github.com/jackc/pgx/v5/pgconn.(*scramClient).clientFinalMessage
+         0     0%   100%       10ms  4.76%  github.com/jackc/pgx/v5/pgconn.ConnectConfig
+         0     0%   100%       10ms  4.76%  github.com/jackc/pgx/v5/pgconn.connectOne
+         0     0%   100%       10ms  4.76%  github.com/jackc/pgx/v5/pgconn.connectPreferred
+         0     0%   100%       10ms  4.76%  github.com/jackc/pgx/v5/pgconn/ctxwatch.(*ContextWatcher).Watch
+         0     0%   100%       10ms  4.76%  github.com/jackc/pgx/v5/pgproto3.(*Frontend).Flush
+         0     0%   100%       30ms 14.29%  github.com/jackc/pgx/v5/stdlib.(*Conn).QueryContext
+         0     0%   100%       10ms  4.76%  github.com/jackc/pgx/v5/stdlib.connector.Connect
+         0     0%   100%       10ms  4.76%  github.com/redis/go-redis/v9.(*Client).Process
+         0     0%   100%       10ms  4.76%  github.com/redis/go-redis/v9.(*baseClient)._process
+         0     0%   100%       10ms  4.76%  github.com/redis/go-redis/v9.(*baseClient)._process.func1
+         0     0%   100%       10ms  4.76%  github.com/redis/go-redis/v9.(*baseClient).process
+         0     0%   100%       10ms  4.76%  github.com/redis/go-redis/v9.(*baseClient).processCommand
+         0     0%   100%       10ms  4.76%  github.com/redis/go-redis/v9.(*baseClient).processStartingAt
+         0     0%   100%       10ms  4.76%  github.com/redis/go-redis/v9.(*baseClient).processWithRetry
+         0     0%   100%       10ms  4.76%  github.com/redis/go-redis/v9.(*baseClient).withConn
+         0     0%   100%       10ms  4.76%  github.com/redis/go-redis/v9.(*hooksMixin).processHook
+         0     0%   100%       10ms  4.76%  github.com/redis/go-redis/v9.cmdable.Get (inline)
+         0     0%   100%       10ms  4.76%  github.com/redis/go-redis/v9/internal/pool.(*Conn).WithWriter
+         0     0%   100%       10ms  4.76%  gorm.io/gorm.(*DB).Begin
+         0     0%   100%       90ms 42.86%  gorm.io/gorm.(*DB).Pluck
+         0     0%   100%      140ms 66.67%  gorm.io/gorm.(*DB).Transaction
+         0     0%   100%       40ms 19.05%  gorm.io/gorm.(*Statement).Parse (inline)
+         0     0%   100%       40ms 19.05%  gorm.io/gorm.(*Statement).ParseWithSpecialTableName
+         0     0%   100%       80ms 38.10%  gorm.io/gorm.(*processor).Execute
+         0     0%   100%       10ms  4.76%  gorm.io/gorm/callbacks.BuildQuerySQL
+         0     0%   100%       40ms 19.05%  gorm.io/gorm/callbacks.Query
+         0     0%   100%       40ms 19.05%  gorm.io/gorm/schema.ParseWithSpecialTableName
+         0     0%   100%       30ms 14.29%  internal/poll.(*FD).Write
+         0     0%   100%       30ms 14.29%  internal/poll.ignoringEINTRIO (inline)
+         0     0%   100%       10ms  4.76%  internal/runtime/maps.(*Map).growToSmall
+         0     0%   100%       10ms  4.76%  internal/runtime/maps.newGroups (inline)
+         0     0%   100%       10ms  4.76%  internal/runtime/maps.newarray
+         0     0%   100%       10ms  4.76%  internal/runtime/syscall/linux.EpollWait
+         0     0%   100%       30ms 14.29%  net.(*conn).Write
+         0     0%   100%       30ms 14.29%  net.(*netFD).Write
+         0     0%   100%      190ms 90.48%  net/http.(*conn).serve
+         0     0%   100%       10ms  4.76%  net/http.(*response).finishRequest
+         0     0%   100%       10ms  4.76%  net/http.checkConnErrorWriter.Write
+         0     0%   100%      170ms 80.95%  net/http.serverHandler.ServeHTTP
+         0     0%   100%       10ms  4.76%  net/url.(*URL).Query
+         0     0%   100%       10ms  4.76%  net/url.ParseQuery (inline)
+         0     0%   100%       10ms  4.76%  net/url.parseQuery
+         0     0%   100%       10ms  4.76%  runtime.(*mcache).nextFree
+         0     0%   100%       10ms  4.76%  runtime.(*mcache).refill
+         0     0%   100%       10ms  4.76%  runtime.(*mcentral).cacheSpan
+         0     0%   100%       10ms  4.76%  runtime.(*mcentral).grow
+         0     0%   100%       10ms  4.76%  runtime.(*mheap).alloc
+         0     0%   100%       10ms  4.76%  runtime.(*mheap).alloc.func1
+         0     0%   100%       10ms  4.76%  runtime.(*unwinder).init (inline)
+         0     0%   100%       10ms  4.76%  runtime.(*unwinder).initAt
+         0     0%   100%       10ms  4.76%  runtime.(*unwinder).next
+         0     0%   100%       20ms  9.52%  runtime.(*unwinder).resolveInternal
+         0     0%   100%       10ms  4.76%  runtime.convTnoptr
+         0     0%   100%       40ms 19.05%  runtime.copystack
+         0     0%   100%       10ms  4.76%  runtime.findRunnable
+         0     0%   100%       20ms  9.52%  runtime.funcspdelta (inline)
+         0     0%   100%       10ms  4.76%  runtime.gcAssistAlloc
+         0     0%   100%       10ms  4.76%  runtime.gcAssistAlloc.func2
+         0     0%   100%       10ms  4.76%  runtime.gcAssistAlloc1
+         0     0%   100%       10ms  4.76%  runtime.gcBgMarkWorker
+         0     0%   100%       10ms  4.76%  runtime.gcBgMarkWorker.func2
+         0     0%   100%       10ms  4.76%  runtime.gcDrain
+         0     0%   100%       10ms  4.76%  runtime.gcDrainMarkWorkerDedicated (inline)
+         0     0%   100%       10ms  4.76%  runtime.gcDrainN
+         0     0%   100%       10ms  4.76%  runtime.goexit0
+         0     0%   100%       20ms  9.52%  runtime.mallocgc
+         0     0%   100%       10ms  4.76%  runtime.mallocgcSmallScanNoHeader
+         0     0%   100%       10ms  4.76%  runtime.mallocgcSmallScanNoHeaderSC4
+         0     0%   100%       10ms  4.76%  runtime.mallocgcSmallScanNoHeaderSC6
+         0     0%   100%       10ms  4.76%  runtime.mapassign_faststr
+         0     0%   100%       10ms  4.76%  runtime.mcall
+         0     0%   100%       10ms  4.76%  runtime.netpoll
+         0     0%   100%       10ms  4.76%  runtime.newarray
+         0     0%   100%       40ms 19.05%  runtime.newstack
+         0     0%   100%       10ms  4.76%  runtime.schedule
+         0     0%   100%       10ms  4.76%  runtime.stackalloc
+         0     0%   100%       10ms  4.76%  runtime.stackcacherefill
+         0     0%   100%       30ms 14.29%  runtime.systemstack
+         0     0%   100%       10ms  4.76%  runtime.tryDeferToSpanScan
+         0     0%   100%       30ms 14.29%  syscall.RawSyscall6
+         0     0%   100%       30ms 14.29%  syscall.Syscall
+         0     0%   100%       30ms 14.29%  syscall.Write (inline)
+         0     0%   100%       30ms 14.29%  syscall.write

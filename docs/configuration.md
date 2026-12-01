@@ -83,3 +83,7 @@ Muốn dùng file riêng trong Compose, tạo override local với bind mount re
 File `config.toml`, `was/configs/*.local.toml` được Git ignore; cả hai Docker build context loại `**/config.toml` và `**/*.local.toml`. Chỉ file mẫu được đóng gói. Không commit cấu hình thật; private TOML đặt ngoài repo cũng được hỗ trợ.
 
 Nguồn tham khảo: [Viper: precedence và TOML](https://github.com/spf13/viper), [Cobra: command/flag](https://github.com/spf13/cobra). Kết quả kiểm chứng được ghi riêng tại `docs/evidence/cli-toml/`.
+
+## Monitor và profiling
+
+Các nhóm TOML `monitoring` và `profiling` đã được bổ sung, cùng flag `--pprof-enabled`. Xem [monitor thống nhất](monitoring.md) để cấu hình URL nội bộ, cổng pprof và cách đọc profile. Viewer hiển thị trực tiếp trạng thái/biểu đồ từ Prometheus qua WAS; không dùng dashboard bên ngoài.

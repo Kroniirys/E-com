@@ -214,3 +214,10 @@ Theo yêu cầu giữ phạm vi cá nhân/đồ án, tiếp tục trau chuốt V
 - API/worker/migrate/seed/events/healthcheck/importcatalog dùng chung runner; binary cũ giữ tương thích. Makefile và Docker build thêm CLI, image đóng gói TOML mẫu; private config được loại khỏi Git/build context.
 - Toàn bộ Go unit/vet/build và race config/CLI đạt. Native TOML-only API/worker, login/catalog/health/migrate/seed và Docker read-only TOML + env override đã kiểm. Schema/contract/nghiệp vụ không đổi; chưa thêm pprof/Grafana hoặc trang monitor.
 - [Hướng dẫn](configuration.md), [plan](../plans/08-cli-toml-config-plan.md), [kết quả/giới hạn](evidence/cli-toml/README.md). Chưa commit/push.
+
+## Monitor thống nhất của dự án (2026-12-01)
+
+- Theo yêu cầu chốt, không dùng Grafana. Trang `/#/admin/monitor` của Viewer là giao diện duy nhất để xem trạng thái và biểu đồ; API Admin đọc Prometheus bằng query cố định.
+- Bổ sung histogram HTTP, heap/goroutine, kết nối broker của Worker; snapshot 6 trạng thái/14 metrics với history 15 phút, no-data/partial/gap rõ ràng, polling 15 giây và cảnh báo khi giữ dữ liệu cũ. Không đổi schema nghiệp vụ v5; OpenAPI 0.6.0 có68route.
+- pprof mặc định tắt, API/Worker có listener riêng local, giới hạn thời lượng, đóng cùng lifecycle; không proxy qua Viewer. Chẩn đoán Go đặt trong mục tùy chọn, không cần mở dashboard ngoài để xem metrics.
+- Đã kiểm unit/race/vet/contract/build, integration quyền, Docker và Chrome desktop/mobile; thực nghiệm Prometheus stop/recovery và đọc profile CPU/heap. [Hướng dẫn](monitoring.md), [plan](../plans/09-project-monitoring-plan.md), [evidence](evidence/monitoring/README.md). Chưa commit/push, giữ thay đổi Cobra/TOML hiện có.

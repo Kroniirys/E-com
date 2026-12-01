@@ -54,3 +54,15 @@ customer_password = ""
 [test]
 # Only used by explicit test catalog import. Never falls back to database.url.
 database_url = ""
+
+[profiling]
+enabled = false
+api_address = "127.0.0.1:6060"
+worker_address = "127.0.0.1:6061"
+
+[monitoring]
+enabled = true
+prometheus_url = "http://127.0.0.1:9090"
+worker_url = "http://127.0.0.1:8082/health/ready"
+api_pprof_url = "http://127.0.0.1:6060/debug/pprof/"
+worker_pprof_url = "http://127.0.0.1:6061/debug/pprof/"

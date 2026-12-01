@@ -2,7 +2,7 @@
   "openapi": "3.0.3",
   "info": {
     "title": "E-commerce Base API",
-    "version": "0.5.0",
+    "version": "0.6.0",
     "description": "E-commerce Base Phase01–05, các endpoint đã hiện thực; worker và metrics trên network nội bộ/local."
   },
   "servers": [
@@ -31,6 +31,10 @@
     {
       "name": "Phase 05",
       "description": "Cache, reliable worker và notification đã triển khai"
+    },
+    {
+      "name": "Monitoring",
+      "description": "Giám sát dành cho Admin và chẩn đoán local"
     }
   ],
   "paths": {
@@ -8534,6 +8538,114 @@
           }
         }
       }
+    },
+    "/api/v1/admin/monitor": {
+      "get": {
+        "operationId": "get_api_v1_admin_monitor",
+        "summary": "Snapshot monitor tổng hợp",
+        "description": "Quyền Admin. Chỉ đọc, không nhận query; truy vấn Prometheus cố định với history 15 phút. Dịch vụ lỗi hoặc chưa có mẫu được ghi rõ, không thay bằng số 0.",
+        "tags": [
+          "Monitoring"
+        ],
+        "x-implemented": true,
+        "x-required-role": "admin",
+        "security": [
+          {
+            "bearerAuth": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Thành công",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "data": {
+                      "$ref": "#/components/schemas/MonitorSnapshot"
+                    }
+                  },
+                  "required": [
+                    "data"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Đầu vào không hợp lệ",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Chưa xác thực",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Không có quyền",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Không tồn tại hoặc chưa triển khai",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Xung đột trạng thái/stock/version/key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Vượt giới hạn",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Dependency chưa sẵn sàng",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        }
+      }
     }
   },
   "components": {
@@ -10554,6 +10666,158 @@
           "from",
           "to",
           "timezone"
+        ],
+        "additionalProperties": false
+      },
+      "MonitorPoint": {
+        "type": "object",
+        "properties": {
+          "timestamp": {
+            "type": "number",
+            "format": "double"
+          },
+          "value": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          }
+        },
+        "required": [
+          "timestamp",
+          "value"
+        ],
+        "additionalProperties": false
+      },
+      "MonitorMetric": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "unit": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "ok",
+              "no_data",
+              "unavailable"
+            ]
+          },
+          "value": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "history": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MonitorPoint"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "unit",
+          "status",
+          "value",
+          "history"
+        ],
+        "additionalProperties": false
+      },
+      "MonitorHealth": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "up",
+              "down",
+              "unknown"
+            ]
+          },
+          "source": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "status",
+          "source"
+        ],
+        "additionalProperties": false
+      },
+      "MonitorTool": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": [
+          "id",
+          "url"
+        ],
+        "additionalProperties": false
+      },
+      "MonitorSnapshot": {
+        "type": "object",
+        "properties": {
+          "enabled": {
+            "type": "boolean"
+          },
+          "collected_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "range_seconds": {
+            "type": "integer"
+          },
+          "refresh_seconds": {
+            "type": "integer"
+          },
+          "services": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MonitorHealth"
+            }
+          },
+          "metrics": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MonitorMetric"
+            }
+          },
+          "tools": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MonitorTool"
+            }
+          },
+          "warnings": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "enabled",
+          "collected_at",
+          "range_seconds",
+          "refresh_seconds",
+          "services",
+          "metrics",
+          "tools",
+          "warnings"
         ],
         "additionalProperties": false
       }

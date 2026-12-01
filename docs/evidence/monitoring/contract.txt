@@ -1,0 +1,9 @@
+
+> ecommerce-base-viewer@0.1.0 validate:api
+> redocly lint ../was/api/openapi.yaml --config .redocly.yaml
+
+validating ../was/api/openapi.yaml...
+../was/api/openapi.yaml: validated in 77ms
+
+Woohoo! Your API description is valid. 🎉
+

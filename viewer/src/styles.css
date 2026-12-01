@@ -1323,3 +1323,74 @@ input[type='checkbox'] {
   max-width: 100%;
   overflow-wrap: anywhere;
 }
+
+.monitor-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.monitor-health-grid,
+.monitor-metric-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+.monitor-health {
+  min-width: 0;
+}
+.monitor-state {
+  margin-top: 12px;
+  font-weight: 600;
+}
+.monitor-state-up {
+  color: #37633a;
+}
+.monitor-state-down {
+  color: #9f3027;
+}
+.monitor-state-unknown {
+  color: #7a5d14;
+}
+.monitor-value {
+  font-size: 1.7rem;
+  font-weight: 600;
+  margin-top: 10px;
+  overflow-wrap: anywhere;
+}
+.monitor-chart {
+  display: block;
+  width: 100%;
+  height: 80px;
+  color: #55764c;
+  margin: 12px 0;
+}
+.monitor-no-data {
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  color: #68796f;
+  font-size: 0.8rem;
+}
+.monitor-metric {
+  min-width: 0;
+}
+@media (min-width: 640px) {
+  .monitor-health-grid,
+  .monitor-metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1100px) {
+  .monitor-health-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .monitor-metric-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.monitor-page {
+  overflow-wrap: anywhere;
+}

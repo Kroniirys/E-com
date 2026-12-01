@@ -86,6 +86,7 @@ func (w *Worker) Run(ctx context.Context) error {
 		b, e := rabbitmq.Open(w.URL, w.Prefix)
 		if e != nil {
 			w.Ready.Store(false)
+			metrics.Set("ecom_worker_broker_connected", 0)
 			select {
 			case <-ctx.Done():
 				return nil
@@ -94,6 +95,7 @@ func (w *Worker) Run(ctx context.Context) error {
 			}
 		}
 		w.Ready.Store(true)
+		metrics.Set("ecom_worker_broker_connected", 1)
 		session, cancel := context.WithCancel(ctx)
 		errs := make(chan error, 5)
 		var wg sync.WaitGroup
@@ -126,6 +128,7 @@ func (w *Worker) Run(ctx context.Context) error {
 		case <-errs:
 		}
 		w.Ready.Store(false)
+		metrics.Set("ecom_worker_broker_connected", 0)
 		cancel()
 		b.Close()
 		wg.Wait()

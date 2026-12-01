@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import OrdersPage from './OrdersPage'
+import MonitorPage from './MonitorPage'
 import EngagementAdmin from './EngagementAdmin'
 import type { FormEvent } from 'react'
 import { errorMessage, money } from '../api'
@@ -17,6 +18,7 @@ const tabs = [
   { key: 'coupons', title: 'Coupon' },
   { key: 'reviews', title: 'Đánh giá' },
   { key: 'dashboard', title: 'Tổng quan' },
+  { key: 'monitor', title: 'Monitor hệ thống' },
 ]
 export default function AdminPage({ tab }: { tab: string }) {
   const activeLink = useRef<HTMLAnchorElement>(null)
@@ -45,7 +47,9 @@ export default function AdminPage({ tab }: { tab: string }) {
           ))}
         </nav>
         <div className="admin-content">
-          {['coupons', 'reviews', 'dashboard'].includes(tab) ? (
+          {tab === 'monitor' ? (
+            <MonitorPage />
+          ) : ['coupons', 'reviews', 'dashboard'].includes(tab) ? (
             <EngagementAdmin key={tab} tab={tab} />
           ) : tab === 'orders' || tab.startsWith('orders/') ? (
             <OrdersPage

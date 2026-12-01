@@ -21,7 +21,7 @@ v.update(APP_VERSION='phase06', POSTGRES_PASSWORD=secrets.token_hex(24), AUTH_JW
          POSTGRES_DB='ecom_phase06_test', BROKER_PREFIX='ecom_phase06_' + secrets.token_hex(8), RATE_LIMIT_PREFIX='ecom:p06:' + secrets.token_hex(8) + ':',
          VIEWER_PROXY_SUBNET=f'172.30.{66 + o}.0/24', FRONTEND_PROXY_IP=f'172.30.{66 + o}.10')
 for name, base in {'POSTGRES_PORT': 55446, 'API_PORT': 18095, 'FRONTEND_PORT': 18096, 'WORKER_PORT': 18097,
-                   'REDIS_PORT': 56386, 'RABBITMQ_PORT': 56786, 'RABBITMQ_MANAGEMENT_PORT': 15686, 'PROMETHEUS_PORT': 19096}.items():
+                   'API_PPROF_PORT': 19600, 'WORKER_PPROF_PORT': 19601, 'REDIS_PORT': 56386, 'RABBITMQ_PORT': 56786, 'RABBITMQ_MANAGEMENT_PORT': 15686, 'PROMETHEUS_PORT': 19096}.items():
     v[name] = str(base + o * 10)
 v['DATABASE_URL'] = f"postgres://ecom:{v['POSTGRES_PASSWORD']}@127.0.0.1:{v['POSTGRES_PORT']}/ecom_phase06_test?sslmode=disable"
 v['RABBITMQ_URL'] = f"amqp://ecom:{v['RABBITMQ_PASSWORD']}@127.0.0.1:{v['RABBITMQ_PORT']}/"

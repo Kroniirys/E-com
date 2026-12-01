@@ -1,0 +1,63 @@
+File: worker
+Build ID: 021321983792bcc2b3d2723363195e040c3f8379
+Type: inuse_space
+Time: 2026-12-01 14:24:45 +07
+Showing nodes accounting for 5204.69kB, 100% of 5204.69kB total
+      flat  flat%   sum%        cum   cum%
+    1539kB 29.57% 29.57%     1539kB 29.57%  runtime.mallocgc
+  570.04kB 10.95% 40.52%   570.04kB 10.95%  reflect.compiledTypelinks
+  525.43kB 10.10% 50.62%   525.43kB 10.10%  github.com/jackc/pgx/v5/pgtype.(*Map).buildReflectTypeToType (inline)
+  518.65kB  9.97% 60.58%   518.65kB  9.97%  github.com/go-playground/validator/v10.map.init.1
+  515.19kB  9.90% 70.48%   515.19kB  9.90%  github.com/go-playground/validator/v10.map.init.8
+  512.28kB  9.84% 80.32%   512.28kB  9.84%  net.newRequest
+  512.07kB  9.84% 90.16%   512.07kB  9.84%  log/slog.NewJSONHandler (inline)
+  512.02kB  9.84%   100%  1024.30kB 19.68%  net.(*Resolver).exchange
+         0     0%   100%   525.43kB 10.10%  database/sql.(*DB).PingContext
+         0     0%   100%   525.43kB 10.10%  database/sql.(*DB).PingContext.func1
+         0     0%   100%   525.43kB 10.10%  database/sql.(*DB).conn
+         0     0%   100%   525.43kB 10.10%  database/sql.(*DB).retry
+         0     0%   100%  1037.50kB 19.93%  ecommerce.local/base/internal/cli.Execute
+         0     0%   100%  1037.50kB 19.93%  ecommerce.local/base/internal/cli.Main
+         0     0%   100%  1037.50kB 19.93%  ecommerce.local/base/internal/cli.NewRoot.func4
+         0     0%   100%  1037.50kB 19.93%  ecommerce.local/base/internal/cli.runWorker
+         0     0%   100%   525.43kB 10.10%  ecommerce.local/base/internal/database.Open
+         0     0%   100%   570.04kB 10.95%  encoding/gob.buildTypeInfo
+         0     0%   100%   570.04kB 10.95%  encoding/gob.getBaseType
+         0     0%   100%   570.04kB 10.95%  encoding/gob.getType
+         0     0%   100%   570.04kB 10.95%  encoding/gob.getTypeInfo
+         0     0%   100%   570.04kB 10.95%  encoding/gob.implementsInterface
+         0     0%   100%   570.04kB 10.95%  encoding/gob.init
+         0     0%   100%   570.04kB 10.95%  encoding/gob.mustGetTypeInfo
+         0     0%   100%   570.04kB 10.95%  encoding/gob.newTypeObject
+         0     0%   100%   570.04kB 10.95%  encoding/gob.userType
+         0     0%   100%   570.04kB 10.95%  encoding/gob.validUserType
+         0     0%   100%  1033.85kB 19.86%  github.com/go-playground/validator/v10.init
+         0     0%   100%   525.43kB 10.10%  github.com/jackc/pgx/v5.ConnectConfig
+         0     0%   100%   525.43kB 10.10%  github.com/jackc/pgx/v5.connect
+         0     0%   100%   525.43kB 10.10%  github.com/jackc/pgx/v5/pgtype.NewMap
+         0     0%   100%   525.43kB 10.10%  github.com/jackc/pgx/v5/pgtype.initDefaultMap
+         0     0%   100%   525.43kB 10.10%  github.com/jackc/pgx/v5/stdlib.connector.Connect
+         0     0%   100%  1037.50kB 19.93%  github.com/spf13/cobra.(*Command).Execute (inline)
+         0     0%   100%  1037.50kB 19.93%  github.com/spf13/cobra.(*Command).ExecuteC
+         0     0%   100%  1037.50kB 19.93%  github.com/spf13/cobra.(*Command).execute
+         0     0%   100%  1037.50kB 19.93%  main.main
+         0     0%   100%  1024.30kB 19.68%  net.(*Resolver).goLookupIPCNAMEOrder.func3.1
+         0     0%   100%  1024.30kB 19.68%  net.(*Resolver).tryOneName
+         0     0%   100%   570.04kB 10.95%  reflect.(*rtype).ptrTo
+         0     0%   100%   570.04kB 10.95%  reflect.PointerTo (inline)
+         0     0%   100%   570.04kB 10.95%  reflect.typesByString
+         0     0%   100%     1539kB 29.57%  runtime.allocm
+         0     0%   100%  1603.89kB 30.82%  runtime.doInit (inline)
+         0     0%   100%  1603.89kB 30.82%  runtime.doInit1
+         0     0%   100%  2641.38kB 50.75%  runtime.main
+         0     0%   100%     1539kB 29.57%  runtime.mstart
+         0     0%   100%     1539kB 29.57%  runtime.mstart0
+         0     0%   100%     1539kB 29.57%  runtime.mstart1
+         0     0%   100%     1539kB 29.57%  runtime.newm
+         0     0%   100%     1539kB 29.57%  runtime.newobject
+         0     0%   100%     1539kB 29.57%  runtime.resetspinning
+         0     0%   100%     1539kB 29.57%  runtime.schedule
+         0     0%   100%     1539kB 29.57%  runtime.startm
+         0     0%   100%     1539kB 29.57%  runtime.wakep
+         0     0%   100%   525.43kB 10.10%  sync.(*Once).Do (inline)
+         0     0%   100%   525.43kB 10.10%  sync.(*Once).doSlow

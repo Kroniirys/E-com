@@ -14,6 +14,9 @@ import (
 type binding struct{ key, env, kind string }
 
 var bindings = []binding{
+	{"profiling.enabled", "PPROF_ENABLED", "bool"}, {"profiling.api_address", "API_PPROF_ADDR", "string"}, {"profiling.worker_address", "WORKER_PPROF_ADDR", "string"},
+	{"monitoring.enabled", "MONITORING_ENABLED", "bool"}, {"monitoring.prometheus_url", "MONITORING_PROMETHEUS_URL", "string"}, {"monitoring.worker_url", "MONITORING_WORKER_URL", "string"},
+	{"monitoring.api_pprof_url", "MONITORING_API_PPROF_URL", "string"}, {"monitoring.worker_pprof_url", "MONITORING_WORKER_PPROF_URL", "string"},
 	{"app.environment", "APP_ENV", "string"}, {"app.version", "APP_VERSION", "string"},
 	{"http.address", "HTTP_ADDR", "string"}, {"http.allowed_origins", "ALLOWED_ORIGINS", "list"}, {"http.trusted_proxies", "TRUSTED_PROXIES", "list"},
 	{"http.request_timeout", "REQUEST_TIMEOUT", "string"}, {"http.shutdown_timeout", "SHUTDOWN_TIMEOUT", "string"},

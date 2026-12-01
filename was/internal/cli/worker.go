@@ -14,6 +14,7 @@ import (
 	"ecommerce.local/base/internal/platform/cache"
 	"ecommerce.local/base/internal/platform/limit"
 	"ecommerce.local/base/internal/platform/metrics"
+	"ecommerce.local/base/internal/profiling"
 	"ecommerce.local/base/internal/worker"
 )
 
@@ -29,8 +30,19 @@ func runWorker(get func(string) string) int {
 		log.Error("worker configuration rejected")
 		return 1
 	}
+	diagnostic, err := config.LoadProfiling(get, "worker", cfg.Environment)
+	if err != nil {
+		log.Error("profiling configuration rejected")
+		return 1
+	}
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()
+	closeProfiler, err := profiling.Start(diagnostic.Enabled, diagnostic.Address, stop)
+	if err != nil {
+		log.Error("pprof listener failed")
+		return 1
+	}
+	defer closeProfiler()
 	dbCtx, cancel := context.WithTimeout(ctx, cfg.DBTimeout)
 	db, err := database.Open(dbCtx, cfg.DatabaseURL)
 	if err != nil {

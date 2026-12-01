@@ -1,0 +1,10 @@
+{
+  "single_monitor_without_external_dashboard": "PASS",
+  "admin_access": "PASS",
+  "guest_customer_denied": "PASS",
+  "fixed_queries_real_prometheus": "PASS",
+  "services_up": 6,
+  "metrics_ok": 14,
+  "profile_cpu_and_heap_readable": "PASS",
+  "api_viewer_debug_boundary": "PASS"
+}

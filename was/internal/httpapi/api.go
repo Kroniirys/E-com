@@ -21,6 +21,7 @@ import (
 	"ecommerce.local/base/internal/modules/orders"
 	"ecommerce.local/base/internal/modules/reviews"
 	"ecommerce.local/base/internal/modules/users"
+	"ecommerce.local/base/internal/monitoring"
 	"ecommerce.local/base/internal/platform/metrics"
 	"ecommerce.local/base/internal/platform/problem"
 
@@ -28,6 +29,7 @@ import (
 )
 
 type API struct {
+	Monitor       *monitoring.Service
 	Notifications *notifications.Service
 	Coupons       *coupons.Service
 	Reviews       *reviews.Service
@@ -303,6 +305,17 @@ func (a *API) Register(r *gin.Engine) {
 	})
 	admin := v.Group("/admin")
 	admin.Use(a.require(true))
+	admin.GET("/monitor", func(c *gin.Context) {
+		if c.Request.URL.RawQuery != "" {
+			fail(c, problem.Invalid("Monitoring accepts no query parameters"))
+			return
+		}
+		if a.Monitor == nil {
+			c.JSON(200, gin.H{"data": monitoring.Snapshot{Enabled: false, CollectedAt: time.Now().UTC(), RangeSeconds: 900, RefreshSeconds: 15, Services: []monitoring.Health{}, Metrics: []monitoring.Metric{}, Tools: []monitoring.Tool{}, Warnings: []string{}}})
+			return
+		}
+		c.JSON(200, gin.H{"data": a.Monitor.Snapshot(c.Request.Context())})
+	})
 	admin.GET("/users", func(c *gin.Context) {
 		p, ok := page(c)
 		if !ok {

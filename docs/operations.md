@@ -47,3 +47,7 @@ Tham khảo transport: [AMQP client chính thức RabbitMQ](https://pkg.go.dev/g
 Native API mặc định không tin forwarded header. TRUSTED_PROXIES chỉ nhận IP/CIDR tường minh, từ chối wildcard/default route. Compose đặt frontend trên network proxy riêng, IP FRONTEND_PROXY_IP; app chỉ trust IP đó /32, Nginx ghi đè X-Forwarded-For và X-Real-IP bằng remote_addr. Khi đổi subnet, đổi VIEWER_PROXY_SUBNET và FRONTEND_PROXY_IP đồng bộ. Không dùng header từ client trực tiếp làm rate key. Nếu có proxy ngoài Nginx phải thiết kế lại trust chain đúng môi trường, không thêm trust-all.
 
 Phase06 đã kiểm hai địa chỉ container độc lập và header giả: quota login không bị gộp vào IP proxy; direct spoof vẫn bị giới hạn. Vite local vẫn là development proxy mặc định không được trust; không coi đó là topology triển khai public. Quy trình clean-start/backup/restore và fixture load cô lập tại [bàn giao](handover.md). Dependency Go đã nâng theo vulnerability scan; không dùng log Phase05 thay kết quả Phase06.
+
+## Monitor tổng hợp và pprof
+
+Admin xem `/#/admin/monitor` trong Viewer; metrics được truy vấn cố định qua WAS, có history/partial/no-data và polling hữu hạn. Prometheus giữ dữ liệu 3 ngày trên named volume; pprof mặc định tắt, listener riêng local. Xem [hướng dẫn monitor](monitoring.md), [evidence](evidence/monitoring/README.md).

@@ -1,0 +1,5 @@
+ok  	ecommerce.local/base/internal/monitoring	1.020s
+ok  	ecommerce.local/base/internal/profiling	(cached)
+ok  	ecommerce.local/base/internal/config	1.015s
+ok  	ecommerce.local/base/internal/cli	1.028s
+ok  	ecommerce.local/base/internal/platform/metrics	(cached)

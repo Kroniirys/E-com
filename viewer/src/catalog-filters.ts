@@ -34,7 +34,7 @@ export function authReturnRoute(route: string, admin: boolean): string | undefin
     /^\/products\/[0-9a-f-]{36}$/i.test(path) ||
     /^\/orders\/[0-9a-f-]{36}$/i.test(path) ||
     (admin &&
-      /^\/admin\/(products|categories|inventory|users|orders|coupons|reviews|dashboard)(\/[0-9a-f-]{36})?$/i.test(
+      /^\/admin\/(products|categories|inventory|users|orders|coupons|reviews|dashboard|monitor)(\/[0-9a-f-]{36})?$/i.test(
         path,
       ))
   )

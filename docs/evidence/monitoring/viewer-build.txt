@@ -1,0 +1,33 @@
+
+> ecommerce-base-viewer@0.1.0 prebuild
+> npm run prepare-docs && npm run prepare-catalog && npm run generate:api
+
+
+> ecommerce-base-viewer@0.1.0 prepare-docs
+> node scripts/prepare-docs.mjs
+
+
+> ecommerce-base-viewer@0.1.0 prepare-catalog
+> node scripts/prepare-catalog.mjs
+
+Prepared 90 attributed catalog images
+
+> ecommerce-base-viewer@0.1.0 generate:api
+> openapi-typescript ../was/api/openapi.yaml -o src/api.generated.ts
+
+✨ openapi-typescript 7.13.0
+🚀 ../was/api/openapi.yaml → src/api.generated.ts [160.3ms]
+
+> ecommerce-base-viewer@0.1.0 build
+> tsc -b && vite build
+
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 42 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.50 kB │ gzip:  0.33 kB
+dist/assets/index-BgOqCu06.css   42.56 kB │ gzip:  9.56 kB
+dist/assets/index-TtJ450ez.js   325.60 kB │ gzip: 95.55 kB
+
+✓ built in 188ms

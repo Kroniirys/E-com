@@ -1,0 +1,13 @@
+
+> ecommerce-base-viewer@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.1 /home/dat.nguyen19/personal/E-com/viewer
+
+
+ Test Files  8 passed (8)
+      Tests  23 passed (23)
+   Start at  14:08:26
+   Duration  1.58s (environment 73%, setup 13%, tests 9%, transform 2%, import 2%, worker 1%)
+

@@ -1,0 +1,3579 @@
+{
+  "enabled": true,
+  "collected_at": "2026-12-01T07:24:57Z",
+  "range_seconds": 900,
+  "refresh_seconds": 15,
+  "services": [
+    {
+      "id": "api",
+      "status": "up",
+      "source": "request"
+    },
+    {
+      "id": "postgres",
+      "status": "up",
+      "source": "direct"
+    },
+    {
+      "id": "redis",
+      "status": "up",
+      "source": "direct"
+    },
+    {
+      "id": "worker",
+      "status": "up",
+      "source": "readiness"
+    },
+    {
+      "id": "prometheus",
+      "status": "up",
+      "source": "readiness"
+    },
+    {
+      "id": "rabbitmq",
+      "status": "up",
+      "source": "worker_metric"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "requests",
+      "unit": "req/s",
+      "status": "ok",
+      "value": 2.2271110945386625,
+      "history": [
+        {
+          "timestamp": 1796108997,
+          "value": null
+        },
+        {
+          "timestamp": 1796109012,
+          "value": null
+        },
+        {
+          "timestamp": 1796109027,
+          "value": null
+        },
+        {
+          "timestamp": 1796109042,
+          "value": null
+        },
+        {
+          "timestamp": 1796109057,
+          "value": null
+        },
+        {
+          "timestamp": 1796109072,
+          "value": null
+        },
+        {
+          "timestamp": 1796109087,
+          "value": null
+        },
+        {
+          "timestamp": 1796109102,
+          "value": null
+        },
+        {
+          "timestamp": 1796109117,
+          "value": null
+        },
+        {
+          "timestamp": 1796109132,
+          "value": null
+        },
+        {
+          "timestamp": 1796109147,
+          "value": null
+        },
+        {
+          "timestamp": 1796109162,
+          "value": null
+        },
+        {
+          "timestamp": 1796109177,
+          "value": null
+        },
+        {
+          "timestamp": 1796109192,
+          "value": null
+        },
+        {
+          "timestamp": 1796109207,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109222,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109237,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109252,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109267,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109282,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109297,
+          "value": 0.0034976658566747668
+        },
+        {
+          "timestamp": 1796109312,
+          "value": 0.0034762608695652177
+        },
+        {
+          "timestamp": 1796109327,
+          "value": 0.003459769230769231
+        },
+        {
+          "timestamp": 1796109342,
+          "value": 0.003446689655172414
+        },
+        {
+          "timestamp": 1796109357,
+          "value": 2.3296933946417746
+        },
+        {
+          "timestamp": 1796109372,
+          "value": 2.323680342857143
+        },
+        {
+          "timestamp": 1796109387,
+          "value": 2.3186409005049553
+        },
+        {
+          "timestamp": 1796109402,
+          "value": 2.314361268292683
+        },
+        {
+          "timestamp": 1796109417,
+          "value": 2.3106548181818183
+        },
+        {
+          "timestamp": 1796109432,
+          "value": 2.309130434782609
+        },
+        {
+          "timestamp": 1796109447,
+          "value": 2.316365385922745
+        },
+        {
+          "timestamp": 1796109462,
+          "value": 2.313625051368768
+        },
+        {
+          "timestamp": 1796109477,
+          "value": 2.3112129977450127
+        },
+        {
+          "timestamp": 1796109492,
+          "value": 2.308556213866321
+        },
+        {
+          "timestamp": 1796109507,
+          "value": 2.308512555487297
+        },
+        {
+          "timestamp": 1796109522,
+          "value": 2.3085330602506007
+        },
+        {
+          "timestamp": 1796109537,
+          "value": 2.3085471753242603
+        },
+        {
+          "timestamp": 1796109552,
+          "value": 2.308523229954089
+        },
+        {
+          "timestamp": 1796109567,
+          "value": 2.3085080984942974
+        },
+        {
+          "timestamp": 1796109582,
+          "value": 2.3085015498883146
+        },
+        {
+          "timestamp": 1796109597,
+          "value": 2.3051081875408905
+        },
+        {
+          "timestamp": 1796109612,
+          "value": 2.3051081875408905
+        },
+        {
+          "timestamp": 1796109627,
+          "value": 2.3051003735618547
+        },
+        {
+          "timestamp": 1796109642,
+          "value": 0.2135593220338983
+        },
+        {
+          "timestamp": 1796109657,
+          "value": 0.01016959494503334
+        },
+        {
+          "timestamp": 1796109672,
+          "value": 0.01016959494503334
+        },
+        {
+          "timestamp": 1796109687,
+          "value": 0.01016959494503334
+        },
+        {
+          "timestamp": 1796109702,
+          "value": 0.01016959494503334
+        },
+        {
+          "timestamp": 1796109717,
+          "value": 0.01016959494503334
+        },
+        {
+          "timestamp": 1796109732,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109747,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109762,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109777,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109792,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109807,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109822,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109837,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109852,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109867,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109882,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109897,
+          "value": 2.2271110945386625
+        }
+      ]
+    },
+    {
+      "id": "latency_mean",
+      "unit": "seconds",
+      "status": "ok",
+      "value": 0.001009007505327245,
+      "history": [
+        {
+          "timestamp": 1796108997,
+          "value": null
+        },
+        {
+          "timestamp": 1796109012,
+          "value": null
+        },
+        {
+          "timestamp": 1796109027,
+          "value": null
+        },
+        {
+          "timestamp": 1796109042,
+          "value": null
+        },
+        {
+          "timestamp": 1796109057,
+          "value": null
+        },
+        {
+          "timestamp": 1796109072,
+          "value": null
+        },
+        {
+          "timestamp": 1796109087,
+          "value": null
+        },
+        {
+          "timestamp": 1796109102,
+          "value": null
+        },
+        {
+          "timestamp": 1796109117,
+          "value": null
+        },
+        {
+          "timestamp": 1796109132,
+          "value": null
+        },
+        {
+          "timestamp": 1796109147,
+          "value": null
+        },
+        {
+          "timestamp": 1796109162,
+          "value": null
+        },
+        {
+          "timestamp": 1796109177,
+          "value": null
+        },
+        {
+          "timestamp": 1796109192,
+          "value": null
+        },
+        {
+          "timestamp": 1796109207,
+          "value": null
+        },
+        {
+          "timestamp": 1796109222,
+          "value": null
+        },
+        {
+          "timestamp": 1796109237,
+          "value": null
+        },
+        {
+          "timestamp": 1796109252,
+          "value": null
+        },
+        {
+          "timestamp": 1796109267,
+          "value": null
+        },
+        {
+          "timestamp": 1796109282,
+          "value": null
+        },
+        {
+          "timestamp": 1796109297,
+          "value": 0.21029017100000003
+        },
+        {
+          "timestamp": 1796109312,
+          "value": 0.21029017100000003
+        },
+        {
+          "timestamp": 1796109327,
+          "value": 0.21029017100000003
+        },
+        {
+          "timestamp": 1796109342,
+          "value": 0.21029017100000003
+        },
+        {
+          "timestamp": 1796109357,
+          "value": 0.0013790809306784644
+        },
+        {
+          "timestamp": 1796109372,
+          "value": 0.0013790809306784646
+        },
+        {
+          "timestamp": 1796109387,
+          "value": 0.0013790809306784648
+        },
+        {
+          "timestamp": 1796109402,
+          "value": 0.0013790809306784644
+        },
+        {
+          "timestamp": 1796109417,
+          "value": 0.0013790809306784644
+        },
+        {
+          "timestamp": 1796109432,
+          "value": 0.0013790809306784642
+        },
+        {
+          "timestamp": 1796109447,
+          "value": 0.0016971631673993774
+        },
+        {
+          "timestamp": 1796109462,
+          "value": 0.0016971696547889885
+        },
+        {
+          "timestamp": 1796109477,
+          "value": 0.0016971747864925658
+        },
+        {
+          "timestamp": 1796109492,
+          "value": 0.0016971781812076846
+        },
+        {
+          "timestamp": 1796109507,
+          "value": 0.0016971844695095565
+        },
+        {
+          "timestamp": 1796109522,
+          "value": 0.0016971899645762485
+        },
+        {
+          "timestamp": 1796109537,
+          "value": 0.0016971947291219724
+        },
+        {
+          "timestamp": 1796109552,
+          "value": 0.0016971989501880335
+        },
+        {
+          "timestamp": 1796109567,
+          "value": 0.001697202668410872
+        },
+        {
+          "timestamp": 1796109582,
+          "value": 0.001697206001250996
+        },
+        {
+          "timestamp": 1796109597,
+          "value": 0.0013904534235294102
+        },
+        {
+          "timestamp": 1796109612,
+          "value": 0.0013904534235294102
+        },
+        {
+          "timestamp": 1796109627,
+          "value": 0.00139045342352941
+        },
+        {
+          "timestamp": 1796109642,
+          "value": 0.004015721999999991
+        },
+        {
+          "timestamp": 1796109657,
+          "value": 0.07359387599999996
+        },
+        {
+          "timestamp": 1796109672,
+          "value": 0.07359387599999996
+        },
+        {
+          "timestamp": 1796109687,
+          "value": 0.07359387599999996
+        },
+        {
+          "timestamp": 1796109702,
+          "value": 0.07359387599999996
+        },
+        {
+          "timestamp": 1796109717,
+          "value": 0.07359387599999996
+        },
+        {
+          "timestamp": 1796109732,
+          "value": null
+        },
+        {
+          "timestamp": 1796109747,
+          "value": null
+        },
+        {
+          "timestamp": 1796109762,
+          "value": null
+        },
+        {
+          "timestamp": 1796109777,
+          "value": null
+        },
+        {
+          "timestamp": 1796109792,
+          "value": null
+        },
+        {
+          "timestamp": 1796109807,
+          "value": null
+        },
+        {
+          "timestamp": 1796109822,
+          "value": null
+        },
+        {
+          "timestamp": 1796109837,
+          "value": null
+        },
+        {
+          "timestamp": 1796109852,
+          "value": null
+        },
+        {
+          "timestamp": 1796109867,
+          "value": null
+        },
+        {
+          "timestamp": 1796109882,
+          "value": null
+        },
+        {
+          "timestamp": 1796109897,
+          "value": 0.001009007505327245
+        }
+      ]
+    },
+    {
+      "id": "latency_p95",
+      "unit": "seconds",
+      "status": "ok",
+      "value": 0.004764503816793893,
+      "history": [
+        {
+          "timestamp": 1796108997,
+          "value": null
+        },
+        {
+          "timestamp": 1796109012,
+          "value": null
+        },
+        {
+          "timestamp": 1796109027,
+          "value": null
+        },
+        {
+          "timestamp": 1796109042,
+          "value": null
+        },
+        {
+          "timestamp": 1796109057,
+          "value": null
+        },
+        {
+          "timestamp": 1796109072,
+          "value": null
+        },
+        {
+          "timestamp": 1796109087,
+          "value": null
+        },
+        {
+          "timestamp": 1796109102,
+          "value": null
+        },
+        {
+          "timestamp": 1796109117,
+          "value": null
+        },
+        {
+          "timestamp": 1796109132,
+          "value": null
+        },
+        {
+          "timestamp": 1796109147,
+          "value": null
+        },
+        {
+          "timestamp": 1796109162,
+          "value": null
+        },
+        {
+          "timestamp": 1796109177,
+          "value": null
+        },
+        {
+          "timestamp": 1796109192,
+          "value": null
+        },
+        {
+          "timestamp": 1796109207,
+          "value": null
+        },
+        {
+          "timestamp": 1796109222,
+          "value": null
+        },
+        {
+          "timestamp": 1796109237,
+          "value": null
+        },
+        {
+          "timestamp": 1796109252,
+          "value": null
+        },
+        {
+          "timestamp": 1796109267,
+          "value": null
+        },
+        {
+          "timestamp": 1796109282,
+          "value": null
+        },
+        {
+          "timestamp": 1796109297,
+          "value": 0.2425
+        },
+        {
+          "timestamp": 1796109312,
+          "value": 0.2425
+        },
+        {
+          "timestamp": 1796109327,
+          "value": 0.2425
+        },
+        {
+          "timestamp": 1796109342,
+          "value": 0.2425
+        },
+        {
+          "timestamp": 1796109357,
+          "value": 0.004771111111111111
+        },
+        {
+          "timestamp": 1796109372,
+          "value": 0.00477111111111111
+        },
+        {
+          "timestamp": 1796109387,
+          "value": 0.0047711111111111105
+        },
+        {
+          "timestamp": 1796109402,
+          "value": 0.004771111111111111
+        },
+        {
+          "timestamp": 1796109417,
+          "value": 0.004771111111111111
+        },
+        {
+          "timestamp": 1796109432,
+          "value": 0.004771111111111111
+        },
+        {
+          "timestamp": 1796109447,
+          "value": 0.004778063920614292
+        },
+        {
+          "timestamp": 1796109462,
+          "value": 0.004778064076496123
+        },
+        {
+          "timestamp": 1796109477,
+          "value": 0.004778064199802945
+        },
+        {
+          "timestamp": 1796109492,
+          "value": 0.0047780642813726485
+        },
+        {
+          "timestamp": 1796109507,
+          "value": 0.004778064432470734
+        },
+        {
+          "timestamp": 1796109522,
+          "value": 0.004778064564508623
+        },
+        {
+          "timestamp": 1796109537,
+          "value": 0.004778064678993238
+        },
+        {
+          "timestamp": 1796109552,
+          "value": 0.004778064780418888
+        },
+        {
+          "timestamp": 1796109567,
+          "value": 0.004778064869762
+        },
+        {
+          "timestamp": 1796109582,
+          "value": 0.004778064949844968
+        },
+        {
+          "timestamp": 1796109597,
+          "value": 0.004771048744460857
+        },
+        {
+          "timestamp": 1796109612,
+          "value": 0.004771048744460857
+        },
+        {
+          "timestamp": 1796109627,
+          "value": 0.004771048744460857
+        },
+        {
+          "timestamp": 1796109642,
+          "value": 0.004826612903225807
+        },
+        {
+          "timestamp": 1796109657,
+          "value": 0.22749999999999995
+        },
+        {
+          "timestamp": 1796109672,
+          "value": 0.22749999999999995
+        },
+        {
+          "timestamp": 1796109687,
+          "value": 0.22749999999999995
+        },
+        {
+          "timestamp": 1796109702,
+          "value": 0.22749999999999995
+        },
+        {
+          "timestamp": 1796109717,
+          "value": 0.22749999999999995
+        },
+        {
+          "timestamp": 1796109732,
+          "value": null
+        },
+        {
+          "timestamp": 1796109747,
+          "value": null
+        },
+        {
+          "timestamp": 1796109762,
+          "value": null
+        },
+        {
+          "timestamp": 1796109777,
+          "value": null
+        },
+        {
+          "timestamp": 1796109792,
+          "value": null
+        },
+        {
+          "timestamp": 1796109807,
+          "value": null
+        },
+        {
+          "timestamp": 1796109822,
+          "value": null
+        },
+        {
+          "timestamp": 1796109837,
+          "value": null
+        },
+        {
+          "timestamp": 1796109852,
+          "value": null
+        },
+        {
+          "timestamp": 1796109867,
+          "value": null
+        },
+        {
+          "timestamp": 1796109882,
+          "value": null
+        },
+        {
+          "timestamp": 1796109897,
+          "value": 0.004764503816793893
+        }
+      ]
+    },
+    {
+      "id": "errors",
+      "unit": "percent",
+      "status": "ok",
+      "value": 0,
+      "history": [
+        {
+          "timestamp": 1796108997,
+          "value": null
+        },
+        {
+          "timestamp": 1796109012,
+          "value": null
+        },
+        {
+          "timestamp": 1796109027,
+          "value": null
+        },
+        {
+          "timestamp": 1796109042,
+          "value": null
+        },
+        {
+          "timestamp": 1796109057,
+          "value": null
+        },
+        {
+          "timestamp": 1796109072,
+          "value": null
+        },
+        {
+          "timestamp": 1796109087,
+          "value": null
+        },
+        {
+          "timestamp": 1796109102,
+          "value": null
+        },
+        {
+          "timestamp": 1796109117,
+          "value": null
+        },
+        {
+          "timestamp": 1796109132,
+          "value": null
+        },
+        {
+          "timestamp": 1796109147,
+          "value": null
+        },
+        {
+          "timestamp": 1796109162,
+          "value": null
+        },
+        {
+          "timestamp": 1796109177,
+          "value": null
+        },
+        {
+          "timestamp": 1796109192,
+          "value": null
+        },
+        {
+          "timestamp": 1796109207,
+          "value": null
+        },
+        {
+          "timestamp": 1796109222,
+          "value": null
+        },
+        {
+          "timestamp": 1796109237,
+          "value": null
+        },
+        {
+          "timestamp": 1796109252,
+          "value": null
+        },
+        {
+          "timestamp": 1796109267,
+          "value": null
+        },
+        {
+          "timestamp": 1796109282,
+          "value": null
+        },
+        {
+          "timestamp": 1796109297,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109312,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109327,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109342,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109357,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109372,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109387,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109402,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109417,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109432,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109447,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109462,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109477,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109492,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109507,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109522,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109537,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109552,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109567,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109582,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109597,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109612,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109627,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109642,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109657,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109672,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109687,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109702,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109717,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109732,
+          "value": null
+        },
+        {
+          "timestamp": 1796109747,
+          "value": null
+        },
+        {
+          "timestamp": 1796109762,
+          "value": null
+        },
+        {
+          "timestamp": 1796109777,
+          "value": null
+        },
+        {
+          "timestamp": 1796109792,
+          "value": null
+        },
+        {
+          "timestamp": 1796109807,
+          "value": null
+        },
+        {
+          "timestamp": 1796109822,
+          "value": null
+        },
+        {
+          "timestamp": 1796109837,
+          "value": null
+        },
+        {
+          "timestamp": 1796109852,
+          "value": null
+        },
+        {
+          "timestamp": 1796109867,
+          "value": null
+        },
+        {
+          "timestamp": 1796109882,
+          "value": null
+        },
+        {
+          "timestamp": 1796109897,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "cache_hit",
+      "unit": "percent",
+      "status": "ok",
+      "value": 99.84732824427482,
+      "history": [
+        {
+          "timestamp": 1796108997,
+          "value": null
+        },
+        {
+          "timestamp": 1796109012,
+          "value": null
+        },
+        {
+          "timestamp": 1796109027,
+          "value": null
+        },
+        {
+          "timestamp": 1796109042,
+          "value": null
+        },
+        {
+          "timestamp": 1796109057,
+          "value": null
+        },
+        {
+          "timestamp": 1796109072,
+          "value": null
+        },
+        {
+          "timestamp": 1796109087,
+          "value": null
+        },
+        {
+          "timestamp": 1796109102,
+          "value": null
+        },
+        {
+          "timestamp": 1796109117,
+          "value": null
+        },
+        {
+          "timestamp": 1796109132,
+          "value": null
+        },
+        {
+          "timestamp": 1796109147,
+          "value": null
+        },
+        {
+          "timestamp": 1796109162,
+          "value": null
+        },
+        {
+          "timestamp": 1796109177,
+          "value": null
+        },
+        {
+          "timestamp": 1796109192,
+          "value": null
+        },
+        {
+          "timestamp": 1796109207,
+          "value": 99.66666666666667
+        },
+        {
+          "timestamp": 1796109222,
+          "value": 99.66666666666666
+        },
+        {
+          "timestamp": 1796109237,
+          "value": 99.66666666666669
+        },
+        {
+          "timestamp": 1796109252,
+          "value": 99.66666666666666
+        },
+        {
+          "timestamp": 1796109267,
+          "value": 99.66666666666667
+        },
+        {
+          "timestamp": 1796109282,
+          "value": 99.66666666666667
+        },
+        {
+          "timestamp": 1796109297,
+          "value": 99.5008319467554
+        },
+        {
+          "timestamp": 1796109312,
+          "value": 99.50083194675541
+        },
+        {
+          "timestamp": 1796109327,
+          "value": 99.50083194675541
+        },
+        {
+          "timestamp": 1796109342,
+          "value": 99.50083194675541
+        },
+        {
+          "timestamp": 1796109357,
+          "value": 99.68652037617555
+        },
+        {
+          "timestamp": 1796109372,
+          "value": 99.68652037617555
+        },
+        {
+          "timestamp": 1796109387,
+          "value": 99.68652037617554
+        },
+        {
+          "timestamp": 1796109402,
+          "value": 99.68652037617555
+        },
+        {
+          "timestamp": 1796109417,
+          "value": 99.68652037617555
+        },
+        {
+          "timestamp": 1796109432,
+          "value": 99.68652037617555
+        },
+        {
+          "timestamp": 1796109447,
+          "value": 99.68652037617555
+        },
+        {
+          "timestamp": 1796109462,
+          "value": 99.68652037617554
+        },
+        {
+          "timestamp": 1796109477,
+          "value": 99.68652037617555
+        },
+        {
+          "timestamp": 1796109492,
+          "value": 99.70414201183432
+        },
+        {
+          "timestamp": 1796109507,
+          "value": 99.7041420118343
+        },
+        {
+          "timestamp": 1796109522,
+          "value": 99.70414201183432
+        },
+        {
+          "timestamp": 1796109537,
+          "value": 99.70414201183432
+        },
+        {
+          "timestamp": 1796109552,
+          "value": 99.70414201183432
+        },
+        {
+          "timestamp": 1796109567,
+          "value": 99.70414201183432
+        },
+        {
+          "timestamp": 1796109582,
+          "value": 99.70414201183432
+        },
+        {
+          "timestamp": 1796109597,
+          "value": 99.85185185185185
+        },
+        {
+          "timestamp": 1796109612,
+          "value": 99.85185185185185
+        },
+        {
+          "timestamp": 1796109627,
+          "value": 99.85185185185185
+        },
+        {
+          "timestamp": 1796109642,
+          "value": 100
+        },
+        {
+          "timestamp": 1796109657,
+          "value": null
+        },
+        {
+          "timestamp": 1796109672,
+          "value": null
+        },
+        {
+          "timestamp": 1796109687,
+          "value": null
+        },
+        {
+          "timestamp": 1796109702,
+          "value": null
+        },
+        {
+          "timestamp": 1796109717,
+          "value": null
+        },
+        {
+          "timestamp": 1796109732,
+          "value": null
+        },
+        {
+          "timestamp": 1796109747,
+          "value": null
+        },
+        {
+          "timestamp": 1796109762,
+          "value": null
+        },
+        {
+          "timestamp": 1796109777,
+          "value": null
+        },
+        {
+          "timestamp": 1796109792,
+          "value": null
+        },
+        {
+          "timestamp": 1796109807,
+          "value": null
+        },
+        {
+          "timestamp": 1796109822,
+          "value": null
+        },
+        {
+          "timestamp": 1796109837,
+          "value": null
+        },
+        {
+          "timestamp": 1796109852,
+          "value": null
+        },
+        {
+          "timestamp": 1796109867,
+          "value": null
+        },
+        {
+          "timestamp": 1796109882,
+          "value": null
+        },
+        {
+          "timestamp": 1796109897,
+          "value": 99.84732824427482
+        }
+      ]
+    },
+    {
+      "id": "db_open",
+      "unit": "connections",
+      "status": "ok",
+      "value": 5,
+      "history": [
+        {
+          "timestamp": 1796108997,
+          "value": null
+        },
+        {
+          "timestamp": 1796109012,
+          "value": null
+        },
+        {
+          "timestamp": 1796109027,
+          "value": null
+        },
+        {
+          "timestamp": 1796109042,
+          "value": null
+        },
+        {
+          "timestamp": 1796109057,
+          "value": null
+        },
+        {
+          "timestamp": 1796109072,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109087,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109102,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109117,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109132,
+          "value": null
+        },
+        {
+          "timestamp": 1796109147,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109162,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109177,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109192,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109207,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109222,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109237,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109252,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109267,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109282,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109297,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109312,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109327,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109342,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109357,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109372,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109387,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109402,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109417,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109432,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109447,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109462,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109477,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109492,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109507,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109522,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109537,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109552,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109567,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109582,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109597,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109612,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109627,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109642,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109657,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109672,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109687,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109702,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109717,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109732,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109747,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109762,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109777,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109792,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109807,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109822,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109837,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109852,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109867,
+          "value": 5
+        },
+        {
+          "timestamp": 1796109882,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109897,
+          "value": 5
+        }
+      ]
+    },
+    {
+      "id": "db_busy",
+      "unit": "connections",
+      "status": "ok",
+      "value": 0,
+      "history": [
+        {
+          "timestamp": 1796108997,
+          "value": null
+        },
+        {
+          "timestamp": 1796109012,
+          "value": null
+        },
+        {
+          "timestamp": 1796109027,
+          "value": null
+        },
+        {
+          "timestamp": 1796109042,
+          "value": null
+        },
+        {
+          "timestamp": 1796109057,
+          "value": null
+        },
+        {
+          "timestamp": 1796109072,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109087,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109102,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109117,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109132,
+          "value": null
+        },
+        {
+          "timestamp": 1796109147,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109162,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109177,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109192,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109207,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109222,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109237,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109252,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109267,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109282,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109297,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109312,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109327,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109342,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109357,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109372,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109387,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109402,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109417,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109432,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109447,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109462,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109477,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109492,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109507,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109522,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109537,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109552,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109567,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109582,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109597,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109612,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109627,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109642,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109657,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109672,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109687,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109702,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109717,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109732,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109747,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109762,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109777,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109792,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109807,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109822,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109837,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109852,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109867,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109882,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109897,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "outbox",
+      "unit": "events",
+      "status": "ok",
+      "value": 0,
+      "history": [
+        {
+          "timestamp": 1796108997,
+          "value": null
+        },
+        {
+          "timestamp": 1796109012,
+          "value": null
+        },
+        {
+          "timestamp": 1796109027,
+          "value": null
+        },
+        {
+          "timestamp": 1796109042,
+          "value": null
+        },
+        {
+          "timestamp": 1796109057,
+          "value": null
+        },
+        {
+          "timestamp": 1796109072,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109087,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109102,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109117,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109132,
+          "value": null
+        },
+        {
+          "timestamp": 1796109147,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109162,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109177,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109192,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109207,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109222,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109237,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109252,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109267,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109282,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109297,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109312,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109327,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109342,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109357,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109372,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109387,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109402,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109417,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109432,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109447,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109462,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109477,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109492,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109507,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109522,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109537,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109552,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109567,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109582,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109597,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109612,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109627,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109642,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109657,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109672,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109687,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109702,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109717,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109732,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109747,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109762,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109777,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109792,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109807,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109822,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109837,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109852,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109867,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109882,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109897,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "outbox_age",
+      "unit": "seconds",
+      "status": "ok",
+      "value": 0,
+      "history": [
+        {
+          "timestamp": 1796108997,
+          "value": null
+        },
+        {
+          "timestamp": 1796109012,
+          "value": null
+        },
+        {
+          "timestamp": 1796109027,
+          "value": null
+        },
+        {
+          "timestamp": 1796109042,
+          "value": null
+        },
+        {
+          "timestamp": 1796109057,
+          "value": null
+        },
+        {
+          "timestamp": 1796109072,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109087,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109102,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109117,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109132,
+          "value": null
+        },
+        {
+          "timestamp": 1796109147,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109162,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109177,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109192,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109207,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109222,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109237,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109252,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109267,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109282,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109297,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109312,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109327,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109342,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109357,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109372,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109387,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109402,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109417,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109432,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109447,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109462,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109477,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109492,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109507,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109522,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109537,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109552,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109567,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109582,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109597,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109612,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109627,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109642,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109657,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109672,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109687,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109702,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109717,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109732,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109747,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109762,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109777,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109792,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109807,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109822,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109837,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109852,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109867,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109882,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109897,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "heap",
+      "unit": "bytes",
+      "status": "ok",
+      "value": 3276552,
+      "history": [
+        {
+          "timestamp": 1796108997,
+          "value": null
+        },
+        {
+          "timestamp": 1796109012,
+          "value": null
+        },
+        {
+          "timestamp": 1796109027,
+          "value": null
+        },
+        {
+          "timestamp": 1796109042,
+          "value": null
+        },
+        {
+          "timestamp": 1796109057,
+          "value": null
+        },
+        {
+          "timestamp": 1796109072,
+          "value": 1952208
+        },
+        {
+          "timestamp": 1796109087,
+          "value": 2118864
+        },
+        {
+          "timestamp": 1796109102,
+          "value": 2217768
+        },
+        {
+          "timestamp": 1796109117,
+          "value": 2315624
+        },
+        {
+          "timestamp": 1796109132,
+          "value": null
+        },
+        {
+          "timestamp": 1796109147,
+          "value": 2150904
+        },
+        {
+          "timestamp": 1796109162,
+          "value": 2304264
+        },
+        {
+          "timestamp": 1796109177,
+          "value": 2404920
+        },
+        {
+          "timestamp": 1796109192,
+          "value": 2503992
+        },
+        {
+          "timestamp": 1796109207,
+          "value": 3960312
+        },
+        {
+          "timestamp": 1796109222,
+          "value": 3832264
+        },
+        {
+          "timestamp": 1796109237,
+          "value": 4341512
+        },
+        {
+          "timestamp": 1796109252,
+          "value": 4507576
+        },
+        {
+          "timestamp": 1796109267,
+          "value": 4659000
+        },
+        {
+          "timestamp": 1796109282,
+          "value": 4779000
+        },
+        {
+          "timestamp": 1796109297,
+          "value": 5193424
+        },
+        {
+          "timestamp": 1796109312,
+          "value": 5320864
+        },
+        {
+          "timestamp": 1796109327,
+          "value": 5449552
+        },
+        {
+          "timestamp": 1796109342,
+          "value": 5602432
+        },
+        {
+          "timestamp": 1796109357,
+          "value": 3998480
+        },
+        {
+          "timestamp": 1796109372,
+          "value": 4242088
+        },
+        {
+          "timestamp": 1796109387,
+          "value": 4370656
+        },
+        {
+          "timestamp": 1796109402,
+          "value": 4498640
+        },
+        {
+          "timestamp": 1796109417,
+          "value": 4626048
+        },
+        {
+          "timestamp": 1796109432,
+          "value": 4711088
+        },
+        {
+          "timestamp": 1796109447,
+          "value": 5137272
+        },
+        {
+          "timestamp": 1796109462,
+          "value": 5308384
+        },
+        {
+          "timestamp": 1796109477,
+          "value": 5436312
+        },
+        {
+          "timestamp": 1796109492,
+          "value": 5563880
+        },
+        {
+          "timestamp": 1796109507,
+          "value": 5698776
+        },
+        {
+          "timestamp": 1796109522,
+          "value": 5825336
+        },
+        {
+          "timestamp": 1796109537,
+          "value": 5952488
+        },
+        {
+          "timestamp": 1796109552,
+          "value": 3509992
+        },
+        {
+          "timestamp": 1796109567,
+          "value": 3656336
+        },
+        {
+          "timestamp": 1796109582,
+          "value": 3788992
+        },
+        {
+          "timestamp": 1796109597,
+          "value": 3927856
+        },
+        {
+          "timestamp": 1796109612,
+          "value": 4054752
+        },
+        {
+          "timestamp": 1796109627,
+          "value": 4163184
+        },
+        {
+          "timestamp": 1796109642,
+          "value": 4289872
+        },
+        {
+          "timestamp": 1796109657,
+          "value": 4416576
+        },
+        {
+          "timestamp": 1796109672,
+          "value": 4545912
+        },
+        {
+          "timestamp": 1796109687,
+          "value": 3202912
+        },
+        {
+          "timestamp": 1796109702,
+          "value": 3332976
+        },
+        {
+          "timestamp": 1796109717,
+          "value": 3459680
+        },
+        {
+          "timestamp": 1796109732,
+          "value": 3586576
+        },
+        {
+          "timestamp": 1796109747,
+          "value": 3723856
+        },
+        {
+          "timestamp": 1796109762,
+          "value": 3851792
+        },
+        {
+          "timestamp": 1796109777,
+          "value": 3979280
+        },
+        {
+          "timestamp": 1796109792,
+          "value": 4106640
+        },
+        {
+          "timestamp": 1796109807,
+          "value": 3243432
+        },
+        {
+          "timestamp": 1796109822,
+          "value": 3412320
+        },
+        {
+          "timestamp": 1796109837,
+          "value": 3554736
+        },
+        {
+          "timestamp": 1796109852,
+          "value": 3682128
+        },
+        {
+          "timestamp": 1796109867,
+          "value": 3809712
+        },
+        {
+          "timestamp": 1796109882,
+          "value": 2028672
+        },
+        {
+          "timestamp": 1796109897,
+          "value": 3276552
+        }
+      ]
+    },
+    {
+      "id": "goroutines",
+      "unit": "goroutines",
+      "status": "ok",
+      "value": 9,
+      "history": [
+        {
+          "timestamp": 1796108997,
+          "value": null
+        },
+        {
+          "timestamp": 1796109012,
+          "value": null
+        },
+        {
+          "timestamp": 1796109027,
+          "value": null
+        },
+        {
+          "timestamp": 1796109042,
+          "value": null
+        },
+        {
+          "timestamp": 1796109057,
+          "value": null
+        },
+        {
+          "timestamp": 1796109072,
+          "value": 11
+        },
+        {
+          "timestamp": 1796109087,
+          "value": 11
+        },
+        {
+          "timestamp": 1796109102,
+          "value": 11
+        },
+        {
+          "timestamp": 1796109117,
+          "value": 11
+        },
+        {
+          "timestamp": 1796109132,
+          "value": null
+        },
+        {
+          "timestamp": 1796109147,
+          "value": 11
+        },
+        {
+          "timestamp": 1796109162,
+          "value": 11
+        },
+        {
+          "timestamp": 1796109177,
+          "value": 11
+        },
+        {
+          "timestamp": 1796109192,
+          "value": 11
+        },
+        {
+          "timestamp": 1796109207,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109222,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109237,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109252,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109267,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109282,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109297,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109312,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109327,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109342,
+          "value": 11
+        },
+        {
+          "timestamp": 1796109357,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109372,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109387,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109402,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109417,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109432,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109447,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109462,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109477,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109492,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109507,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109522,
+          "value": 15
+        },
+        {
+          "timestamp": 1796109537,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109552,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109567,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109582,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109597,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109612,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109627,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109642,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109657,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109672,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109687,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109702,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109717,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109732,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109747,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109762,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109777,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109792,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109807,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109822,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109837,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109852,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109867,
+          "value": 9
+        },
+        {
+          "timestamp": 1796109882,
+          "value": 11
+        },
+        {
+          "timestamp": 1796109897,
+          "value": 9
+        }
+      ]
+    },
+    {
+      "id": "retries",
+      "unit": "events",
+      "status": "ok",
+      "value": 0,
+      "history": [
+        {
+          "timestamp": 1796108997,
+          "value": null
+        },
+        {
+          "timestamp": 1796109012,
+          "value": null
+        },
+        {
+          "timestamp": 1796109027,
+          "value": null
+        },
+        {
+          "timestamp": 1796109042,
+          "value": null
+        },
+        {
+          "timestamp": 1796109057,
+          "value": null
+        },
+        {
+          "timestamp": 1796109072,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109087,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109102,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109117,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109132,
+          "value": null
+        },
+        {
+          "timestamp": 1796109147,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109162,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109177,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109192,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109207,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109222,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109237,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109252,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109267,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109282,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109297,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109312,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109327,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109342,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109357,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109372,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109387,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109402,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109417,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109432,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109447,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109462,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109477,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109492,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109507,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109522,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109537,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109552,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109567,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109582,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109597,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109612,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109627,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109642,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109657,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109672,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109687,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109702,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109717,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109732,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109747,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109762,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109777,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109792,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109807,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109822,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109837,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109852,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109867,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109882,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109897,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "dlq",
+      "unit": "events",
+      "status": "ok",
+      "value": 0,
+      "history": [
+        {
+          "timestamp": 1796108997,
+          "value": null
+        },
+        {
+          "timestamp": 1796109012,
+          "value": null
+        },
+        {
+          "timestamp": 1796109027,
+          "value": null
+        },
+        {
+          "timestamp": 1796109042,
+          "value": null
+        },
+        {
+          "timestamp": 1796109057,
+          "value": null
+        },
+        {
+          "timestamp": 1796109072,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109087,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109102,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109117,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109132,
+          "value": null
+        },
+        {
+          "timestamp": 1796109147,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109162,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109177,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109192,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109207,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109222,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109237,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109252,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109267,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109282,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109297,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109312,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109327,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109342,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109357,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109372,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109387,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109402,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109417,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109432,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109447,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109462,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109477,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109492,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109507,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109522,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109537,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109552,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109567,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109582,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109597,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109612,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109627,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109642,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109657,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109672,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109687,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109702,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109717,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109732,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109747,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109762,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109777,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109792,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109807,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109822,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109837,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109852,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109867,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109882,
+          "value": 0
+        },
+        {
+          "timestamp": 1796109897,
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "broker",
+      "unit": "boolean",
+      "status": "ok",
+      "value": 1,
+      "history": [
+        {
+          "timestamp": 1796108997,
+          "value": null
+        },
+        {
+          "timestamp": 1796109012,
+          "value": null
+        },
+        {
+          "timestamp": 1796109027,
+          "value": null
+        },
+        {
+          "timestamp": 1796109042,
+          "value": null
+        },
+        {
+          "timestamp": 1796109057,
+          "value": null
+        },
+        {
+          "timestamp": 1796109072,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109087,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109102,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109117,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109132,
+          "value": null
+        },
+        {
+          "timestamp": 1796109147,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109162,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109177,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109192,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109207,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109222,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109237,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109252,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109267,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109282,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109297,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109312,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109327,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109342,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109357,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109372,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109387,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109402,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109417,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109432,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109447,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109462,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109477,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109492,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109507,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109522,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109537,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109552,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109567,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109582,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109597,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109612,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109627,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109642,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109657,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109672,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109687,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109702,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109717,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109732,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109747,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109762,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109777,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109792,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109807,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109822,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109837,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109852,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109867,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109882,
+          "value": 1
+        },
+        {
+          "timestamp": 1796109897,
+          "value": 1
+        }
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "pprof_api",
+      "url": "http://127.0.0.1:19650/debug/pprof/"
+    },
+    {
+      "id": "pprof_worker",
+      "url": "http://127.0.0.1:19651/debug/pprof/"
+    }
+  ],
+  "warnings": []
+}

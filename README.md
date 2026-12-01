@@ -43,6 +43,10 @@ Contract chuẩn: [was/api/openapi.yaml](was/api/openapi.yaml). WAS embed contra
 
 [Bộ catalog demo](data/catalog/README.md) gồm 48 sản phẩm, 7 nhóm nội thất/đồ gia dụng và 90 ảnh local từ ABO, kèm giấy phép và nguồn. Giá VND/tồn kho giả lập. Công cụ `was/cmd/importcatalog` hỗ trợ validate offline, preview chỉ đọc và import chỉ thêm mới vào DB `_test`. Không reset dữ liệu cũ. Viewer tự chuẩn bị ảnh khi dev/build và hiển thị ghi công cuối trang.
 
+## Monitor của dự án
+
+Trang `/#/admin/monitor` tổng hợp trạng thái và biểu đồ ngay trong Viewer, dành cho Admin. WAS đọc dữ liệu từ Prometheus; pprof tùy chọn trên listener local riêng. [Cách chạy và chẩn đoán](docs/monitoring.md).
+
 ## CLI và cấu hình TOML
 
 WAS đã tích hợp Cobra/Viper: `was/bin/ecom api`, `worker`, `migrate`, `seed`, `events`, `healthcheck`, `importcatalog`. Cấu hình qua `--config <file.toml>` với thứ tự flag → env → TOML → mặc định. Xem [hướng dẫn và mapping cấu hình](docs/configuration.md), [file mẫu](was/configs/config.example.toml). Binary cũ và env Docker vẫn được hỗ trợ.

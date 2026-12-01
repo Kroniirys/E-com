@@ -54,6 +54,7 @@ func NewRoot() *cobra.Command {
 	flags.String("request-timeout", "", "HTTP request timeout")
 	flags.String("shutdown-timeout", "", "graceful shutdown timeout")
 	flags.String("db-timeout", "", "database timeout")
+	flags.Bool("pprof-enabled", false, "enable the separate local pprof listener")
 	flags.Bool("cache-enabled", true, "enable catalog cache")
 	flags.Bool("mock-payments-enabled", false, "enable local mock payments")
 	root.PersistentPreRunE = func(cmd *cobra.Command, args []string) error {
@@ -62,7 +63,7 @@ func NewRoot() *cobra.Command {
 		if err != nil {
 			return err
 		}
-		for key, flag := range map[string]string{"app.environment": "env", "http.address": "http-addr", "worker.http_address": "worker-http-addr", "http.request_timeout": "request-timeout", "http.shutdown_timeout": "shutdown-timeout", "database.timeout": "db-timeout", "cache.enabled": "cache-enabled", "payments.mock_enabled": "mock-payments-enabled"} {
+		for key, flag := range map[string]string{"profiling.enabled": "pprof-enabled", "app.environment": "env", "http.address": "http-addr", "worker.http_address": "worker-http-addr", "http.request_timeout": "request-timeout", "http.shutdown_timeout": "shutdown-timeout", "database.timeout": "db-timeout", "cache.enabled": "cache-enabled", "payments.mock_enabled": "mock-payments-enabled"} {
 			if err := source.BindFlag(key, flags.Lookup(flag)); err != nil {
 				return err
 			}
@@ -128,6 +129,12 @@ func NewRoot() *cobra.Command {
 			return errors.New("profile must be api or worker")
 		}
 		if err != nil {
+			return err
+		}
+		if _, err = config.LoadProfiling(get, profile, cfg.Environment); err != nil {
+			return err
+		}
+		if _, err = config.LoadMonitoring(get); err != nil {
 			return err
 		}
 		_, err = fmt.Fprintf(cmd.OutOrStdout(), "Configuration valid (profile=%s); secrets are not displayed\n", profile)

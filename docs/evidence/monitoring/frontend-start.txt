@@ -1,0 +1,6 @@
+ Container ecom-monitor-test-frontend-1 Recreate 
+ Container ecom-monitor-test-frontend-1 Recreated 
+ Container ecom-monitor-test-frontend-1 Starting 
+ Container ecom-monitor-test-frontend-1 Started 
+ Container ecom-monitor-test-frontend-1 Waiting 
+ Container ecom-monitor-test-frontend-1 Healthy 
