@@ -110,6 +110,7 @@ func NewRoot() *cobra.Command {
 	importer.Flags().BoolVar(&options.offline, "validate-only", false, "validate manifest/media without a database")
 	importer.MarkFlagsMutuallyExclusive("apply", "validate-only")
 	root.AddCommand(importer)
+	root.AddCommand(simulatorCommand(get))
 	configuration := &cobra.Command{Use: "config", Short: "Validate effective configuration without printing secrets"}
 	var profile string
 	check := &cobra.Command{Use: "check", Short: "Validate configuration without connecting to dependencies", Args: cobra.NoArgs, RunE: func(cmd *cobra.Command, args []string) error {

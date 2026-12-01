@@ -14,6 +14,8 @@ import (
 type binding struct{ key, env, kind string }
 
 var bindings = []binding{
+	{"simulation.fixture", "SIMULATOR_FIXTURE", "string"}, {"simulation.base_url", "SIMULATOR_BASE_URL", "string"}, {"simulation.origin", "SIMULATOR_ORIGIN", "string"}, {"simulation.users", "SIMULATOR_USERS", "int"},
+	{"simulation.mode", "SIMULATOR_MODE", "string"}, {"simulation.scenario", "SIMULATOR_SCENARIO", "string"}, {"simulation.duration", "SIMULATOR_DURATION", "string"}, {"simulation.pace", "SIMULATOR_PACE", "string"}, {"simulation.max_orders", "SIMULATOR_MAX_ORDERS", "int"}, {"simulation.report", "SIMULATOR_REPORT", "string"},
 	{"profiling.enabled", "PPROF_ENABLED", "bool"}, {"profiling.api_address", "API_PPROF_ADDR", "string"}, {"profiling.worker_address", "WORKER_PPROF_ADDR", "string"},
 	{"monitoring.enabled", "MONITORING_ENABLED", "bool"}, {"monitoring.prometheus_url", "MONITORING_PROMETHEUS_URL", "string"}, {"monitoring.worker_url", "MONITORING_WORKER_URL", "string"},
 	{"monitoring.api_pprof_url", "MONITORING_API_PPROF_URL", "string"}, {"monitoring.worker_pprof_url", "MONITORING_WORKER_PPROF_URL", "string"},

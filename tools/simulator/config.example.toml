@@ -1,0 +1,18 @@
+# Copy outside the repository for private values, or use TEST_DATABASE_URL from the environment.
+[app]
+environment = "test"
+
+[test]
+database_url = ""
+
+[simulation]
+fixture = "/tmp/ecom-simulator.fixture.json"
+base_url = "http://127.0.0.1:8080"
+origin = "http://localhost:8081"
+users = 2
+mode = "continuous"
+scenario = "mixed"
+# Explicit zero duration runs until Ctrl+C; business growth is still capped.
+duration = "0s"
+pace = "500ms"
+max_orders = 200
