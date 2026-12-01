@@ -221,3 +221,10 @@ Theo yêu cầu giữ phạm vi cá nhân/đồ án, tiếp tục trau chuốt V
 - Bổ sung histogram HTTP, heap/goroutine, kết nối broker của Worker; snapshot 6 trạng thái/14 metrics với history 15 phút, no-data/partial/gap rõ ràng, polling 15 giây và cảnh báo khi giữ dữ liệu cũ. Không đổi schema nghiệp vụ v5; OpenAPI 0.6.0 có68route.
 - pprof mặc định tắt, API/Worker có listener riêng local, giới hạn thời lượng, đóng cùng lifecycle; không proxy qua Viewer. Chẩn đoán Go đặt trong mục tùy chọn, không cần mở dashboard ngoài để xem metrics.
 - Đã kiểm unit/race/vet/contract/build, integration quyền, Docker và Chrome desktop/mobile; thực nghiệm Prometheus stop/recovery và đọc profile CPU/heap. [Hướng dẫn](monitoring.md), [plan](../plans/09-project-monitoring-plan.md), [evidence](evidence/monitoring/README.md). Chưa commit/push, giữ thay đổi Cobra/TOML hiện có.
+
+## Bộ giả lập tương tác và dữ liệu monitor (2026-12-01)
+
+- Thêm Cobra `simulate prepare/run`, Viper/TOML `[simulation]` và [wrapper/hướng dẫn](../tools/simulator/README.md); không thêm dependency, API hoặc schema. Fixture riêng gồm Admin/buyer/SKU/coupon, chuẩn bị qua service trong transaction trên DB loopback `_test`.
+- Smoke kiểm browse, COD idempotency/hủy/hoàn kho, coupon/giao hàng/review moderation, mock payment Failure→Success và quyền/validation/out-of-stock; continuous có pacing chung, cap đơn rồi browse, refresh cookie, tôn trọng 429, Ctrl+C và report JSON private.
+- Smoke cuối đạt 10 lượt kịch bản/131 request/6 đơn; continuous 70 giây đạt 697 request/cap 10 đơn, lượt cuối 30 giây đạt 300 request/cap 4 đơn, không lỗi ngoài dự kiến. Kiểm DB sau tất cả lượt: 32 đơn (20 giao/12 hủy), kho khớp ledger, 144 notification/32 đã đọc, không phiên runner hoặc outbox chờ.
+- Go unit/race/vet, integration rollback và JWT hết hạn thật đạt; Chrome thấy biểu đồ của monitor thống nhất nhận traffic/cache thật. [Plan](../plans/10-interaction-simulator-plan.md), [evidence và giới hạn](evidence/simulator/README.md). Chưa commit/push.

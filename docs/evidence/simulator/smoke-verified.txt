@@ -1,0 +1,4 @@
+Simulator smoke/mixed; report: /tmp/ecom-simulator-smoke-verified.report.json; no credentials are logged
+requests=0 orders_reserved=0 unexpected=0 state=preflight_and_auth
+requests=109 orders_reserved=6 unexpected=0 state=running
+requests=131 orders_reserved=6 unexpected=0 state=smoke_complete

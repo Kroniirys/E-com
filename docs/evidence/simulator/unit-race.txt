@@ -1,0 +1,3 @@
+ok  	ecommerce.local/base/internal/simulator	1.409s
+ok  	ecommerce.local/base/internal/cli	(cached)
+ok  	ecommerce.local/base/internal/config	(cached)

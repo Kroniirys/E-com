@@ -87,3 +87,7 @@ Nguồn tham khảo: [Viper: precedence và TOML](https://github.com/spf13/viper
 ## Monitor và profiling
 
 Các nhóm TOML `monitoring` và `profiling` đã được bổ sung, cùng flag `--pprof-enabled`. Xem [monitor thống nhất](monitoring.md) để cấu hình URL nội bộ, cổng pprof và cách đọc profile. Viewer hiển thị trực tiếp trạng thái/biểu đồ từ Prometheus qua WAS; không dùng dashboard bên ngoài.
+
+## Cấu hình bộ giả lập
+
+`ecom simulate prepare/run` dùng nhóm `[simulation]`, cùng thứ tự flag → env → TOML → mặc định. Chuẩn bị dữ liệu yêu cầu `APP_ENV=test`, `TEST_DATABASE_URL` và `--database` khớp DB loopback `_test`; run dùng target/credential trong fixture private. Xem [mapping, TOML mẫu và lệnh chạy](../tools/simulator/README.md).

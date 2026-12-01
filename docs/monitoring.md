@@ -90,3 +90,7 @@ node scripts/verify-monitoring.mjs --env-file /tmp/ecom-monitor-test.env --proje
 Script browser bắt buộc project prefix `ecom-monitor-test` và DB `_test`; kiểm Admin, login-return, desktop/mobile, dừng/khôi phục riêng Prometheus và xác nhận chỉ có giao diện monitor của dự án. Có finally khôi phục Prometheus nếu test thất bại. Phải cài dependencies Viewer và Chrome; `CHROME_PATH` đổi đường dẫn Chrome nếu cần.
 
 Xem [bằng chứng kiểm thử](evidence/monitoring/README.md), [Prometheus HTTP API](https://prometheus.io/docs/prometheus/latest/querying/api/) và [Go pprof](https://pkg.go.dev/net/http/pprof).
+
+## Duy trì dữ liệu khi demo
+
+Dùng [bộ giả lập tương tác](../tools/simulator/README.md) trên stack test riêng. Chạy `prepare` một lần rồi `smoke` để kiểm luồng; `continuous` tiếp tục browse/mua hàng theo nhịp cấu hình đến Ctrl+C. Sau cap đơn, runner tiếp tục browse. HTTP/cache/DB/outbox/notification là hoạt động thật; không bơm metrics giả hoặc cố ý tạo retry/DLQ. Giữ Worker/RabbitMQ và Prometheus chạy cùng API; cần ít nhất hai lần scrape để thấy rate. [Kết quả và ảnh monitor](evidence/simulator/README.md).

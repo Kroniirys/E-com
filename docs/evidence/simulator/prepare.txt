@@ -1,0 +1,7 @@
+2026/12/01 14:54:50 INFO outbox event staged event_id=abba167b-badf-4437-8f0a-24d47285cb7d event_type=category.changed aggregate_id=4666ebcc-d0fe-4297-8912-0cdfcfc19f02 request_id=""
+2026/12/01 14:54:50 INFO outbox event staged event_id=fa9aaf3a-8c70-49f9-b474-5b12d4d2d009 event_type=product.changed aggregate_id=43260843-dd7d-40f8-82a1-8dafc020f787 request_id=""
+2026/12/01 14:54:50 INFO outbox event staged event_id=a7aab790-cac7-4ac1-9723-7e6245fc42b0 event_type=inventory.updated aggregate_id=43260843-dd7d-40f8-82a1-8dafc020f787 request_id=""
+2026/12/01 14:54:50 INFO outbox event staged event_id=ac0de481-52cb-4fc2-a797-85ebe1d8e1cd event_type=product.changed aggregate_id=d54ec428-a7ba-4919-bfcc-31b2c8bc59f3 request_id=""
+2026/12/01 14:54:50 INFO outbox event staged event_id=30881192-ea75-4e8a-949b-6ac5b1ce4841 event_type=inventory.updated aggregate_id=d54ec428-a7ba-4919-bfcc-31b2c8bc59f3 request_id=""
+2026/12/01 14:54:50 INFO outbox event staged event_id=fc5abc52-f4de-4dae-a8d8-7903f7f96d85 event_type=product.changed aggregate_id=b379a90c-c5cc-4494-8374-6b32c05769d8 request_id=""
+Prepared simulator fixture: /tmp/ecom-simulator-test.fixture.json (2 buyers); credentials are private, existing data retained

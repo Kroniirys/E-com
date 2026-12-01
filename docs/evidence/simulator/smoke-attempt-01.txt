@@ -1,0 +1,3 @@
+Simulator smoke/mixed; report: /tmp/ecom-simulator-smoke.report.json; no credentials are logged
+requests=30 orders_reserved=6 unexpected=6 state=smoke_complete
+simulator found unexpected workflow failures; inspect the report

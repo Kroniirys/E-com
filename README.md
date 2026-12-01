@@ -47,9 +47,11 @@ Contract chuẩn: [was/api/openapi.yaml](was/api/openapi.yaml). WAS embed contra
 
 Trang `/#/admin/monitor` tổng hợp trạng thái và biểu đồ ngay trong Viewer, dành cho Admin. WAS đọc dữ liệu từ Prometheus; pprof tùy chọn trên listener local riêng. [Cách chạy và chẩn đoán](docs/monitoring.md).
 
+[Bộ giả lập tương tác](tools/simulator/README.md) có smoke kiểm luồng và continuous tạo traffic thật cho monitor: browse, COD/hủy/giao hàng, coupon/review, mock payment retry và các lỗi quyền/input có chủ đích. Dữ liệu nằm trong namespace riêng trên DB `_test`, có cap đơn và report JSON.
+
 ## CLI và cấu hình TOML
 
-WAS đã tích hợp Cobra/Viper: `was/bin/ecom api`, `worker`, `migrate`, `seed`, `events`, `healthcheck`, `importcatalog`. Cấu hình qua `--config <file.toml>` với thứ tự flag → env → TOML → mặc định. Xem [hướng dẫn và mapping cấu hình](docs/configuration.md), [file mẫu](was/configs/config.example.toml). Binary cũ và env Docker vẫn được hỗ trợ.
+WAS đã tích hợp Cobra/Viper: `was/bin/ecom api`, `worker`, `migrate`, `seed`, `events`, `healthcheck`, `importcatalog`, `simulate prepare/run`. Cấu hình qua `--config <file.toml>` với thứ tự flag → env → TOML → mặc định. Xem [hướng dẫn và mapping cấu hình](docs/configuration.md), [file mẫu](was/configs/config.example.toml). Binary cũ và env Docker vẫn được hỗ trợ.
 
 ## Chạy native
 

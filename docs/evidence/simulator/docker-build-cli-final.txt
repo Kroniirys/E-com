@@ -1,0 +1,76 @@
+ Image ecommerce-base-api:phase06 Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.43kB done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 961B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/golang:1.27.4-bookworm
+#3 ...
+
+#4 [internal] load metadata for docker.io/library/debian:bookworm-slim
+#4 DONE 1.4s
+
+#3 [internal] load metadata for docker.io/library/golang:1.27.4-bookworm
+#3 DONE 1.4s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 179B done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 54.18kB done
+#6 DONE 0.0s
+
+#7 [build 1/6] FROM docker.io/library/golang:1.27.4-bookworm@sha256:ce59b41415e2524ae99926fe1f37ce48ba8c194dcbd2a56a65436cdcefa2bd34
+#7 resolve docker.io/library/golang:1.27.4-bookworm@sha256:ce59b41415e2524ae99926fe1f37ce48ba8c194dcbd2a56a65436cdcefa2bd34 0.0s done
+#7 DONE 0.0s
+
+#8 [runtime 1/5] FROM docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e
+#8 resolve docker.io/library/debian:bookworm-slim@sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0e 0.0s done
+#8 DONE 0.0s
+
+#9 [build 3/6] COPY go.mod go.sum ./
+#9 CACHED
+
+#10 [build 2/6] WORKDIR /src
+#10 CACHED
+
+#11 [build 4/6] RUN go mod download
+#11 CACHED
+
+#12 [build 5/6] COPY . .
+#12 DONE 0.0s
+
+#13 [build 6/6] RUN CGO_ENABLED=0 go build -trimpath -o /out/ecom ./cmd/ecom &&     CGO_ENABLED=0 go build -trimpath -o /out/importcatalog ./cmd/importcatalog &&     CGO_ENABLED=0 go build -trimpath -o /out/api ./cmd/api &&     CGO_ENABLED=0 go build -trimpath -o /out/worker ./cmd/worker &&     CGO_ENABLED=0 go build -trimpath -o /out/migrate ./cmd/migrate &&     CGO_ENABLED=0 go build -trimpath -o /out/seed ./cmd/seed &&     CGO_ENABLED=0 go build -trimpath -o /out/healthcheck ./cmd/healthcheck &&     CGO_ENABLED=0 go build -trimpath -o /out/events ./cmd/events
+#13 DONE 35.8s
+
+#14 [runtime 2/5] WORKDIR /app
+#14 CACHED
+
+#15 [runtime 3/5] COPY --from=build /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/
+#15 CACHED
+
+#16 [runtime 4/5] COPY --from=build /out/ /app/
+#16 DONE 0.4s
+
+#17 [runtime 5/5] COPY configs/config.example.toml /app/config.toml
+#17 DONE 0.0s
+
+#18 exporting to image
+#18 exporting layers
+#18 exporting layers 11.6s done
+#18 exporting manifest sha256:990c758cd8030438fbe3bd0a7d2dbd933f80de528fb887d956cf045457f3b159 done
+#18 exporting config sha256:0db71a8f06b1ba6cb61354790ecd1a1e8429e2283a4991985aad21eab98770c1 done
+#18 exporting attestation manifest sha256:721a5ce1da62492b3651b2b0d50bf97e37ca23d721f46c8442d09a00a54ecd3b done
+#18 exporting manifest list sha256:66c84fbc57e052f86f7f25ac47ad987489655eec1dbecb2333d3af0849f49caf done
+#18 naming to docker.io/library/ecommerce-base-api:phase06 done
+#18 unpacking to docker.io/library/ecommerce-base-api:phase06
+#18 unpacking to docker.io/library/ecommerce-base-api:phase06 1.4s done
+#18 DONE 13.0s
+
+#19 resolving provenance for metadata file
+#19 DONE 0.0s
+ Image ecommerce-base-api:phase06 Built 

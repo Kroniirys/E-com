@@ -1,0 +1,11 @@
+=== RUN   TestSimulatorFixtureUsesAtomicServiceWrites
+redis: 2026/12/01 15:18:52 pool.go:914: redis: connection pool: failed to dial after 5 attempts: dial tcp 127.0.0.1:56379: connect: connection refused
+    simulator_test.go:18: Redis test service unavailable
+--- FAIL: TestSimulatorFixtureUsesAtomicServiceWrites (0.49s)
+=== RUN   TestSimulatorRefreshesARealExpiredAccessToken
+redis: 2026/12/01 15:18:53 pool.go:914: redis: connection pool: failed to dial after 5 attempts: dial tcp 127.0.0.1:56379: connect: connection refused
+    simulator_test.go:52: Redis test service unavailable
+--- FAIL: TestSimulatorRefreshesARealExpiredAccessToken (0.49s)
+FAIL
+FAIL	ecommerce.local/base/tests/integration	0.980s
+FAIL

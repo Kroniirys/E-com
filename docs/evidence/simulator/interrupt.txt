@@ -1,0 +1,4 @@
+Simulator continuous/browse; report: /tmp/ecom-simulator-interrupt.report.json; no credentials are logged
+requests=0 orders_reserved=0 unexpected=0 state=preflight_and_auth
+requests=109 orders_reserved=0 unexpected=0 state=running
+requests=114 orders_reserved=0 unexpected=0 state=interrupted

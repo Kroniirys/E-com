@@ -1,0 +1,53 @@
+{
+  "run_id": "2adab033-3f36-4a9e-a379-046c1d04cbf9",
+  "fixture_run_id": "4a9f40d5-26e5-4b4a-a4a9-48eeb6c7dc81",
+  "started_at": "2026-12-01T07:59:58.427045265Z",
+  "updated_at": "2026-12-01T08:01:08.427860834Z",
+  "stop_reason": "duration",
+  "requests": 697,
+  "orders_reserved": 10,
+  "interrupted_cycles": 2,
+  "rate_limit_waits": 0,
+  "expected_negative_responses": 88,
+  "unexpected_scenario_failures": 0,
+  "http_statuses": {
+    "200": 555,
+    "201": 34,
+    "204": 20,
+    "400": 22,
+    "401": 22,
+    "403": 22,
+    "409": 22
+  },
+  "scenarios": {
+    "browse": {
+      "passed": 90,
+      "failed": 0,
+      "skipped": 0
+    },
+    "cod_cancel": {
+      "passed": 4,
+      "failed": 0,
+      "skipped": 20
+    },
+    "cod_delivery": {
+      "passed": 4,
+      "failed": 0,
+      "skipped": 18
+    },
+    "mock_retry": {
+      "passed": 2,
+      "failed": 0,
+      "skipped": 20
+    },
+    "negative": {
+      "passed": 22,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "failure_samples": [],
+  "latency_sample_count": 697,
+  "latency_mean_ms": 2.2931664275466286,
+  "latency_p95_ms_last_2000": 9.056
+}

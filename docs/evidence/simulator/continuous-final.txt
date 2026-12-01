@@ -1,0 +1,5 @@
+Simulator continuous/mixed; report: /tmp/ecom-simulator-continuous-final.report.json; no credentials are logged
+requests=0 orders_reserved=0 unexpected=0 state=preflight_and_auth
+requests=109 orders_reserved=4 unexpected=0 state=running
+requests=209 orders_reserved=4 unexpected=0 state=running
+requests=300 orders_reserved=4 unexpected=0 state=duration

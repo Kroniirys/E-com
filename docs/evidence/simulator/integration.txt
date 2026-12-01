@@ -1,0 +1,17 @@
+=== RUN   TestSimulatorFixtureUsesAtomicServiceWrites
+2026/12/01 15:19:35 INFO outbox event staged event_id=3aea02e0-9636-432f-8cfc-a6e2afdc951f event_type=category.changed aggregate_id=452ca169-930b-45f8-96b7-fa2003995266 request_id=""
+2026/12/01 15:19:35 INFO outbox event staged event_id=1137a0b6-f20d-4f64-b951-3d3011cc5ea2 event_type=product.changed aggregate_id=04809207-fe41-471b-bd25-22f200814314 request_id=""
+2026/12/01 15:19:35 INFO outbox event staged event_id=469771b5-81d6-438c-a828-e68686f7d384 event_type=inventory.updated aggregate_id=04809207-fe41-471b-bd25-22f200814314 request_id=""
+2026/12/01 15:19:35 INFO outbox event staged event_id=ea912f52-3e48-474e-8edb-e92e7ee5b8e4 event_type=product.changed aggregate_id=5c5e7a75-ca79-457e-a8e8-8ce72e466dff request_id=""
+2026/12/01 15:19:35 INFO outbox event staged event_id=687b4db2-c987-4e2a-9a0c-0150bf436d4c event_type=inventory.updated aggregate_id=5c5e7a75-ca79-457e-a8e8-8ce72e466dff request_id=""
+2026/12/01 15:19:35 INFO outbox event staged event_id=4fb3b766-d2d4-4cfa-bcd7-b1f64bc52f73 event_type=category.changed aggregate_id=e6b4e997-e7f1-4245-b63e-9f5a856d18f8 request_id=""
+2026/12/01 15:19:35 INFO outbox event staged event_id=688ed9b2-b17a-432f-b871-e8aad91cbd94 event_type=product.changed aggregate_id=d38538af-2e1a-4645-9826-3c157684de7a request_id=""
+2026/12/01 15:19:35 INFO outbox event staged event_id=4aa96735-afcf-46f0-83cc-09c694c77a65 event_type=inventory.updated aggregate_id=d38538af-2e1a-4645-9826-3c157684de7a request_id=""
+2026/12/01 15:19:35 INFO outbox event staged event_id=f31683e2-7933-4323-a22f-39c916b6dcbe event_type=product.changed aggregate_id=f6d94189-a156-4e89-a3a9-4f37bca2cbb5 request_id=""
+2026/12/01 15:19:35 INFO outbox event staged event_id=a9004ae3-04af-443e-ab36-704d62c2fc01 event_type=inventory.updated aggregate_id=f6d94189-a156-4e89-a3a9-4f37bca2cbb5 request_id=""
+2026/12/01 15:19:35 INFO outbox event staged event_id=28edd7e3-98b7-4b4c-92e2-ac5086a399d7 event_type=product.changed aggregate_id=d4bb9f38-e0a3-41a0-b8e0-c899bf5ba115 request_id=""
+--- PASS: TestSimulatorFixtureUsesAtomicServiceWrites (0.96s)
+=== RUN   TestSimulatorRefreshesARealExpiredAccessToken
+--- PASS: TestSimulatorRefreshesARealExpiredAccessToken (0.51s)
+PASS
+ok  	ecommerce.local/base/tests/integration	1.471s

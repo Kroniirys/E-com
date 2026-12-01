@@ -1,0 +1,27 @@
+ Container ecom-simulator-test-app-run-caf276a9126e Creating 
+ Container ecom-simulator-test-app-run-caf276a9126e Created 
+Exercise real workflows on isolated test-owned data
+
+Usage:
+  ecom simulate [command]
+
+Available Commands:
+  prepare     Create a private test fixture without overwriting existing data
+  run         Run smoke checks or continuous traffic until duration/Ctrl+C
+
+Flags:
+  -h, --help   help for simulate
+
+Global Flags:
+      --cache-enabled             enable catalog cache (default true)
+      --config string             TOML configuration file (or ECOM_CONFIG)
+      --db-timeout string         database timeout
+      --env string                application environment
+      --http-addr string          API host:port
+      --mock-payments-enabled     enable local mock payments
+      --pprof-enabled             enable the separate local pprof listener
+      --request-timeout string    HTTP request timeout
+      --shutdown-timeout string   graceful shutdown timeout
+      --worker-http-addr string   worker health/metrics host:port
+
+Use "ecom simulate [command] --help" for more information about a command.

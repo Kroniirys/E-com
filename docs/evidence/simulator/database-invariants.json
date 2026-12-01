@@ -1,0 +1,15 @@
+{
+  "orders": 32,
+  "delivered": 20,
+  "cancelled": 12,
+  "other_order_states": 0,
+  "unpaid_delivered": 0,
+  "negative_stock": 0,
+  "stock_ledger_mismatch": 0,
+  "foreign_items": 0,
+  "notifications": 144,
+  "read_notifications": 32,
+  "reviews": 2,
+  "active_sessions": 0,
+  "pending_outbox": 0
+}
