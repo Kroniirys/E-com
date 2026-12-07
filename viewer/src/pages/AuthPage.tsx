@@ -102,7 +102,7 @@ export default function AuthPage({ register }: { register: boolean }) {
         <p className="mt-6 text-sm text-stone-500">
           {register ? 'Đã có tài khoản?' : 'Chưa có tài khoản?'}{' '}
           <a
-            className="font-medium text-[#183c32] underline"
+            className="font-medium text-[#241e15] underline"
             href={`${register ? '#/login' : '#/register'}${next ? '?next=' + encodeURIComponent(next) : ''}`}
           >
             {register ? 'Đăng nhập' : 'Đăng ký ngay'}

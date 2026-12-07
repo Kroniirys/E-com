@@ -12,11 +12,20 @@ export function metricValue(metric: Pick<Metric, 'value' | 'unit'>): string {
       : `${n.toLocaleString('vi-VN', { maximumFractionDigits: 2 })} s`
   return `${n.toLocaleString('vi-VN', { maximumFractionDigits: 2 })}${metric.unit === 'percent' ? '%' : metric.unit === 'req/s' ? ' req/s' : ''}`
 }
-export function historySegments(history: Metric['history']): string[] {
-  const valid = history.filter((p) => p.value !== null && Number.isFinite(p.value))
-  if (valid.length < 2) return []
-  const low = Math.min(0, ...valid.map((p) => p.value ?? 0))
-  const high = Math.max(low + 1, ...valid.map((p) => p.value ?? 0))
+export function historyRange(history: Metric['history']) {
+  const values = history.flatMap(({ value }) =>
+    value !== null && Number.isFinite(value) ? [value] : [],
+  )
+  const low = Math.min(0, ...values)
+  const high = Math.max(0, ...values)
+  return { low, high: high === low ? low + 1 : high }
+}
+
+export function historySegments(
+  history: Metric['history'],
+  { low, high } = historyRange(history),
+): string[] {
+  if (history.length < 2) return []
   const start = history[0].timestamp,
     end = history[history.length - 1].timestamp
   const segments: string[] = []

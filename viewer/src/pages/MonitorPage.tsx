@@ -3,7 +3,7 @@ import type { components } from '../api.generated'
 import { errorMessage } from '../api'
 import { useSession } from '../session'
 import { Failure, Loading } from '../ui'
-import { historySegments, metricValue } from '../monitoring'
+import { historyRange, historySegments, metricValue } from '../monitoring'
 
 type Snapshot = components['schemas']['MonitorSnapshot']
 type Metric = components['schemas']['MonitorMetric']
@@ -30,36 +30,99 @@ const labels: Record<string, string> = {
   pprof_api: 'pprof · API',
   pprof_worker: 'pprof · Worker',
 }
-function History({ metric }: { metric: Metric }) {
-  const id = useId(),
-    lines = historySegments(metric.history)
-  return lines.length ? (
-    <svg className="monitor-chart" viewBox="0 0 240 80" role="img" aria-labelledby={id}>
+const overview = [
+  { id: 'requests', tone: 'indigo' },
+  { id: 'latency_p95', tone: 'orange' },
+  { id: 'cache_hit', tone: 'teal' },
+  { id: 'errors', tone: 'rose' },
+]
+
+function History({ metric, expanded = false }: { metric: Metric; expanded?: boolean }) {
+  const id = useId()
+  const range = historyRange(metric.history)
+  const lines = historySegments(metric.history, range)
+  if (!lines.length) {
+    return <span className="monitor-no-data">Chưa đủ mẫu để vẽ biểu đồ</span>
+  }
+  const chart = (
+    <svg
+      className="monitor-chart"
+      viewBox="0 0 240 80"
+      preserveAspectRatio="none"
+      role="img"
+      aria-labelledby={id}
+    >
       <title id={id}>
         {labels[metric.id] || metric.id} · lịch sử 15 phút; khoảng trống là thiếu mẫu
       </title>
-      <path d="M4 72 H236" stroke="#d5decc" />
+      {expanded && (
+        <>
+          <defs>
+            <linearGradient id={id + '-fill'} x1="0" x2="0" y1="0" y2="1">
+              <stop stopColor="currentColor" stopOpacity=".42" />
+              <stop offset="1" stopColor="currentColor" stopOpacity=".04" />
+            </linearGradient>
+          </defs>
+          <path
+            d="M4 10 H236 M4 25 H236 M4 40 H236 M4 55 H236 M4 70 H236"
+            className="monitor-gridlines"
+          />
+        </>
+      )}
       {lines.map((points, i) => (
-        <polyline
-          key={i}
-          points={points}
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-          vectorEffect="non-scaling-stroke"
-        />
+        <g key={i}>
+          {expanded && <polygon points={areaPoints(points)} fill={`url(#${id}-fill)`} />}
+          <polyline
+            points={points}
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2"
+            vectorEffect="non-scaling-stroke"
+          />
+        </g>
       ))}
     </svg>
-  ) : (
-    <p className="monitor-no-data">Chưa đủ mẫu để vẽ biểu đồ</p>
+  )
+  if (!expanded) return chart
+
+  return (
+    <div className="monitor-plot">
+      <div className="monitor-y-axis" aria-label="Trục giá trị">
+        {[range.high, (range.high + range.low) / 2, range.low].map((value) => (
+          <span key={value}>{metricValue({ value, unit: metric.unit })}</span>
+        ))}
+      </div>
+      <div className="monitor-plot-body">
+        {chart}
+        <div className="monitor-trend-axis">
+          <span>15 phút trước</span>
+          <span>Mẫu gần nhất</span>
+        </div>
+      </div>
+    </div>
   )
 }
+// Close each segment separately so missing samples remain visible as gaps.
+function areaPoints(points: string) {
+  const coordinates = points.split(' ')
+  const first = coordinates[0].split(',')[0]
+  const last = coordinates[coordinates.length - 1].split(',')[0]
+  return `${first},70 ${points} ${last},70`
+}
+
 export default function MonitorPage() {
   const { api } = useSession()
   const [snapshot, setSnapshot] = useState<Snapshot>()
   const [error, setError] = useState('')
   const [busy, setBusy] = useState(false)
   const [attempt, setAttempt] = useState(0)
+  const [chartId, setChartId] = useState('requests')
+  const metrics = snapshot?.metrics.filter((metric) => metric.id !== 'broker') ?? []
+  const highlights = overview.flatMap(({ id, tone }) => {
+    const metric = metrics.find((item) => item.id === id)
+    return metric ? [{ metric, tone }] : []
+  })
+  const selected = highlights.find(({ metric }) => metric.id === chartId) ?? highlights[0]
   useEffect(() => {
     const controller = new AbortController()
     let timer: ReturnType<typeof setTimeout> | undefined
@@ -99,14 +162,11 @@ export default function MonitorPage() {
     }
   }, [api, attempt])
   return (
-    <section className="monitor-page space-y-6" aria-labelledby="monitor-title">
+    <section className="monitor-page space-y-5" aria-labelledby="monitor-title">
       <div className="monitor-heading">
-        <div>
-          <p className="eyebrow">Sức khỏe hệ thống</p>
-          <h2 id="monitor-title" className="mt-2 text-2xl">
-            Monitor dự án
-          </h2>
-        </div>
+        <h1 id="monitor-title" className="text-3xl font-medium">
+          Monitor dự án
+        </h1>
         <button
           className="button-secondary"
           disabled={busy}
@@ -144,9 +204,14 @@ export default function MonitorPage() {
                   phải giá trị 0.
                 </div>
               )}
+              <h2 className="monitor-section-title">Trạng thái dịch vụ</h2>
               <div className="monitor-health-grid">
                 {snapshot.services.map((service) => (
-                  <article className="panel monitor-health" key={service.id}>
+                  <article
+                    className="panel monitor-health"
+                    data-status={service.status}
+                    key={service.id}
+                  >
                     <h3 className="font-medium">{labels[service.id] || service.id}</h3>
                     <p className={`monitor-state monitor-state-${service.status}`}>
                       {service.status === 'up'
@@ -161,9 +226,45 @@ export default function MonitorPage() {
                   </article>
                 ))}
               </div>
+              {highlights.length > 0 && (
+                <>
+                  <div className="monitor-kpi-grid">
+                    {highlights.map(({ metric, tone }) => (
+                      <button
+                        type="button"
+                        className="monitor-kpi"
+                        data-tone={tone}
+                        key={metric.id}
+                        aria-pressed={selected?.metric.id === metric.id}
+                        aria-controls="monitor-history"
+                        onClick={() => setChartId(metric.id)}
+                      >
+                        <span>{labels[metric.id]}</span>
+                        <strong className="monitor-value">{metricValue(metric)}</strong>
+                        <History metric={metric} />
+                      </button>
+                    ))}
+                  </div>
+                  {selected && (
+                    <section
+                      className="panel monitor-trend"
+                      id="monitor-history"
+                      data-tone={selected.tone}
+                      aria-labelledby="monitor-trend-title"
+                    >
+                      <h2 id="monitor-trend-title">Xu hướng · {labels[selected.metric.id]}</h2>
+                      <p className="text-xs text-stone-600">
+                        Cửa sổ 15 phút · chọn thẻ chỉ số để xem
+                      </p>
+                      <History metric={selected.metric} expanded />
+                    </section>
+                  )}
+                </>
+              )}
+              <h2 className="monitor-section-title">Chỉ số bổ sung</h2>
               <div className="monitor-metric-grid">
-                {snapshot.metrics
-                  .filter((metric) => metric.id !== 'broker')
+                {metrics
+                  .filter((metric) => !overview.some(({ id }) => id === metric.id))
                   .map((metric) => (
                     <article className="panel monitor-metric" key={metric.id}>
                       <h3 className="text-sm text-stone-600">{labels[metric.id] || metric.id}</h3>

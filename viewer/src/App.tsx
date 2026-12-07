@@ -129,8 +129,8 @@ function Workspace() {
       </div>
       <footer className="site-footer">
         <div>
-          <a href="#/" className="footer-brand">
-            E-commerce / Base
+          <a href="#/" className="footer-brand brand-wordmark">
+            Daisy
           </a>
           <p>Chọn những điều giản dị cho không gian của bạn.</p>
         </div>
@@ -169,13 +169,8 @@ function SiteHeader({ route, logout }: { route: string; logout: () => void }) {
   return (
     <header className="site-header">
       <div className="header-inner">
-        <a href="#/" className="brand" aria-label="E-commerce Base, trang chủ">
-          <span className="brand-mark" aria-hidden="true">
-            e.
-          </span>
-          <span>
-            E-commerce <span className="brand-suffix">/ Base</span>
-          </span>
+        <a href="#/" className="brand" aria-label="Daisy, trang chủ">
+          <span className="brand-wordmark">Daisy</span>
         </a>
         <button
           ref={toggle}

@@ -13,7 +13,7 @@ export default function RoomIllustration() {
           gradientUnits="userSpaceOnUse"
         >
           <stop stopColor="#f8f3e6" />
-          <stop offset="1" stopColor="#e3e8d5" />
+          <stop offset="1" stopColor="#f2d997" />
         </linearGradient>
         <linearGradient
           id={`${id}-chair`}
@@ -23,20 +23,20 @@ export default function RoomIllustration() {
           y2="320"
           gradientUnits="userSpaceOnUse"
         >
-          <stop stopColor="#8d9d73" />
-          <stop offset="1" stopColor="#5c7454" />
+          <stop stopColor="#bd8f3c" />
+          <stop offset="1" stopColor="#80602e" />
         </linearGradient>
       </defs>
       <rect x="20" y="15" width="480" height="370" rx="120" fill={`url(#${id}-wall)`} />
       <path
         d="M87 254V118a75 75 0 0 1 150 0v136H87Z"
         fill="#fdfbf4"
-        stroke="#d4d8c2"
+        stroke="#dac28a"
         strokeWidth="5"
       />
-      <path d="M162 45v208M88 147h149" stroke="#d4d8c2" strokeWidth="4" />
+      <path d="M162 45v208M88 147h149" stroke="#dac28a" strokeWidth="4" />
       <circle cx="203" cy="99" r="23" fill="#e6cd8d" opacity=".7" />
-      <path d="m89 254 148-74v74H89Z" fill="#e8ecdf" />
+      <path d="m89 254 148-74v74H89Z" fill="#f4e0af" />
       <ellipse cx="288" cy="340" rx="172" ry="24" fill="#acb59c" opacity=".2" />
       <path
         d="m239 285-12 57m105-57 12 57"
@@ -45,9 +45,9 @@ export default function RoomIllustration() {
         strokeLinecap="round"
       />
       <rect x="218" y="161" width="135" height="131" rx="51" fill={`url(#${id}-chair)`} />
-      <rect x="207" y="257" width="162" height="53" rx="22" fill="#718463" />
-      <rect x="200" y="217" width="27" height="77" rx="13" fill="#95a282" />
-      <rect x="344" y="217" width="27" height="77" rx="13" fill="#95a282" />
+      <rect x="207" y="257" width="162" height="53" rx="22" fill="#9d7334" />
+      <rect x="200" y="217" width="27" height="77" rx="13" fill="#c29a54" />
+      <rect x="344" y="217" width="27" height="77" rx="13" fill="#c29a54" />
       <path d="m256 212 28-12 26 52-34 15-20-55Z" fill="#dfd5b9" />
       <path d="M135 267v66m-31 0h63" stroke="#a68b6c" strokeWidth="7" strokeLinecap="round" />
       <ellipse cx="135" cy="264" rx="48" ry="12" fill="#bda381" />

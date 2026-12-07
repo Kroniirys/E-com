@@ -1,4 +1,4 @@
-# E-commerce Base
+# Daisy
 
 Workspace tách rõ hai phần: **WAS là backend Go**, **Viewer là frontend React**. Phase 01–06 đã triển khai và kiểm chứng Base local: tài khoản/catalog/tồn kho, mua hàng COD/mock, coupon/review/admin, cache/events/notification và monitoring. Phase06 bổ sung security fixes, benchmark và backup/restore. Hướng dẫn chạy/demo/test tại [handover](docs/handover.md); kết quả và giới hạn tại [testing](docs/testing-report.md), [benchmark](docs/benchmark-report.md).
 

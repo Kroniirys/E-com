@@ -1,9 +1,9 @@
 {
   "openapi": "3.0.3",
   "info": {
-    "title": "E-commerce Base API",
+    "title": "Daisy API",
     "version": "0.6.0",
-    "description": "E-commerce Base Phase01–05, các endpoint đã hiện thực; worker và metrics trên network nội bộ/local."
+    "description": "Daisy Phase01–05, các endpoint đã hiện thực; worker và metrics trên network nội bộ/local."
   },
   "servers": [
     {

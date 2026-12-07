@@ -8,7 +8,6 @@ import { useCategoryOptions, useLoad, useRoute } from '../hooks'
 import { EmptyState, Failure, Field, ListState, Pagination } from '../ui'
 import Icon from '../components/Icon'
 import ProductImage from '../components/ProductImage'
-import RoomIllustration from '../components/RoomIllustration'
 
 export default function CatalogPage() {
   const searchInput = useRef<HTMLInputElement>(null)
@@ -35,64 +34,31 @@ export default function CatalogPage() {
       <section className="store-hero">
         <div className="hero-copy">
           <p className="eyebrow">
-            <span className="eyebrow-line" /> Dành cho những ngày ở nhà
+            <span className="eyebrow-line" /> Nội thất và thiết bị gia dụng
           </p>
           <h1>
-            Một chút bình yên,
-            <br />
-            <em>cho từng góc nhỏ.</em>
+            Một chút bình yên, <em>cho từng góc nhỏ.</em>
           </h1>
-          <p className="hero-description">
-            Những món đồ giản dị, một không gian thật riêng. Khám phá những lựa chọn cho tổ ấm của
-            bạn.
-          </p>
-          <button
-            className="button-primary hero-cta"
-            onClick={() => {
-              const target = document.getElementById('catalog-title')
-              target?.focus({ preventScroll: true })
-              target?.scrollIntoView({
-                behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches
-                  ? 'auto'
-                  : 'smooth',
-                block: 'start',
-              })
-            }}
-          >
-            Khám phá bộ sưu tập <Icon name="arrow" />
-          </button>
-          <span className="hero-caption">Ít hơn một chút. Vừa vặn hơn mỗi ngày.</span>
         </div>
-        <div className="hero-art">
-          <span className="hero-art-label">GÓC NHỎ / CẢM HỨNG LỚN</span>
-          <RoomIllustration />
-          <span className="hero-art-note">Một không gian để trở về.</span>
-        </div>
+        <button
+          className="button-primary hero-cta"
+          onClick={() => {
+            const target = document.getElementById('catalog-title')
+            target?.focus({ preventScroll: true })
+            target?.scrollIntoView({
+              behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches
+                ? 'auto'
+                : 'smooth',
+              block: 'start',
+            })
+          }}
+        >
+          Khám phá bộ sưu tập <Icon name="arrow" />
+        </button>
       </section>
-      <div className="store-promises" aria-label="Trải nghiệm mua sắm">
-        <div>
-          <Icon name="search" />
-          <span>
-            Tìm món đồ phù hợp<small>Tìm kiếm, lọc theo danh mục</small>
-          </span>
-        </div>
-        <div>
-          <Icon name="box" />
-          <span>
-            Tồn kho rõ ràng<small>Xem số lượng trước khi mua</small>
-          </span>
-        </div>
-        <div>
-          <Icon name="truck" />
-          <span>
-            Theo dõi từng đơn<small>Cập nhật trạng thái trong tài khoản</small>
-          </span>
-        </div>
-      </div>
       <section aria-labelledby="catalog-title" className="catalog-section">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">Những lựa chọn cho bạn</p>
             <h2 id="catalog-title" tabIndex={-1}>
               Khám phá sản phẩm
             </h2>
@@ -212,16 +178,9 @@ export default function CatalogPage() {
                             src={product.images[0]?.url}
                             alt={product.images[0]?.alt || product.name}
                           />
-                          <span
-                            className={`stock-badge ${product.out_of_stock ? 'stock-empty' : ''}`}
-                          >
-                            <span />
-                            {product.out_of_stock ? 'Hết hàng' : 'Còn hàng'}
-                          </span>
                           {discount > 0 && <span className="discount-badge">−{discount}%</span>}
                         </div>
                         <div className="product-card-copy">
-                          <p className="product-sku">{product.sku}</p>
                           <h3>{product.name}</h3>
                           <div className="product-price">
                             <strong>{money(product.price_minor)}</strong>
@@ -232,6 +191,12 @@ export default function CatalogPage() {
                               <Icon name="arrow" />
                             </span>
                           </div>
+                          <span
+                            className={`stock-badge ${product.out_of_stock ? 'stock-empty' : ''}`}
+                          >
+                            <span />
+                            {product.out_of_stock ? 'Hết hàng' : 'Còn hàng'}
+                          </span>
                         </div>
                       </a>
                     )

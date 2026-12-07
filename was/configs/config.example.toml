@@ -42,7 +42,7 @@ http_address = ":8082"
 url = "http://127.0.0.1:8080/health/ready"
 
 [seed]
-store_name = "E-commerce Base"
+store_name = "Daisy"
 shipping_fee_vnd = 30000
 demo_data = false
 phase04_data = false

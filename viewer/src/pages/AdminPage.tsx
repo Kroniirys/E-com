@@ -26,11 +26,13 @@ export default function AdminPage({ tab }: { tab: string }) {
     activeLink.current?.scrollIntoView({ block: 'nearest', inline: 'nearest' })
   }, [tab])
   return (
-    <main className="page space-y-7">
-      <div>
-        <p className="eyebrow">Khu vực quản trị</p>
-        <h1 className="mt-3 text-3xl font-medium">Quản lý cửa hàng</h1>
-      </div>
+    <main className={`page space-y-7${tab === 'monitor' ? ' admin-monitor-page' : ''}`}>
+      {tab !== 'monitor' && (
+        <div>
+          <p className="eyebrow">Khu vực quản trị</p>
+          <h1 className="mt-3 text-3xl font-medium">Quản lý cửa hàng</h1>
+        </div>
+      )}
       <div className="admin-layout">
         <nav aria-label="Quản trị cửa hàng" className="admin-nav">
           <p className="admin-nav-caption">Không gian quản trị</p>

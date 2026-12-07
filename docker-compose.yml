@@ -62,7 +62,7 @@ services:
     command: [/app/seed]
     environment:
       <<: *app-environment
-      SEED_STORE_NAME: ${SEED_STORE_NAME:-E-commerce Base}
+      SEED_STORE_NAME: ${SEED_STORE_NAME:-Daisy}
       SEED_SHIPPING_FEE_VND: ${SEED_SHIPPING_FEE_VND:-30000}
       SEED_PHASE04_DATA: ${SEED_PHASE04_DATA:-false}
       SEED_DEMO_DATA: ${SEED_DEMO_DATA:-true}

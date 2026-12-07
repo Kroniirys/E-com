@@ -44,7 +44,7 @@ func NewRoot() *cobra.Command {
 	var path string
 	var source *config.Source
 	get := func(key string) string { return source.Get(key) }
-	root := &cobra.Command{Use: "ecom", Short: "E-commerce WAS services and tools", Version: Version, SilenceUsage: true, SilenceErrors: true}
+	root := &cobra.Command{Use: "ecom", Short: "Daisy WAS services and tools", Version: Version, SilenceUsage: true, SilenceErrors: true}
 	root.CompletionOptions.DisableDefaultCmd = true
 	root.PersistentFlags().StringVar(&path, "config", "", "TOML configuration file (or ECOM_CONFIG)")
 	flags := root.PersistentFlags()
