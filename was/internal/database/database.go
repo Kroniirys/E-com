@@ -13,6 +13,7 @@ import (
 )
 
 const SchemaVersion = 5
+const defaultStoreName = "Daisy"
 
 type StoreSettings struct {
 	ID               bool      `json:"-" gorm:"primaryKey"`
@@ -68,6 +69,7 @@ func Store(ctx context.Context, db *gorm.DB) (StoreSettings, error) {
 	if err := db.WithContext(ctx).Where("id = ?", true).Take(&settings).Error; err != nil {
 		return settings, errors.New("store settings are not ready")
 	}
+	settings.Name = displayStoreName(settings.Name)
 	return settings, nil
 }
 
@@ -75,9 +77,19 @@ func Seed(ctx context.Context, db *gorm.DB, name string, shippingFee int64) erro
 	if len(strings.TrimSpace(name)) == 0 || utf8.RuneCountInString(name) > 120 || shippingFee < 0 || shippingFee > 9000000000000 {
 		return errors.New("invalid seed store settings")
 	}
-	result := db.WithContext(ctx).Exec("INSERT INTO store_settings (id, name, currency, shipping_fee_minor) VALUES (true, ?, 'VND', ?) ON CONFLICT (id) DO NOTHING", name, shippingFee)
+	result := db.WithContext(ctx).Exec("INSERT INTO store_settings (id, name, currency, shipping_fee_minor) VALUES (true, ?, 'VND', ?) ON CONFLICT (id) DO NOTHING", displayStoreName(name), shippingFee)
 	if result.Error != nil {
 		return errors.New("store settings seed failed")
 	}
 	return nil
+}
+
+// Translate legacy defaults for existing databases and private seed configuration.
+func displayStoreName(name string) string {
+	switch strings.ToLower(strings.TrimSpace(name)) {
+	case "e-com", "e-commerce base", "e-commerce / base":
+		return defaultStoreName
+	default:
+		return name
+	}
 }

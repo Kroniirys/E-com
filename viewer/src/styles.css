@@ -393,15 +393,15 @@ input[type='checkbox'] {
   align-items: center;
   border-radius: 50px;
   padding: 5px 11px;
-  background: #f0f1ed;
-  color: #5e675e;
+  background: #f5eee2;
+  color: #685c4a;
   font-size: 12px;
   font-weight: 550;
   white-space: nowrap;
 }
 .status-positive {
-  background: #e6f0e2;
-  color: #315b35;
+  background: #fff1c6;
+  color: #674800;
 }
 .status-pending {
   background: #fcf1d9;
@@ -652,16 +652,16 @@ input[type='checkbox'] {
   margin-top: 8px;
   align-items: center;
   gap: 6px;
-  background: #edf5ea;
+  background: #fff1c6;
   padding: 4px 9px;
   border-radius: 30px;
   font-size: 10px;
-  color: #3a6147;
+  color: #674800;
 }
 .stock-badge > span {
   width: 5px;
   height: 5px;
-  background: #5e8c58;
+  background: #916506;
   border-radius: 50%;
 }
 .stock-empty {
@@ -669,7 +669,7 @@ input[type='checkbox'] {
   color: #66594c;
 }
 .stock-empty > span {
-  background: #999e95;
+  background: #867765;
 }
 .discount-badge {
   position: absolute;
@@ -793,8 +793,8 @@ input[type='checkbox'] {
   align-items: center;
   gap: 10px;
   border-radius: 12px;
-  background: #e8f0e2;
-  color: #3c643e;
+  background: #fff1c6;
+  color: #674800;
   padding: 15px;
   font-size: 13px;
 }
@@ -901,7 +901,7 @@ input[type='checkbox'] {
   position: relative;
   text-align: center;
   font-size: 11px;
-  color: #7b8575;
+  color: #685c4a;
 }
 .order-step::after {
   position: absolute;
@@ -929,17 +929,17 @@ input[type='checkbox'] {
   font-size: 11px;
 }
 .order-step[data-complete='true'] {
-  color: #3f6540;
+  color: #674800;
 }
 .order-step[data-complete='true'] .order-step-icon {
-  background: #e5eddd;
-  border-color: #c8d7b8;
+  background: #ffe499;
+  border-color: #d9b45b;
 }
 .order-step[aria-current='step'] .order-step-icon {
   background: var(--ink);
   color: white;
   border-color: var(--ink);
-  box-shadow: 0 0 0 4px #eaf0e1;
+  box-shadow: 0 0 0 4px #fff1c6;
 }
 .notifications-intro {
   display: flex;
@@ -951,10 +951,10 @@ input[type='checkbox'] {
   place-items: center;
   height: 58px;
   width: 58px;
-  background: #e7eedf;
+  background: #fff1c6;
   border-radius: 18px;
   flex-shrink: 0;
-  color: #57774e;
+  color: #785609;
 }
 .notification-card {
   border: 1px solid var(--line);
@@ -963,8 +963,8 @@ input[type='checkbox'] {
   background: white;
 }
 .notification-card[data-unread='true'] {
-  border-left: 4px solid #557b4a;
-  background: #fcfdf9;
+  border-left: 4px solid #c48e0c;
+  background: #fffbf0;
 }
 .notification-card h2 {
   display: flex;
@@ -976,7 +976,7 @@ input[type='checkbox'] {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #628253;
+  background: #916506;
   flex-shrink: 0;
 }
 .cart-item-image {
@@ -1228,7 +1228,7 @@ input[type='checkbox'] {
   font-weight: 600;
 }
 .monitor-state-up {
-  color: #37633a;
+  color: #674800;
 }
 .monitor-state-down {
   color: #9f3027;
@@ -1281,18 +1281,15 @@ input[type='checkbox'] {
 .admin-monitor-page {
   max-width: 1480px;
 }
-.site-shell:has(.admin-monitor-page) {
-  background: #f4f4fa;
-}
 .admin-monitor-page .admin-nav {
-  background: linear-gradient(160deg, #272344, #32254e 60%, #432438);
+  background: linear-gradient(160deg, #241e15, #34291b 60%, #493319);
   border-color: transparent;
 }
 .admin-monitor-page .admin-nav-caption {
-  color: #ddd1ee;
+  color: #eddaaf;
 }
 .admin-monitor-page .admin-nav a {
-  color: #f9f3ff;
+  color: #fff7e5;
 }
 .admin-monitor-page .admin-nav a:hover {
   background: #ffffff19;
@@ -1306,35 +1303,37 @@ input[type='checkbox'] {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
 }
-[data-tone='indigo'] {
-  --chart-ink: #5142cb;
-  --kpi-background: linear-gradient(130deg, #4934ab, #334d9c);
+[data-tone='gold'] {
+  --chart-ink: #9b6500;
+  --kpi-background: linear-gradient(130deg, #ffe36f, var(--daisy));
 }
-[data-tone='orange'] {
-  --chart-ink: #b54416;
-  --kpi-background: linear-gradient(130deg, #ad301c, #9b490d);
+[data-tone='honey'] {
+  --chart-ink: #885300;
+  --kpi-background: linear-gradient(130deg, #ffdf83, #f3b92a);
 }
-[data-tone='teal'] {
-  --chart-ink: #08796d;
-  --kpi-background: linear-gradient(130deg, #086053, #087568);
+[data-tone='cream'] {
+  --chart-ink: #785609;
+  --kpi-background: linear-gradient(130deg, #fff8e5, #ffe7a2);
 }
-[data-tone='rose'] {
-  --chart-ink: #ac2864;
-  --kpi-background: linear-gradient(130deg, #81317c, #ac285b);
+[data-tone='cocoa'] {
+  --chart-ink: #785036;
+  --kpi-ink: #fff7e5;
+  --kpi-background: linear-gradient(130deg, #53391f, #362718);
 }
 .monitor-kpi {
   display: block;
   min-width: 0;
   padding: 14px;
   border-radius: 16px;
-  color: white;
+  border: 1px solid var(--line);
+  color: var(--kpi-ink, var(--ink));
   background: var(--kpi-background);
   cursor: pointer;
   text-align: left;
   font-size: 0.83rem;
 }
 .monitor-kpi[aria-pressed='true'] {
-  box-shadow: inset 0 0 0 3px var(--daisy);
+  box-shadow: 0 0 0 2px #8c620a;
 }
 .monitor-kpi .monitor-value {
   display: block;
@@ -1347,14 +1346,14 @@ input[type='checkbox'] {
   margin: 2px 0 0;
 }
 .monitor-kpi .monitor-no-data {
-  color: white;
+  color: inherit;
   font-size: 0.75rem;
 }
 .monitor-trend,
 .monitor-health,
 .monitor-metric {
-  border-color: #e5e2ee;
-  box-shadow: 0 3px 12px #29214b0a;
+  border-color: #e8ddc4;
+  box-shadow: 0 3px 12px #51350b0a;
 }
 .monitor-trend h2,
 .monitor-section-title {
@@ -1368,7 +1367,7 @@ input[type='checkbox'] {
 }
 .monitor-gridlines {
   fill: none;
-  stroke: #e7e5ee;
+  stroke: #eadfc9;
   vector-effect: non-scaling-stroke;
 }
 .monitor-trend-axis {
@@ -1376,7 +1375,7 @@ input[type='checkbox'] {
   justify-content: space-between;
   gap: 12px;
   font-size: 0.75rem;
-  color: #60576b;
+  color: #685c4a;
 }
 .monitor-health {
   padding: 14px 16px;
@@ -1397,7 +1396,7 @@ input[type='checkbox'] {
   background: currentColor;
 }
 .monitor-metric .monitor-chart {
-  color: #6252b2;
+  color: #916506;
 }
 @media (min-width: 1150px) {
   .monitor-kpi-grid {
@@ -1456,5 +1455,5 @@ input[type='checkbox'] {
   white-space: nowrap;
   font-size: 0.7rem;
   line-height: 0;
-  color: #60576b;
+  color: #685c4a;
 }

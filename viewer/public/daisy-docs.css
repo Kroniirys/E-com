@@ -1,0 +1,59 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  background: #fffaf0;
+  color: #241e15;
+}
+body {
+  margin: 0;
+}
+.docs-header {
+  padding: 14px clamp(20px, 5vw, 64px);
+  border-bottom: 3px solid #ffd043;
+  background: #fffdf6;
+}
+.docs-brand {
+  display: inline-block;
+  border-radius: 14px 14px 14px 4px;
+  background: #241e15;
+  padding: 4px 14px 7px;
+  color: #ffd043;
+  font: italic 700 32px/1.15 Georgia, serif;
+  text-decoration: none;
+}
+.docs-content {
+  width: min(760px, calc(100% - 40px));
+  margin: 36px auto;
+  line-height: 1.65;
+}
+.docs-content a,
+.swagger-ui a {
+  color: #785609;
+}
+.swagger-ui .topbar {
+  display: none;
+}
+.swagger-ui .scheme-container,
+.swagger-ui section.models {
+  background: #fffdf6;
+}
+.swagger-ui .opblock:is(.opblock-get, .opblock-post, .opblock-put, .opblock-patch, .opblock-head, .opblock-options) {
+  background: #fff6db;
+  border-color: #dcc48c;
+}
+.swagger-ui .opblock:is(.opblock-get, .opblock-post, .opblock-put, .opblock-patch, .opblock-head, .opblock-options) .opblock-summary {
+  border-color: #dcc48c;
+}
+.swagger-ui .opblock:is(.opblock-get, .opblock-post, .opblock-put, .opblock-patch, .opblock-head, .opblock-options) .opblock-summary-method,
+.swagger-ui .btn.execute {
+  color: #241e15;
+  background: #ffd043;
+  border-color: #bf8b16;
+}
+.swagger-ui .btn.authorize {
+  color: #785609;
+  border-color: #bf8b16;
+}
+.swagger-ui .btn.authorize svg {
+  fill: #785609;
+}

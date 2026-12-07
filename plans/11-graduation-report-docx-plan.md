@@ -1,6 +1,6 @@
 # Kế hoạch biên soạn báo cáo đồ án DOCX cho Daisy
 
-Ngày lập: 03/12/2026. Trạng thái: kế hoạch, chưa biên soạn báo cáo DOCX.
+Ngày lập: 03/12/2026. Trạng thái: đã biên soạn DOCX và kiểm tra bản render, chờ điền thông tin bìa.
 
 ## 1. Mục tiêu và phạm vi
 
@@ -185,3 +185,8 @@ Khi viết bản thảo có thể đánh dấu mục thiếu trong hồ sơ ngu�
 ## 10. Kết quả lượt lập kế hoạch
 
 Đã đọc nội dung PDF, kiểm tra trực quan các trang đại diện bìa/mã nguồn/kiểm thử, đối chiếu manifest công nghệ, cấu trúc hệ thống và tài liệu/evidence hiện có. Chỉ tạo kế hoạch này; giữ nguyên PDF mẫu, chưa tạo DOCX/PDF báo cáo mới, chưa chạy lại hệ thống hoặc thay đổi mã nguồn.
+
+
+## 11. Kết quả biên soạn — 07/12/2026
+
+Đã triển khai BC-01 đến BC-05 trên revision dự án `7e0edc6`. Bộ bàn giao gồm [DOCX](../baocao/dau-ra/bao-cao-do-an-daisy.docx), [PDF đối chiếu bố cục](../baocao/dau-ra/bao-cao-do-an-daisy.pdf), [nội dung nguồn](../baocao/noi-dung/) và [tài nguyên](../baocao/tai-nguyen/). Đã kiểm 22 trang A4, mục lục, danh mục 9 hình và 8 bảng đánh số. Theo yêu cầu, giữ mẫu bìa và để trống ô sinh viên, giảng viên cùng ngày nộp. Xem [biên bản kiểm tra](../baocao/dau-ra/bien-ban-kiem-tra.md).

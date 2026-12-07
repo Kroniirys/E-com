@@ -1,6 +1,6 @@
 # WAS — Backend
 
-Go module của backend E-commerce Base. Toàn bộ entrypoint, mã nguồn Go, SQL migration, integration tests và binary build nằm trong thư mục này.
+Go module của backend Daisy. Toàn bộ entrypoint, mã nguồn Go, SQL migration, integration tests và binary build nằm trong thư mục này.
 
 ```bash
 make build

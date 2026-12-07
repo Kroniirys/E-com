@@ -37,7 +37,7 @@ export default function RoomIllustration() {
       <path d="M162 45v208M88 147h149" stroke="#dac28a" strokeWidth="4" />
       <circle cx="203" cy="99" r="23" fill="#e6cd8d" opacity=".7" />
       <path d="m89 254 148-74v74H89Z" fill="#f4e0af" />
-      <ellipse cx="288" cy="340" rx="172" ry="24" fill="#acb59c" opacity=".2" />
+      <ellipse cx="288" cy="340" rx="172" ry="24" fill="#a08861" opacity=".2" />
       <path
         d="m239 285-12 57m105-57 12 57"
         stroke="#675747"
@@ -58,7 +58,7 @@ export default function RoomIllustration() {
       <path d="m108 242 4-28h23l5 28h-32Z" fill="#bd8065" />
       <path
         d="M125 215v-54m0 32c-20-2-27-18-23-29 18 0 26 13 23 29Zm0-15c17 0 28-11 26-27-18-1-29 11-26 27Z"
-        fill="#6c8562"
+        fill="#a16d15"
       />
       <path d="m100 93 7 7m-7 0 7-7m330 162 9 9m-9 0 9-9" stroke="#c3b888" strokeWidth="2" />
     </svg>

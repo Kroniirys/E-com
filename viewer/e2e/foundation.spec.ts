@@ -20,5 +20,5 @@ test('UI đọc backend/database thật và tài liệu API local hoạt động
   await page.setViewportSize({ width: 1440, height: 1000 })
   await page.screenshot({ path: `${evidenceDir}/desktop.png`, fullPage: true })
   await page.getByRole('link', { name: 'Tài liệu API' }).click()
-  await expect(page.getByRole('heading', { name: /E-commerce Base API/ })).toBeVisible()
+  await expect(page.getByRole('heading', { name: /Daisy API/ })).toBeVisible()
 })

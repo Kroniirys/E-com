@@ -297,7 +297,7 @@ function OrderDetail({ id, admin }: { id: string; admin: boolean }) {
         <h2 className="text-xl font-medium">Lịch sử đơn hàng</h2>
         <ol className="space-y-3">
           {o.history.map((h) => (
-            <li key={h.id} className="border-l-2 border-[#c6d3bd] pl-4 text-sm">
+            <li key={h.id} className="border-l-2 border-[#dfc68a] pl-4 text-sm">
               <p>
                 {h.from_status ? `${statusNames[h.from_status]} → ` : ''}
                 {statusNames[h.to_status]}

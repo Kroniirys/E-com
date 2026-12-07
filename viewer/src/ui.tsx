@@ -53,7 +53,7 @@ export function Notice({ children }: { children: ReactNode }) {
   return (
     <p
       role="status"
-      className="rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-sm text-emerald-900"
+      className="rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-950"
     >
       {children}
     </p>
@@ -134,7 +134,7 @@ export function Field({
       .filter(Boolean)
       .join(' ') || undefined
   return (
-    <div className="grid gap-2 text-sm font-medium text-[#365347]">
+    <div className="grid gap-2 text-sm font-medium text-[#57452d]">
       <label htmlFor={id}>{label}</label>
       {cloneElement(control, { id, 'aria-describedby': description })}
       {hint && (

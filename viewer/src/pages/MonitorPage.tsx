@@ -31,10 +31,10 @@ const labels: Record<string, string> = {
   pprof_worker: 'pprof · Worker',
 }
 const overview = [
-  { id: 'requests', tone: 'indigo' },
-  { id: 'latency_p95', tone: 'orange' },
-  { id: 'cache_hit', tone: 'teal' },
-  { id: 'errors', tone: 'rose' },
+  { id: 'requests', tone: 'gold' },
+  { id: 'latency_p95', tone: 'honey' },
+  { id: 'cache_hit', tone: 'cream' },
+  { id: 'errors', tone: 'cocoa' },
 ]
 
 function History({ metric, expanded = false }: { metric: Metric; expanded?: boolean }) {

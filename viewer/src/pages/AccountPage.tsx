@@ -159,7 +159,7 @@ export default function AccountPage() {
                       <div className="flex justify-between gap-4">
                         <h3 className="font-medium">{address.recipient}</h3>
                         {address.is_default && (
-                          <span className="text-xs text-emerald-700">Mặc định</span>
+                          <span className="text-xs text-[#785609]">Mặc định</span>
                         )}
                       </div>
                       <p className="mt-2 text-sm text-stone-500">{address.phone}</p>

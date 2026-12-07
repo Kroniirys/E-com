@@ -58,7 +58,7 @@ export default function ProductPage({ id }: { id: string }) {
             {categories.items
               .filter((item) => product.category_ids.includes(item.id))
               .map((item) => (
-                <span key={item.id} className="rounded-full bg-[#e8edde] px-3 py-1 text-xs">
+                <span key={item.id} className="rounded-full bg-[#fff1c6] px-3 py-1 text-xs">
                   {item.name}
                 </span>
               ))}
