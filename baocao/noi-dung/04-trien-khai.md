@@ -2,15 +2,15 @@
 
 ## 4.1. Cửa hàng và dữ liệu demo
 
-Viewer cung cấp tìm kiếm, lọc danh mục, sắp xếp và phân trang. Trang chi tiết tách ảnh, mô tả, giá và tình trạng hàng, còn giỏ dùng thông tin hiện hành để hiển thị số lượng và tổng tiền. Daisy dùng logo chữ nghiêng màu vàng trên nền nâu đậm. Banner trang chủ chỉ gồm tiêu đề và nút khám phá để đưa người mua tới bộ lọc và danh mục sớm hơn. Trên desktop, danh mục có bốn sản phẩm mỗi hàng. Thẻ trình bày ảnh, tên, giá và tình trạng tồn kho theo thứ tự đọc.
+Daisy gợi ý khi khách nhập tên hoặc mã sản phẩm. Khách có thể lọc theo phòng, danh mục, giá, đánh giá và tình trạng còn hàng. Mục Xu hướng xếp theo lượt mở trang chi tiết trong bảy ngày. Mục Bán chạy tính số lượng sản phẩm trong các đơn tạo trong 30 ngày gần nhất đã giao và đã thanh toán. Trình duyệt lưu danh sách yêu thích và lịch sử xem để khách dễ tìm lại sản phẩm.
 
 @figure cua-hang-daisy.png Hình 4.1. Cửa hàng Daisy với dữ liệu catalog mẫu
 
-Hình 4.1 được chụp trong phiên kiểm giao diện tháng 12/2026. Dữ liệu sản phẩm lấy từ bộ catalog của dự án và được trả qua fixture trình duyệt. Bộ dữ liệu có 48 sản phẩm thuộc 7 nhóm và 90 ảnh Amazon Berkeley Objects (ABO). Giá VND và tồn kho là dữ liệu giả lập để chạy thử. Ảnh và siêu dữ liệu ABO được ghi công theo CC BY 4.0 [7].
+Hình 4.1 ghi lại cửa hàng kết nối với API thử nghiệm. Bộ dữ liệu gồm 154 sản phẩm thuộc 14 danh mục và 301 ảnh từ Amazon Berkeley Objects (ABO), theo giấy phép CC BY 4.0 [7]. Giá, tồn kho và hai chương trình ưu đãi trong hình là dữ liệu mô phỏng.
 ---
 ## 4.2. Mua hàng và quản trị đơn
 
-Khách thêm sản phẩm, chọn địa chỉ và phương thức thanh toán, sau đó kiểm tra tổng tiền trước khi xác nhận. Nếu đang thử cổng mô phỏng, khách có thể quan sát thử thất bại rồi tạo lượt thử mới. Trang theo dõi đơn trình bày lịch sử trạng thái. Thông báo có thể được đọc và trạng thái đã đọc được lưu lại.
+Khách có thể xem nhanh sản phẩm và mở giỏ hàng ngay trên trang danh mục. Khi đặt hàng, khách chọn địa chỉ, phương thức thanh toán và mã ưu đãi. Mã combo yêu cầu ít nhất hai sản phẩm khác nhau. Máy chủ kiểm tra lại giỏ hàng, hạn dùng và số lượt còn lại của mã trước khi tạo đơn.
 
 @figure thanh-toan-mock-daisy.png Hình 4.2. Chi tiết đơn và lịch sử thanh toán mô phỏng trên Daisy
 
@@ -19,11 +19,11 @@ Giao diện đơn dùng nền kem và sắc vàng để làm rõ bước xử l�
 ---
 ## 4.3. Quản trị cửa hàng
 
-Quản trị viên dùng khu vực riêng để quản lý đơn, kho, danh mục, người dùng, coupon và đánh giá. Trạng thái của đơn giới hạn thao tác tiếp theo để tránh chuyển bước tùy ý. Khi giao thành công, khách đủ điều kiện đánh giá sản phẩm đã mua. Quản trị viên điều chỉnh khả năng hiển thị của đánh giá theo quy tắc kiểm duyệt [2], [4].
+Quản trị viên quản lý sản phẩm, kho, đơn hàng và đánh giá. Với mỗi mã ưu đãi, quản trị viên có thể giữ mã riêng hoặc công khai dưới dạng Flash Sale hay combo. Bảng tổng quan hiển thị doanh thu, tỷ lệ giỏ hàng chuyển thành đơn và năm sản phẩm bán chạy nhất. Mỗi giỏ được tính từ lần thêm hàng đầu tiên đến khi khách đặt đơn hoặc bỏ hết hàng.
 
 @figure quan-tri-don-daisy.png Hình 4.3. Giao diện quản trị Daisy với một đơn COD đã giao
 
-Hình 4.2 và Hình 4.3 được chụp từ Viewer hiện tại với dữ liệu đơn và địa chỉ mô phỏng. Kết quả kiểm thử luồng thanh toán và quản trị đơn được trình bày riêng theo minh chứng Phase 06 [4].
+Hình 4.2 và Hình 4.3 minh họa luồng xử lý đơn với dữ liệu mô phỏng ở phiên bản trước. Kết quả kiểm thử thanh toán và quản trị đơn được trình bày trong phần thực nghiệm Phase 06 [4].
 ---
 ## 4.4. Monitor và công cụ giả lập
 
@@ -42,3 +42,16 @@ Trang thông báo giúp khách xem các cập nhật sau khi đặt hàng, như 
 @figure thong-bao-daisy.png Hình 4.5. Trang thông báo Daisy với trạng thái chưa đọc và đã đọc
 
 Hình được chụp từ Viewer hiện tại với dữ liệu minh họa. Việc tạo thông báo qua worker và lưu trạng thái đã đọc được đối chiếu với minh chứng kiểm thử [4], [6].
+
+---
+## 4.6. Xếp hạng, ưu đãi và chuyển đổi giỏ hàng
+
+**Xếp hạng theo lượt xem.** Khi khách mở trang chi tiết, API ghi thêm một lượt xem trong ngày UTC và một sự kiện product.viewed vào cùng giao dịch PostgreSQL. Worker nhận sự kiện qua RabbitMQ và cập nhật Redis bằng tổng lượt xem trong ngày. Nếu tổng mới là 12 nhưng bản tin cũ mang giá trị 10 đến sau, Redis vẫn giữ 12. Nhờ vậy, việc chuyển lại bản tin không làm tăng sai thứ hạng [28].
+
+**Diễn giải thứ hạng.** Mục Xu hướng cộng lượt mở trang trong ngày hiện tại và sáu ngày trước đó. Một người có thể mở lại cùng sản phẩm nhiều lần. Mục Bán chạy cộng số lượng trong các đơn tạo trong 30 ngày gần nhất, đã giao và đã thanh toán. Vì vậy, một chiếc ghế được xem nhiều vẫn có thể vắng mặt trong danh sách bán chạy.
+
+**Ví dụ tính tiền.** Giả sử khách mua một bàn giá 1.500.000 đồng và một đèn giá 500.000 đồng. Với mã combo giảm 10% còn hiệu lực, đủ lượt và đạt mức mua tối thiểu, tiền giảm là 200.000 đồng. Phí giao hàng 30.000 đồng được cộng sau khi giảm, nên khách trả 1.830.000 đồng. Nếu khách chỉ mua hai chiếc đèn cùng mã sản phẩm, giỏ chỉ có một loại hàng và mã combo bị từ chối.
+
+**Cách tính tỷ lệ chuyển đổi.** Hệ thống mở một phiên giỏ khi khách thêm hàng và đóng phiên khi khách tạo đơn hoặc bỏ hết hàng. Báo cáo chọn các phiên theo ngày bắt đầu. Tử số là số phiên đã gắn với đơn hàng, mẫu số là tổng số phiên bắt đầu trong kỳ. Ví dụ, 12 trong 40 phiên đã tạo đơn tương ứng 30%. Khi chưa có phiên nào, bảng tổng quan hiển thị dấu gạch ngang.
+
+**Giới hạn khi so sánh.** Một giỏ mở cuối tháng có thể tạo đơn vào tháng sau. Khi đó, tỷ lệ của tháng mở giỏ sẽ tăng nếu truy vấn lại. Đơn bị hủy sau khi tạo vẫn được tính là một lần chuyển đổi. Để đánh giá doanh thu, quản trị viên cần xem riêng các đơn đã giao và đã thanh toán.

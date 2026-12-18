@@ -9,11 +9,22 @@ export default function ProductGallery({
   name: string
 }) {
   const [selected, setSelected] = useState(0)
+  const [zoom, setZoom] = useState(false)
   const active = images[selected] ? selected : 0
   const current = images[active]
   return (
     <section className="product-gallery" aria-label="Hình ảnh sản phẩm">
-      <div className="gallery-main">
+      <div className={zoom ? 'gallery-main zoomed' : 'gallery-main'}>
+        {current && (
+          <button
+            type="button"
+            className="zoom-control"
+            aria-pressed={zoom}
+            onClick={() => setZoom(!zoom)}
+          >
+            {zoom ? 'Thu nhỏ' : 'Phóng to'}
+          </button>
+        )}
         <ProductImage src={current?.url} alt={current?.alt || name} loading="eager" />
       </div>
       {images.length > 1 && (
@@ -24,7 +35,10 @@ export default function ProductGallery({
               className="gallery-thumbnail"
               aria-label={`Xem ảnh ${index + 1}`}
               aria-pressed={index === active}
-              onClick={() => setSelected(index)}
+              onClick={() => {
+                setZoom(false)
+                setSelected(index)
+              }}
               key={`${image.url}-${index}`}
             >
               <ProductImage src={image.url} alt={image.alt || `${name}, ảnh ${index + 1}`} />

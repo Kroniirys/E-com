@@ -3,6 +3,7 @@ package catalog
 import (
 	"context"
 	"encoding/json"
+	"log/slog"
 	"net/url"
 	"regexp"
 	"sort"
@@ -61,6 +62,8 @@ type Product struct {
 	Status             string     `json:"status"`
 	Version            int64      `json:"version"`
 	Stock              int64      `json:"stock" gorm:"->"`
+	Rating             float64    `json:"rating" gorm:"->"`
+	ReviewCount        int64      `json:"review_count" gorm:"->"`
 	OutOfStock         bool       `json:"out_of_stock" gorm:"-"`
 	Images             []Image    `json:"images" gorm:"-"`
 	CategoryIDs        []string   `json:"category_ids" gorm:"-"`
@@ -214,6 +217,14 @@ func productQuery(db *gorm.DB, admin bool) *gorm.DB {
 	}
 	return q
 }
+
+func withReviews(q *gorm.DB) *gorm.DB {
+	return q.Select("p.*, inventory.quantity AS stock, COALESCE(feedback.rating,0) AS rating, feedback.review_count").
+		Joins(`LEFT JOIN LATERAL (
+ SELECT ROUND(AVG(rating),1) AS rating, COUNT(*) AS review_count
+ FROM reviews WHERE product_id=p.id AND visibility='Visible' AND deleted_at IS NULL
+ ) feedback ON true`)
+}
 func hydrate(db *gorm.DB, p *Product) error {
 	p.Images = []Image{}
 	p.CategoryIDs = []string{}
@@ -229,7 +240,11 @@ func (s *Service) product(ctx context.Context, id string, admin bool) (Product, 
 		return result, problem.Missing()
 	}
 	db := s.DB.WithContext(ctx)
-	if err := productQuery(db, admin).Where("p.id=?", id).Take(&result).Error; err != nil {
+	q := productQuery(db, admin)
+	if !admin {
+		q = withReviews(q)
+	}
+	if err := q.Where("p.id=?", id).Take(&result).Error; err != nil {
 		return result, err
 	}
 	err := hydrate(db, &result)
@@ -238,7 +253,7 @@ func (s *Service) product(ctx context.Context, id string, admin bool) (Product, 
 func (s *Service) products(ctx context.Context, page users.Page, admin bool) (users.List[Product], error) {
 	result := users.List[Product]{Items: []Product{}, Page: page.Number, PageSize: page.Size}
 	db := s.DB.WithContext(ctx)
-	q := productQuery(db, admin)
+	q := withReviews(productQuery(db, admin))
 	if page.Query != "" {
 		like := users.Like(page.Query)
 		q = q.Where("p.name ILIKE ? OR p.sku ILIKE ?", like, like)
@@ -249,7 +264,61 @@ func (s *Service) products(ctx context.Context, page users.Page, admin bool) (us
 		}
 		q = q.Where("EXISTS (SELECT 1 FROM product_categories pc JOIN categories c ON c.id=pc.category_id AND c.deleted_at IS NULL WHERE pc.product_id=p.id AND pc.category_id=?)", page.CategoryID)
 	}
-	order := map[string]string{"": "p.created_at DESC, p.id DESC", "created_at": "p.created_at DESC, p.id DESC", "name": "p.name ASC, p.id ASC", "price_asc": "p.price_minor ASC, p.id ASC", "price_desc": "p.price_minor DESC, p.id DESC"}[page.Sort]
+	if page.Room != "" {
+		groups := map[string][]string{
+			"living":  {"demo-sofa", "demo-ban", "demo-tham", "demo-tranh", "demo-don", "demo-chau"},
+			"bedroom": {"demo-giuong", "demo-goi", "demo-den", "demo-guong", "demo-tu-ke"},
+			"kitchen": {"demo-nha-bep", "demo-ban", "demo-ghe"},
+			"office":  {"demo-ban", "demo-ghe", "demo-den", "demo-tu-ke", "demo-quat"},
+		}
+		slugs, ok := groups[page.Room]
+		if !ok {
+			return result, problem.Invalid("Unknown room")
+		}
+		q = q.Where("EXISTS (SELECT 1 FROM product_categories pc JOIN categories c ON c.id=pc.category_id AND c.deleted_at IS NULL WHERE pc.product_id=p.id AND c.slug IN ?)", slugs)
+	}
+	if page.IDs != "" {
+		ids := strings.Split(page.IDs, ",")
+		if len(ids) > 100 {
+			return result, problem.Invalid("Too many products")
+		}
+		for _, id := range ids {
+			if !users.ValidID(id) {
+				return result, problem.Invalid("Invalid product ID")
+			}
+		}
+		q = q.Where("p.id IN ?", ids)
+	}
+	if page.MinPrice > 0 {
+		q = q.Where("p.price_minor >= ?", page.MinPrice)
+	}
+	if page.MaxPrice > 0 {
+		q = q.Where("p.price_minor <= ?", page.MaxPrice)
+	}
+	if page.Available {
+		q = q.Where("inventory.quantity > 0")
+	}
+	if page.Sale {
+		q = q.Where("p.original_price_minor > p.price_minor")
+	}
+	if page.Rating > 0 {
+		q = q.Where("feedback.rating >= ?", page.Rating)
+	}
+	if page.Sort == "trending" {
+		q = q.Joins(`JOIN (SELECT product_id,SUM(views) score FROM product_views WHERE day >= (now() AT TIME ZONE 'UTC')::date - 6 GROUP BY product_id) ranking ON ranking.product_id=p.id`)
+	}
+	if page.Sort == "best_seller" {
+		q = q.Joins(`JOIN (SELECT i.product_id,SUM(i.quantity) score FROM order_items i JOIN orders o ON o.id=i.order_id JOIN payments pay ON pay.order_id=o.id WHERE o.status='Delivered' AND pay.status='Paid' AND o.created_at>=now()-interval '30 days' GROUP BY i.product_id) ranking ON ranking.product_id=p.id`)
+	}
+	order := map[string]string{
+		"trending":    "ranking.score DESC,p.id",
+		"best_seller": "ranking.score DESC,p.id",
+		"":            "p.created_at DESC, p.id DESC",
+		"created_at":  "p.created_at DESC, p.id DESC",
+		"name":        "p.name ASC, p.id ASC",
+		"price_asc":   "p.price_minor ASC, p.id ASC",
+		"price_desc":  "p.price_minor DESC, p.id DESC",
+	}[page.Sort]
 	if order == "" {
 		return result, problem.Invalid("Unsupported product sort")
 	}
@@ -368,4 +437,21 @@ func (s *Service) Products(ctx context.Context, p users.Page, admin bool) (users
 	}
 	raw, _ := json.Marshal(p)
 	return cache.Read(ctx, s.DB, s.Cache, "products:"+string(raw), 30*time.Second, func(tx *gorm.DB) (users.List[Product], error) { return New(tx).products(ctx, p, false) })
+}
+
+func (s *Service) RecordView(ctx context.Context, id string) {
+	// Analytics must not prevent a customer from opening a product.
+	ctx, cancel := context.WithTimeout(ctx, 250*time.Millisecond)
+	defer cancel()
+	err := s.DB.WithContext(ctx).Transaction(func(tx *gorm.DB) error {
+		var count int64
+		if err := tx.Raw(`INSERT INTO product_views(product_id,day,views) VALUES (?,(now() AT TIME ZONE 'UTC')::date,1)
+ ON CONFLICT (day,product_id) DO UPDATE SET views=product_views.views+1 RETURNING views`, id).Scan(&count).Error; err != nil {
+			return err
+		}
+		return outbox.Write(tx, "product", id, count, "product.viewed", "", map[string]string{"product_id": id})
+	})
+	if err != nil {
+		slog.Warn("product view recording failed", "product_id", id)
+	}
 }

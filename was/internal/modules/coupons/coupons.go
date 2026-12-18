@@ -17,6 +17,7 @@ import (
 )
 
 type Coupon struct {
+	Campaign     string     `json:"campaign"`
 	ID           string     `json:"id"`
 	Code         string     `json:"code"`
 	Kind         string     `json:"kind"`
@@ -32,6 +33,7 @@ type Coupon struct {
 	UpdatedAt    time.Time  `json:"-"`
 }
 type Input struct {
+	Campaign     string    `json:"campaign"`
 	Code         string    `json:"code"`
 	Kind         string    `json:"kind"`
 	Value        int64     `json:"value"`
@@ -71,6 +73,9 @@ func unavailable() error {
 	return problem.New(409, "COUPON_UNAVAILABLE", "Coupon is disabled, expired, exhausted or below its minimum")
 }
 func Validate(in *Input) error {
+	if in.Campaign != "" && in.Campaign != "flash" && in.Campaign != "combo" {
+		return problem.Invalid("Invalid campaign")
+	}
 	in.Code = Normalize(in.Code)
 	in.ExpiresAt = in.ExpiresAt.UTC()
 	if !validCode.MatchString(in.Code) || (in.Kind != "Fixed" && in.Kind != "Percentage") || in.Value < 1 || in.Value > money.Max || (in.Kind == "Percentage" && in.Value > 100) || in.MinimumMinor < 0 || in.MinimumMinor > money.Max || in.UsageLimit < 1 || in.UsageLimit > money.Max || in.ExpiresAt.IsZero() {
@@ -156,7 +161,7 @@ func (s *Service) Save(ctx context.Context, actor, id string, in Input) (Coupon,
 			return e
 		}
 		if id == "" {
-			c = Coupon{ID: uuid.NewString(), Code: in.Code, Kind: in.Kind, Value: in.Value, MinimumMinor: in.MinimumMinor, ExpiresAt: in.ExpiresAt, UsageLimit: in.UsageLimit, Enabled: in.Enabled, Version: 1}
+			c = Coupon{Campaign: in.Campaign, ID: uuid.NewString(), Code: in.Code, Kind: in.Kind, Value: in.Value, MinimumMinor: in.MinimumMinor, ExpiresAt: in.ExpiresAt, UsageLimit: in.UsageLimit, Enabled: in.Enabled, Version: 1}
 			return tx.Create(&c).Error
 		}
 		if e := tx.Clauses(clause.Locking{Strength: "UPDATE"}).Where("id=? AND deleted_at IS NULL", id).Take(&c).Error; e != nil {
@@ -165,7 +170,7 @@ func (s *Service) Save(ctx context.Context, actor, id string, in Input) (Coupon,
 		if in.UsageLimit < c.UsedCount {
 			return problem.New(409, "COUPON_LIMIT_CONFLICT", "Limit cannot be smaller than the consumed usage count")
 		}
-		if e := tx.Model(&Coupon{}).Where("id=?", id).Updates(map[string]any{"code": in.Code, "kind": in.Kind, "value": in.Value, "minimum_minor": in.MinimumMinor, "expires_at": in.ExpiresAt, "usage_limit": in.UsageLimit, "enabled": in.Enabled, "version": c.Version + 1, "updated_at": time.Now().UTC()}).Error; e != nil {
+		if e := tx.Model(&Coupon{}).Where("id=?", id).Updates(map[string]any{"campaign": in.Campaign, "code": in.Code, "kind": in.Kind, "value": in.Value, "minimum_minor": in.MinimumMinor, "expires_at": in.ExpiresAt, "usage_limit": in.UsageLimit, "enabled": in.Enabled, "version": c.Version + 1, "updated_at": time.Now().UTC()}).Error; e != nil {
 			return e
 		}
 		c = Coupon{}
@@ -214,4 +219,25 @@ func (s *Service) Archive(ctx context.Context, actor, id string) error {
 		}
 		return nil
 	})
+}
+
+type Offer struct {
+	Campaign     string    `json:"campaign"`
+	Code         string    `json:"code"`
+	Kind         string    `json:"kind"`
+	Value        int64     `json:"value"`
+	MinimumMinor int64     `json:"minimum_minor"`
+	ExpiresAt    time.Time `json:"expires_at"`
+}
+
+func (s *Service) Offers(ctx context.Context) ([]Offer, error) {
+	result := []Offer{}
+	err := s.DB.WithContext(ctx).Model(&Coupon{}).Where("campaign IN ('flash','combo') AND enabled AND deleted_at IS NULL AND expires_at>now() AND used_count<usage_limit").Order("expires_at,id").Limit(12).Find(&result).Error
+	return result, err
+}
+func (c Coupon) CheckBasket(distinct int) error {
+	if c.Campaign == "combo" && distinct < 2 {
+		return problem.New(409, "COMBO_REQUIRED", "Combo requires two distinct products")
+	}
+	return nil
 }

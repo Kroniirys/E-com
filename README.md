@@ -41,7 +41,7 @@ Contract chuẩn: [was/api/openapi.yaml](was/api/openapi.yaml). WAS embed contra
 
 ## Dữ liệu sản phẩm có ảnh
 
-[Bộ catalog demo](data/catalog/README.md) gồm 48 sản phẩm, 7 nhóm nội thất/đồ gia dụng và 90 ảnh local từ ABO, kèm giấy phép và nguồn. Giá VND/tồn kho giả lập. Công cụ `was/cmd/importcatalog` hỗ trợ validate offline, preview chỉ đọc và import chỉ thêm mới vào DB `_test`. Không reset dữ liệu cũ. Viewer tự chuẩn bị ảnh khi dev/build và hiển thị ghi công cuối trang.
+[Bộ catalog demo](data/catalog/README.md) gồm 154 sản phẩm, 14 nhóm nội thất/đồ gia dụng và 301 ảnh local từ ABO, kèm giấy phép và nguồn. Giá VND/tồn kho giả lập. Công cụ `was/cmd/importcatalog` hỗ trợ validate offline, preview chỉ đọc và import chỉ thêm mới vào DB `_test`. Không reset dữ liệu cũ. Viewer tự chuẩn bị ảnh khi dev/build và hiển thị ghi công cuối trang.
 
 ## Monitor của dự án
 
@@ -208,6 +208,12 @@ Native API cần Redis cho auth; CACHE_ENABLED=false chỉ bypass cache catalog.
 Integration và E2E cần thêm TEST_RABBITMQ_URL bên cạnh TEST_DATABASE_URL (*_test) và TEST_REDIS_URL. Mỗi test có schema/namespace riêng. Runner E2E khởi chạy API + worker, kiểm readiness/version và dọn topology test; không dùng RabbitMQ queue vận hành. Thông báo ở /#/notifications, có unread/read/làm mới; không cần WebSocket.
 
 CLI sau build: was/bin/events inspect notifications, was/bin/events replay notifications (hoặc catalog), mỗi lần một message DLQ, giữ event ID. Xem [hướng dẫn retry/cache/metrics và phục hồi](docs/operations.md). Dữ liệu producer/inbox/notification đã bền; benchmark, backup/restore và nghiệm thu tổng hợp vẫn thuộc Phase06.
+
+## Khám phá sản phẩm và ưu đãi
+
+Chạy migration 000006 trước khi khởi động API và worker mới. Nhập bộ dữ liệu theo [hướng dẫn catalog](data/catalog/README.md). Trong trang quản trị mã giảm giá, chọn Flash Sale hoặc Combo để công khai mã còn hạn và còn lượt. Combo cần ít nhất hai sản phẩm khác nhau. Mã cũ mặc định là mã riêng.
+
+Xu hướng tính theo lượt mở trang chi tiết trong bảy ngày UTC, bao gồm hôm nay. Bán chạy tính theo số lượng trong đơn tạo trong 30 ngày gần nhất đã giao và đã thanh toán. Giỏ bắt đầu khi thêm hàng, kết thúc khi bỏ hết hàng hoặc tạo đơn. Dashboard nhóm giỏ theo ngày bắt đầu và tính tỷ lệ đã tạo đơn từ khi có migration 000006.
 
 ## Phase 06 — Nghiệm thu và bàn giao
 

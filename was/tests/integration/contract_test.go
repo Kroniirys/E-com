@@ -54,8 +54,8 @@ func TestImplementedContractMatchesRouter(t *testing.T) {
 			}
 		}
 	}
-	if count != 68 {
-		t.Fatalf("expected68 implemented routes, got%d", count)
+	if count != 70 {
+		t.Fatalf("expected 70 implemented routes, got %d", count)
 	}
 }
 

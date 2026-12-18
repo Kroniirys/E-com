@@ -58,6 +58,8 @@
 [27] PostgreSQL Global Development Group. PostgreSQL 17 Press Kit. https://www.postgresql.org/about/press/presskit17/
 
 ---
+[28] Daisy. Bản kiểm thử ngày 18/12/2026. Lược đồ 000006 trong was/migrations, hợp đồng was/api/openapi.yaml, ca discovery_test.go trong was/tests/integration và kết quả trình duyệt trong data/catalog/evidence.
+
 # PHỤ LỤC
 
 ## A. Chuẩn bị và trình diễn
@@ -69,7 +71,7 @@
 
 ## B. Cách đọc minh chứng
 
-Đối chiếu ca thử với ma trận nghiệm thu trước khi đọc kết quả cấp hệ thống. Bảng 5.2 là số liệu của bộ giả lập trên API, còn Bảng 5.3 là benchmark có số người dùng ảo và cấu hình tải riêng. Khi dùng ảnh của bản cũ, xem chú thích để nhận biết giao diện và thời điểm chụp.
+Để kiểm tra phiên bản 6, đối chiếu Bảng 5.4 với tệp browser-results.json trong data/catalog/evidence và ca TestDiscovery trong was/tests/integration. Bảng 5.2 mô tả dữ liệu của bộ giả lập ngày 01/12. Bảng 5.3 trình bày số đo tải ngày 30/11. Mỗi bảng có phạm vi và đơn vị đo riêng.
 
 ## C. Liên kết bàn giao
 

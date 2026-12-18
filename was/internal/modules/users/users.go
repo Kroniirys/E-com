@@ -57,11 +57,16 @@ type AddressInput struct {
 	IsDefault bool   `json:"is_default"`
 }
 type Page struct {
-	Number     int
-	Size       int
-	Query      string
-	Sort       string
-	CategoryID string
+	Room               string
+	Number             int
+	Size               int
+	Query              string
+	Sort               string
+	CategoryID         string
+	MinPrice, MaxPrice int64
+	Rating             int
+	Available, Sale    bool
+	IDs                string
 }
 type List[T any] struct {
 	Items    []T   `json:"items"`

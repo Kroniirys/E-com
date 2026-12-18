@@ -1,4 +1,4 @@
-// Verify a running demo frontend against the curated snapshot without changing data.
+// Opening the product gallery also records a view in the demo store.
 import { createHash } from 'node:crypto'
 import { createRequire } from 'node:module'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
@@ -18,10 +18,14 @@ for (const [file, hash] of files) {
   if (!response.ok || !response.headers.get('content-type')?.includes('image/jpeg')) throw new Error(`Media response failed: ${file}`)
   if (createHash('sha256').update(Buffer.from(await response.arrayBuffer())).digest('hex') !== hash) throw new Error(`Served media differs: ${file}`)
 }
-const response = await fetch(`${base}/api/v1/products?page_size=100`)
-if (!response.ok) throw new Error('Public catalog API failed')
-const { data } = await response.json()
-const imported = data.items.filter(p => p.sku.startsWith('DEMO-ABO-'))
+const imported = []
+for (let page = 1; ; page++) {
+  const response = await fetch(`${base}/api/v1/products?page_size=100&page=${page}`)
+  if (!response.ok) throw new Error('Public catalog API failed')
+  const { data } = await response.json()
+  imported.push(...data.items.filter(p => p.sku.startsWith('DEMO-ABO-')))
+  if (page * data.page_size >= data.total) break
+}
 if (imported.length !== manifest.products.length) throw new Error(`Unexpected imported product count: ${imported.length}`)
 for (const p of imported) {
   const expected = manifest.products.find(item => item.sku === p.sku)

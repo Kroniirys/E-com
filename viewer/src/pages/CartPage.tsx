@@ -1,3 +1,4 @@
+import { Offers } from '../components/Shopping'
 import { useState } from 'react'
 import { ApiError, errorMessage, money } from '../api'
 import type { components } from '../api.generated'
@@ -285,6 +286,16 @@ function Checkout({
           </select>
         </Field>
         <div className="space-y-3">
+          {!applying && !busy && (
+            <Offers
+              select={(value) => {
+                setCode(value)
+                setPromo(null)
+                setConfirmed(false)
+                setPromoError('')
+              }}
+            />
+          )}
           <Field label="Mã giảm giá">
             <input
               className="input"

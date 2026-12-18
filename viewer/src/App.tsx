@@ -43,7 +43,7 @@ function Workspace() {
     }
   }
   let content: ReactNode
-  if (route === '/') content = <CatalogPage />
+  if (route === '/') content = <CatalogPage key={session.user?.id ?? 'guest'} />
   else if (route === '/system') content = <FoundationPage />
   else if (route === '/login' || route === '/register')
     content = <AuthPage key={route} register={route === '/register'} />
@@ -140,6 +140,17 @@ function Workspace() {
           <a href="/api-docs/index.html">Tài liệu API ↗</a>
           <a href="/catalog-demo/index.html">Nguồn ảnh và dữ liệu</a>
         </nav>
+        <details className="footer-help">
+          <summary>Hỗ trợ mua hàng</summary>
+          <p>
+            Đăng nhập để thêm sản phẩm vào giỏ. Chọn địa chỉ giao hàng, áp dụng một mã ưu đãi và
+            kiểm tra tổng tiền trước khi xác nhận.
+          </p>
+          <p>
+            Kiểm tra tiến độ và các thao tác còn khả dụng trong <a href="#/orders">Đơn hàng</a>.
+            Danh sách yêu thích và lịch sử xem được lưu trên trình duyệt này.
+          </p>
+        </details>
         <p className="footer-note">Dự án thương mại điện tử · Phiên bản đồ án</p>
       </footer>
     </div>

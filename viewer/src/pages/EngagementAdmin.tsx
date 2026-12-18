@@ -61,6 +61,28 @@ function DashboardPanel() {
               ['Sản phẩm', state.data.product_count],
               ['Đơn hàng', state.data.order_count],
               [
+                'Tỷ lệ giỏ chuyển thành đơn',
+                state.data.cart_sessions
+                  ? (((state.data.converted_carts ?? 0) * 100) / state.data.cart_sessions).toFixed(
+                      1,
+                    ) +
+                    '% (' +
+                    state.data.converted_carts +
+                    '/' +
+                    state.data.cart_sessions +
+                    ')'
+                  : '—',
+              ],
+              [
+                'Tỷ lệ đơn đã giao và thanh toán',
+                state.data.order_count
+                  ? (
+                      ((state.data.delivered_paid_count ?? 0) * 100) /
+                      state.data.order_count
+                    ).toFixed(1) + '%'
+                  : '—',
+              ],
+              [
                 'Tổng tiền đơn đã giao và đã thanh toán',
                 new Intl.NumberFormat('vi-VN', { style: 'currency', currency: 'VND' }).format(
                   BigInt(state.data.delivered_paid_total_minor),
@@ -72,6 +94,25 @@ function DashboardPanel() {
                 <strong className="mt-3 block break-words text-2xl">{value}</strong>
               </div>
             ))}
+            <section className="panel md:col-span-2">
+              <h3 className="font-semibold">
+                Sản phẩm bán chạy theo số lượng đã giao và thanh toán
+              </h3>
+              {state.data.top_products?.length ? (
+                state.data.top_products.map((p, index) => (
+                  <div className="mt-3" key={index}>
+                    {p.name} · {p.units}
+                    <progress
+                      className="block w-full"
+                      value={p.units}
+                      max={state.data?.top_products?.[0].units}
+                    />
+                  </div>
+                ))
+              ) : (
+                <p>Chưa có đơn phù hợp.</p>
+              )}
+            </section>
           </div>
         )
       )}
@@ -94,6 +135,7 @@ function CouponsPanel() {
         `/api/v1/admin/coupons${edit ? '/' + edit.id : ''}`,
         {
           code: String(form.get('code')),
+          campaign: String(form.get('campaign')),
           kind: String(form.get('kind')),
           value: Number(form.get('value')),
           minimum_minor: Number(form.get('minimum')),
@@ -136,6 +178,13 @@ function CouponsPanel() {
               maxLength={64}
               defaultValue={edit?.code}
             />
+          </Field>
+          <Field label="Chương trình">
+            <select className="input" name="campaign" defaultValue={edit?.campaign ?? ''}>
+              <option value="">Mã riêng</option>
+              <option value="flash">Flash Sale công khai</option>
+              <option value="combo">Combo công khai từ 2 sản phẩm khác nhau</option>
+            </select>
           </Field>
           <Field label="Loại giảm giá">
             <select className="input" name="kind" defaultValue={edit?.kind ?? 'Percentage'}>
@@ -214,7 +263,12 @@ function CouponsPanel() {
                   <strong>{c.code}</strong>
                   <p>
                     {c.kind === 'Percentage' ? `Giảm ${c.value}%` : `Giảm ${money(c.value)}`} · Đã
-                    dùng {c.used_count}/{c.usage_limit} · {c.enabled ? 'Đang bật' : 'Đang tắt'}
+                    {c.campaign === 'combo'
+                      ? 'Combo'
+                      : c.campaign === 'flash'
+                        ? 'Flash Sale'
+                        : 'Mã riêng'}{' '}
+                    · dùng {c.used_count}/{c.usage_limit} · {c.enabled ? 'Đang bật' : 'Đang tắt'}
                   </p>
                 </div>
                 <div className="flex gap-3">

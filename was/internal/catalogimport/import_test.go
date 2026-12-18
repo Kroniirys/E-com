@@ -36,7 +36,7 @@ func TestSnapshotAndManifestRejections(t *testing.T) {
 	if e != nil {
 		t.Fatal(e)
 	}
-	if len(m.Products) != 48 || len(m.Categories) != 7 {
+	if len(m.Products) != 154 || len(m.Categories) != 14 {
 		t.Fatal("unexpected curated snapshot")
 	}
 	data, _ := json.Marshal(m)

@@ -1997,7 +1997,9 @@
                 "created_at",
                 "name",
                 "price_asc",
-                "price_desc"
+                "price_desc",
+                "trending",
+                "best_seller"
               ]
             }
           },
@@ -2007,6 +2009,61 @@
             "schema": {
               "type": "string",
               "format": "uuid"
+            }
+          },
+          {
+            "name": "min_price",
+            "in": "query",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "max_price",
+            "in": "query",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "available",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "name": "rating",
+            "in": "query",
+            "schema": {
+              "type": "integer"
+            }
+          },
+          {
+            "name": "sale",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
+            }
+          },
+          {
+            "name": "ids",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "room",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "living",
+                "bedroom",
+                "office",
+                "kitchen"
+              ]
             }
           }
         ]
@@ -2123,6 +2180,13 @@
             "schema": {
               "type": "string",
               "format": "uuid"
+            }
+          },
+          {
+            "name": "view",
+            "in": "query",
+            "schema": {
+              "type": "boolean"
             }
           }
         ]
@@ -8646,6 +8710,222 @@
           }
         }
       }
+    },
+    "/api/v1/offers": {
+      "get": {
+        "operationId": "get_api_v1_offers",
+        "summary": "Ưu đãi đang mở",
+        "description": "Mã công khai còn hạn và còn lượt. Combo yêu cầu ít nhất hai sản phẩm khác nhau.",
+        "tags": [
+          "Phase 02"
+        ],
+        "x-phase": 2,
+        "x-implemented": true,
+        "x-required-role": "public",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Thành công",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "data"
+                  ],
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Offer"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Đầu vào không hợp lệ",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Chưa xác thực",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Không có quyền",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Không tồn tại",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Xung đột trạng thái/stock/version/key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Vượt giới hạn",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Dependency chưa sẵn sàng",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": []
+      }
+    },
+    "/api/v1/popular": {
+      "get": {
+        "operationId": "get_api_v1_popular",
+        "summary": "Sản phẩm nổi bật",
+        "description": "Tối đa bốn sản phẩm còn hàng được xem nhiều trong bảy ngày.",
+        "tags": [
+          "Phase 02"
+        ],
+        "x-phase": 2,
+        "x-implemented": true,
+        "x-required-role": "public",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Thành công",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "data"
+                  ],
+                  "properties": {
+                    "data": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Product"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Đầu vào không hợp lệ",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Chưa xác thực",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Không có quyền",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Không tồn tại",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Xung đột trạng thái/stock/version/key",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "Vượt giới hạn",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Dependency chưa sẵn sàng",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": []
+      }
     }
   },
   "components": {
@@ -8976,6 +9256,13 @@
           "version": {
             "type": "integer",
             "minimum": 1
+          },
+          "rating": {
+            "type": "number"
+          },
+          "review_count": {
+            "type": "integer",
+            "format": "int64"
           }
         },
         "required": [
@@ -9489,6 +9776,14 @@
           "created_at": {
             "type": "string",
             "format": "date-time"
+          },
+          "campaign": {
+            "type": "string",
+            "enum": [
+              "",
+              "flash",
+              "combo"
+            ]
           }
         },
         "required": [
@@ -9689,6 +9984,37 @@
           },
           "range": {
             "$ref": "#/components/schemas/DashboardRange"
+          },
+          "delivered_paid_count": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "top_products": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "units": {
+                  "type": "integer",
+                  "format": "int64"
+                }
+              },
+              "required": [
+                "name",
+                "units"
+              ]
+            }
+          },
+          "cart_sessions": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "converted_carts": {
+            "type": "integer",
+            "format": "int64"
           }
         },
         "required": [
@@ -10105,6 +10431,14 @@
           },
           "enabled": {
             "type": "boolean"
+          },
+          "campaign": {
+            "type": "string",
+            "enum": [
+              "",
+              "flash",
+              "combo"
+            ]
           }
         },
         "required": [
@@ -10820,6 +11154,55 @@
           "warnings"
         ],
         "additionalProperties": false
+      },
+      "Offer": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+          },
+          "campaign": {
+            "type": "string",
+            "enum": [
+              "",
+              "flash",
+              "combo"
+            ]
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "Percentage",
+              "Fixed"
+            ]
+          },
+          "value": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9000000000000
+          },
+          "expires_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "minimum_minor": {
+            "type": "integer",
+            "format": "int64",
+            "minimum": 0,
+            "maximum": 9000000000000
+          }
+        },
+        "required": [
+          "code",
+          "campaign",
+          "kind",
+          "value",
+          "expires_at",
+          "minimum_minor"
+        ]
       }
     }
   }

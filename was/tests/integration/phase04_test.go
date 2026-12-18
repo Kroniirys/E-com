@@ -344,7 +344,7 @@ func TestPhase04RollbackGuardAndModerationHTTP(t *testing.T) {
 	m, e := migrations.New(f.DSN)
 	requireOK(t, e)
 	defer m.Close()
-	if e = m.Steps(-2); e == nil {
+	if e = m.Migrate(3); e == nil {
 		t.Fatal("rollback discarded review data")
 	}
 	if count(t, f, "reviews", "id=?", r.ID) != 1 {

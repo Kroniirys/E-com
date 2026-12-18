@@ -1,4 +1,6 @@
-import { useState } from 'react'
+import { ProductLinks } from '../components/Shopping'
+import { remember, productIDs } from '../shopping-history'
+import { useState, useEffect } from 'react'
 import ProductReviews from './ProductReviews'
 import { money, errorMessage } from '../api'
 import { useSession } from '../session'
@@ -10,12 +12,20 @@ import Icon from '../components/Icon'
 import { Failure, Field, Loading, Notice } from '../ui'
 export default function ProductPage({ id }: { id: string }) {
   const route = useRoute()
-  const state = useLoad<Product>(`/api/v1/products/${encodeURIComponent(id)}`, false)
+  const state = useLoad<Product>(`/api/v1/products/${encodeURIComponent(id)}?view=true`, false)
   const categories = useCategoryOptions()
   const { api, user } = useSession()
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
   const [added, setAdded] = useState(false)
+  const recentKey = 'daisy.recent.' + (user?.id ?? 'guest')
+  useEffect(() => {
+    if (state.data)
+      remember(
+        recentKey,
+        [id, ...productIDs(recentKey).filter((value) => value !== id)].slice(0, 24),
+      )
+  }, [state.data, id, recentKey])
   if (state.loading)
     return (
       <main className="page">
@@ -126,6 +136,13 @@ export default function ProductPage({ id }: { id: string }) {
           </p>
         </section>
       </div>
+      {product.category_ids[0] && (
+        <ProductLinks
+          path={'category_id=' + product.category_ids[0]}
+          title="Sản phẩm cùng danh mục"
+          exclude={id}
+        />
+      )}
       <ProductReviews id={id} />
     </main>
   )

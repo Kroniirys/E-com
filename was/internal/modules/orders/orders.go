@@ -252,6 +252,9 @@ func (s *Service) Checkout(ctx context.Context, actor, key string, in CheckoutIn
 			if e != nil {
 				return empty, e
 			}
+			if err := coupon.CheckBasket(len(view.Items)); err != nil {
+				return empty, err
+			}
 			preview, applied, err := coupons.Apply(coupon, view.QuoteHash, view.Version, view.SubtotalMinor, view.ShippingMinor, time.Now().UTC())
 			if err != nil {
 				return empty, err
@@ -301,6 +304,9 @@ func (s *Service) Checkout(ctx context.Context, actor, key string, in CheckoutIn
 			return empty, e
 		}
 		if e = event(tx, o, "order.created", correlation, ""); e != nil {
+			return empty, e
+		}
+		if e = tx.Exec("UPDATE cart_sessions SET ended_at=now(),order_id=? WHERE cart_id=? AND ended_at IS NULL", o.ID, row.ID).Error; e != nil {
 			return empty, e
 		}
 		if e = tx.Exec("DELETE FROM cart_items WHERE cart_id=?", row.ID).Error; e != nil {
@@ -473,6 +479,9 @@ func (s *Service) PreviewCoupon(ctx context.Context, actor, code string, version
 	coupon, e := coupons.Find(s.DB.WithContext(ctx), code, false)
 	if e != nil {
 		return coupons.Preview{}, e
+	}
+	if err := coupon.CheckBasket(len(view.Items)); err != nil {
+		return coupons.Preview{}, err
 	}
 	preview, _, e := coupons.Apply(coupon, view.QuoteHash, view.Version, view.SubtotalMinor, view.ShippingMinor, time.Now().UTC())
 	return preview, e

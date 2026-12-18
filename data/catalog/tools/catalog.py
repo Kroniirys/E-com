@@ -13,13 +13,20 @@ import urllib.request
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://amazon-berkeley-objects.s3.amazonaws.com/'
 GROUPS = [
-    ('demo-ghe', 'Ghế', ['CHAIR'], 8, 1200000),
-    ('demo-sofa', 'Sofa', ['SOFA'], 8, 6500000),
-    ('demo-ban', 'Bàn', ['TABLE', 'DESK'], 8, 1500000),
-    ('demo-den', 'Đèn', ['LAMP', 'LIGHT_FIXTURE'], 8, 450000),
+    ('demo-ghe', 'Ghế', ['CHAIR'], 20, 1200000),
+    ('demo-sofa', 'Sofa', ['SOFA'], 16, 6500000),
+    ('demo-ban', 'Bàn', ['TABLE', 'DESK'], 16, 1500000),
+    ('demo-den', 'Đèn', ['LAMP', 'LIGHT_FIXTURE'], 16, 450000),
     ('demo-tu-ke', 'Tủ và kệ', ['SHELF', 'CABINET', 'DRESSER'], 8, 1800000),
     ('demo-quat', 'Quạt điện', ['ELECTRIC_FAN'], 4, 950000),
     ('demo-nha-bep', 'Dụng cụ nhà bếp', ['KITCHEN'], 4, 350000),
+    ('demo-giuong', 'Giường', ['BED'], 10, 3500000),
+    ('demo-tham', 'Thảm', ['RUG'], 16, 550000),
+    ('demo-tranh', 'Tranh treo tường', ['WALL_ART'], 12, 450000),
+    ('demo-goi', 'Gối trang trí', ['PILLOW'], 10, 180000),
+    ('demo-guong', 'Gương', ['HOME_MIRROR'], 5, 700000),
+    ('demo-chau', 'Chậu cây', ['PLANTER'], 5, 220000),
+    ('demo-don', 'Ghế đôn', ['OTTOMAN'], 12, 500000),
 ]
 
 def digest(data):
@@ -61,7 +68,9 @@ def collect(cache):
                 continue
             seen.add(r['main_image_id'])
             selected.append(r)
-            title = (name if len(name) <= 190 else name[:187] + '…')
+            brand = localized(r, 'brand') or 'Daisy'
+            title = f"{label} {brand[:90]} · {r['item_id'][-6:]}"
+
             info = ['Tên nguồn: ' + name]
             for field, text in [('brand', 'Thương hiệu'), ('material', 'Chất liệu'), ('color', 'Màu nguồn')]:
                 value = localized(r, field)
@@ -107,7 +116,7 @@ def collect(cache):
                 raise ValueError('Expected JPEG image')
             dest.write_bytes(data)
         entry['sha256'] = digest(dest.read_bytes())
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         list(pool.map(image_download, [im for p in products for im in p['images']]))
     (ROOT / 'licenses/ABO-CC-BY-4.0.txt').write_bytes(fetch('LICENSE-CC-BY-4.0.txt', 100000))
     (ROOT / 'raw/abo-selected.jsonl').write_text(''.join(json.dumps(r, ensure_ascii=False) + '\n' for r in selected))

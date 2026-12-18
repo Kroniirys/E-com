@@ -8,9 +8,9 @@ Khi mua nội thất và thiết bị gia dụng qua web, khách hàng cần xem
 
 ## Mục tiêu và cách thực hiện
 
-Mục tiêu thứ nhất là hoàn thành hành trình từ tìm sản phẩm đến nhận hàng và đánh giá. Mục tiêu thứ hai là bảo toàn dữ liệu tiền, tồn kho và trạng thái đơn trước các tình huống lặp yêu cầu, thiếu hàng hoặc thanh toán thử thất bại. Mục tiêu thứ ba là cung cấp cách quan sát API, cache và worker trong khi chạy thử.
+Đồ án đặt ra ba mục tiêu có thể kiểm chứng. Khách phải hoàn tất được một lượt mua từ tìm sản phẩm đến đánh giá sau giao hàng. Nếu khách gửi lại yêu cầu vì mất kết nối, hệ thống chỉ tạo một đơn và trừ kho một lần. Khi thông báo chậm, quản trị viên cần xác định được giao dịch đã ghi thành công hay sự kiện còn chờ chuyển.
 
-Quá trình thực hiện đi từ phân tích yêu cầu, thiết kế dữ liệu và API đến triển khai Viewer, WAS và worker. Kết quả được đối chiếu qua kiểm thử đơn vị, tích hợp, trình duyệt và thực nghiệm tải local. Báo cáo phân biệt kết quả kiểm chứng ở từng đợt với minh họa giao diện ở bản Daisy hiện tại [1], [4], [5].
+Để kiểm tra các mục tiêu này, nhóm chức năng mua hàng được thử trên trình duyệt, dữ liệu đơn được đối chiếu với nhật ký kho, còn quá trình chuyển sự kiện được theo dõi qua số bản ghi chờ xử lý. Các phép đo tải và kiểm thử chức năng được ghi theo từng đợt để tránh gán kết quả của phiên bản cũ cho phiên bản mới [4], [6], [8], [28].
 
 ## Bố cục
 

@@ -24,7 +24,7 @@ func TestCatalogImportPreviewRepeatAndRollback(t *testing.T) {
 	beforeProducts := count(t, f, "products", "true")
 	beforeOutbox := count(t, f, "outbox_events", "true")
 	result, err := catalogimport.Run(ctx, f.DB, m, f.Admin.Email, "http://127.0.0.1:5173/catalog-demo", false)
-	if err != nil || result.Products != 2 || result.Categories != 7 {
+	if err != nil || result.Products != 2 || result.Categories != len(m.Categories) {
 		t.Fatalf("preview: %+v %v", result, err)
 	}
 	if count(t, f, "products", "true") != beforeProducts || count(t, f, "outbox_events", "true") != beforeOutbox {

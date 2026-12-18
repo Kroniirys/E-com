@@ -1,10 +1,10 @@
 # Kiểm tra bản báo cáo Daisy
 
-Bản Word và bản PDF từ cùng lần render có 34 trang A4, đối chiếu với revision dự án `7e0edc6`.
+Bản PDF kết xuất từ bản Word có 42 trang A4. Các chức năng bổ sung được đối chiếu với mã nguồn và kết quả kiểm thử ngày 18/12/2026.
 
 - Bìa được dựng theo trang đầu PDF mẫu, dùng khung, logo và thứ tự trường. Các ô tên giảng viên, sinh viên, mã sinh viên, lớp, khóa và ngày nộp chờ người dùng điền.
-- Báo cáo có 5 chương, 20 hình và 10 bảng đánh số, kèm phụ lục trình diễn. Mục lục và các danh mục khớp với số trang trong PDF. Khi sửa nội dung làm đổi phân trang, cập nhật các trường mục lục và danh mục trong Word.
-- Đã render và kiểm tra toàn bộ 34 trang qua đối chiếu nội dung và các trang render. Bìa nằm gọn trong một trang. Không phát hiện trang trắng, bảng cắt ngang hoặc ký tự lỗi trong bản kiểm.
+- Báo cáo có 5 chương, 25 hình và 11 bảng đánh số, kèm phụ lục trình diễn. Mục lục và các danh mục khớp với số trang trong PDF. Khi sửa nội dung làm đổi phân trang, cập nhật các trường mục lục và danh mục trong Word.
+- Đã kiểm tra 42 trang PDF, đối chiếu 106 mục có số trang trong Word với nội dung PDF và xem bố cục năm mục mới của Chương 3. Không có trang trắng.
 - Bốn ảnh Chương 4 được chụp lại từ Viewer sau khi thống nhất nhận diện Daisy. Các ảnh dùng catalog, đơn hàng mô phỏng và snapshot monitor. Kết quả Phase 06 và simulator được ghi riêng theo minh chứng từng lượt. Thuật ngữ, API và lược đồ được đối chiếu theo ma trận nguồn.
 - Nội dung Word và phụ lục trình bày bằng văn xuôi, bảng và hình minh họa nghiệp vụ. Không có đoạn chép mã nguồn hay thông tin xác thực từ PDF mẫu.
 

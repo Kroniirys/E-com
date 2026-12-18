@@ -670,15 +670,9 @@ func TestPhase03UpgradeFromTwoAndIsolatedRollback(t *testing.T) {
 	if before != 4 {
 		t.Fatal("upgrade changed stock")
 	}
-	address, e := users.New(db).SaveAddress(ctx, admin.ID, "", users.AddressInput{Recipient: "Upgrade Buyer", Phone: "0901234567", Address: "Upgrade address", IsDefault: true})
-	requireOK(t, e)
-	v, e := cart.New(db, true).Mutate(ctx, admin.ID, "add", "", product.ID, 1)
-	requireOK(t, e)
-	_, e = orders.New(db, true).Checkout(ctx, admin.ID, uuid.NewString(), orders.CheckoutInput{AddressID: address.ID, CartVersion: v.Version, QuoteHash: v.QuoteHash, PaymentMethod: "COD"}, "")
-	requireOK(t, e)
 	requireOK(t, m.Steps(-1))
 	if database.CheckReady(ctx, db) == nil {
-		t.Fatal("schema2 reported ready for schema3 app")
+		t.Fatal("previous schema reported ready for current app")
 	}
 	var existing int64
 	requireOK(t, db.Table("products").Where("id=?", product.ID).Count(&existing).Error)
@@ -687,4 +681,10 @@ func TestPhase03UpgradeFromTwoAndIsolatedRollback(t *testing.T) {
 	}
 	requireOK(t, migrations.Up(m))
 	requireOK(t, database.CheckReady(ctx, db))
+	address, e := users.New(db).SaveAddress(ctx, admin.ID, "", users.AddressInput{Recipient: "Upgrade Buyer", Phone: "0901234567", Address: "Upgrade address", IsDefault: true})
+	requireOK(t, e)
+	v, e := cart.New(db, true).Mutate(ctx, admin.ID, "add", "", product.ID, 1)
+	requireOK(t, e)
+	_, e = orders.New(db, true).Checkout(ctx, admin.ID, uuid.NewString(), orders.CheckoutInput{AddressID: address.ID, CartVersion: v.Version, QuoteHash: v.QuoteHash, PaymentMethod: "COD"}, "")
+	requireOK(t, e)
 }

@@ -224,6 +224,12 @@ func (s *Service) Mutate(ctx context.Context, userID, action, id, productID stri
 		if !v.PricingValid && action != "delete" && action != "clear" {
 			return problem.Invalid("Cart exceeds the supported money range")
 		}
+		if len(v.Items) == 0 {
+			return tx.Exec("UPDATE cart_sessions SET ended_at=now() WHERE cart_id=? AND ended_at IS NULL", row.ID).Error
+		}
+		if action == "add" {
+			return tx.Exec("INSERT INTO cart_sessions(cart_id) VALUES (?) ON CONFLICT (cart_id) WHERE ended_at IS NULL DO NOTHING", row.ID).Error
+		}
 		return nil
 	})
 	return v, err

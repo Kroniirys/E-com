@@ -8,6 +8,10 @@ import (
 )
 
 func (a *API) engagement(r *gin.Engine) {
+	r.GET("/api/v1/offers", func(c *gin.Context) {
+		offers, err := a.Coupons.Offers(c.Request.Context())
+		respond(c, 200, offers, err)
+	})
 	v := r.Group("/api/v1")
 	v.Use(a.require(false))
 	v.POST("/coupons/validate", func(c *gin.Context) {

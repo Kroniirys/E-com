@@ -18,4 +18,4 @@ Worker xử lý tác vụ nền sau khi nghiệp vụ đã ghi nhận sự kiệ
 
 ## 1.3. Ranh giới đồ án
 
-Phạm vi gồm một cửa hàng, một nguồn tồn kho, thanh toán khi nhận hàng (COD) và cổng thanh toán mô phỏng để trình diễn thất bại rồi thử lại. Dữ liệu mẫu phục vụ minh họa. Tích hợp cổng thanh toán tiền thật, hoàn tiền, nhiều kho và nhiều nhà bán thuộc phạm vi mở rộng.
+Daisy phục vụ một cửa hàng với một nguồn tồn kho. Khách có thể thanh toán khi nhận hàng (COD) hoặc thử thanh toán qua cổng mô phỏng. Hệ thống lưu danh sách yêu thích và lịch sử xem trong trình duyệt theo tài khoản hoặc phiên khách. Khi đổi thiết bị, người dùng cần tạo lại các danh sách này. Phạm vi thử nghiệm chưa bao gồm đối soát tiền thật, hoàn tiền và điều phối nhiều kho.

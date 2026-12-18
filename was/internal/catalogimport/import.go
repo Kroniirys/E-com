@@ -231,7 +231,7 @@ func Run(ctx context.Context, db *gorm.DB, m Manifest, email, base string, apply
 			}
 			cats[c.Slug] = row.ID
 		}
-		for _, p := range m.Products {
+		for index, p := range m.Products {
 			var count int64
 			if err := tx.Table("products").Where("sku=?", p.SKU).Count(&count).Error; err != nil {
 				return err
@@ -245,6 +245,10 @@ func Run(ctx context.Context, db *gorm.DB, m Manifest, email, base string, apply
 				continue
 			}
 			input := catalog.ProductInput{SKU: p.SKU, Name: p.Name, Description: p.Description, PriceMinor: p.Price, OriginalPriceMinor: p.Price, Status: "Active", CategoryIDs: []string{cats[p.Category]}}
+			// Apply a repeatable demo markdown to every fifth listing.
+			if index%5 == 0 {
+				input.OriginalPriceMinor = p.Price * 5 / 4
+			}
 			for i, im := range p.Images {
 				input.Images = append(input.Images, catalog.ImageInput{URL: strings.TrimRight(base, "/") + "/" + im.File, Alt: p.Name, SortOrder: i})
 			}

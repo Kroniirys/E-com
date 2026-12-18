@@ -34,12 +34,40 @@
     {
       "slug": "demo-nha-bep",
       "name": "Dụng cụ nhà bếp"
+    },
+    {
+      "slug": "demo-giuong",
+      "name": "Giường"
+    },
+    {
+      "slug": "demo-tham",
+      "name": "Thảm"
+    },
+    {
+      "slug": "demo-tranh",
+      "name": "Tranh treo tường"
+    },
+    {
+      "slug": "demo-goi",
+      "name": "Gối trang trí"
+    },
+    {
+      "slug": "demo-guong",
+      "name": "Gương"
+    },
+    {
+      "slug": "demo-chau",
+      "name": "Chậu cây"
+    },
+    {
+      "slug": "demo-don",
+      "name": "Ghế đôn"
     }
   ],
   "products": [
     {
       "sku": "DEMO-ABO-B000HBVNGM",
-      "name": "Strathwood Falkner Dining Arm Chairs, Set of 2",
+      "name": "Ghế Strathwood by Amazon.com · HBVNGM",
       "description": "Tên nguồn: Strathwood Falkner Dining Arm Chairs, Set of 2\nThương hiệu: Strathwood by Amazon.com\nChất liệu: Aluminum\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-ghe",
       "price_minor": 1300000,
@@ -69,7 +97,7 @@
     },
     {
       "sku": "DEMO-ABO-B000HBVO5W",
-      "name": "Strathwood Naples Sling Arm Chair, Set of 2",
+      "name": "Ghế Strathwood by Amazon.com · HBVO5W",
       "description": "Tên nguồn: Strathwood Naples Sling Arm Chair, Set of 2\nThương hiệu: Strathwood by Amazon.com\nChất liệu: aluminum\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-ghe",
       "price_minor": 1650000,
@@ -99,7 +127,7 @@
     },
     {
       "sku": "DEMO-ABO-B000HBYKWG",
-      "name": "Strathwood Naples Sling Swivel Arm Chair",
+      "name": "Ghế Strathwood by Amazon.com · HBYKWG",
       "description": "Tên nguồn: Strathwood Naples Sling Swivel Arm Chair\nThương hiệu: Strathwood by Amazon.com\nChất liệu: Aluminum\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-ghe",
       "price_minor": 1300000,
@@ -129,7 +157,7 @@
     },
     {
       "sku": "DEMO-ABO-B000K6GK0I",
-      "name": "Strathwood Falkner Dining Side Chair, Set of 2",
+      "name": "Ghế Strathwood by Amazon.com · K6GK0I",
       "description": "Tên nguồn: Strathwood Falkner Dining Side Chair, Set of 2\nThương hiệu: Strathwood by Amazon.com\nChất liệu: aluminum\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-ghe",
       "price_minor": 1400000,
@@ -159,7 +187,7 @@
     },
     {
       "sku": "DEMO-ABO-B000W8RYWM",
-      "name": "Strathwood Adjustable Beach and Pool Lounge Chair, Caribbean Blue",
+      "name": "Ghế Strathwood by Amazon.com · W8RYWM",
       "description": "Tên nguồn: Strathwood Adjustable Beach and Pool Lounge Chair, Caribbean Blue\nThương hiệu: Strathwood by Amazon.com\nMàu nguồn: Caribbean Blue\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-ghe",
       "price_minor": 1600000,
@@ -189,7 +217,7 @@
     },
     {
       "sku": "DEMO-ABO-B001BQ1Q9G",
-      "name": "Pinzon Kinzie Leather Dining Chair, Cream",
+      "name": "Ghế Pinzon by Amazon · BQ1Q9G",
       "description": "Tên nguồn: Pinzon Kinzie Leather Dining Chair, Cream\nThương hiệu: Pinzon by Amazon\nChất liệu: Leather\nMàu nguồn: Cream\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-ghe",
       "price_minor": 1450000,
@@ -211,7 +239,7 @@
     },
     {
       "sku": "DEMO-ABO-B002KMI98G",
-      "name": "Strathwood Padre All-Weather Wicker Stackable Chair, Set of 2",
+      "name": "Ghế Strathwood by Amazon.com · KMI98G",
       "description": "Tên nguồn: Strathwood Padre All-Weather Wicker Stackable Chair, Set of 2\nThương hiệu: Strathwood by Amazon.com\nChất liệu: Wicker\nMàu nguồn: Java/silver\nRộng: 0 inches\nDài: 0 inches\nCao: 0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-ghe",
       "price_minor": 1250000,
@@ -241,7 +269,7 @@
     },
     {
       "sku": "DEMO-ABO-B00EUL2B16",
-      "name": "Ashley Furniture Signature Design - Leahlyn Dining Upholstered Side Chair - Pierced Splat Back - Set of 2 - Medium Brown",
+      "name": "Ghế Signature Design by Ashley · UL2B16",
       "description": "Tên nguồn: Ashley Furniture Signature Design - Leahlyn Dining Upholstered Side Chair - Pierced Splat Back - Set of 2 - Medium Brown\nThương hiệu: Signature Design by Ashley\nChất liệu: Made of veneers wood and engineered wood\nMàu nguồn: Pierced Splat Back\nRộng: 18.0 inches\nDài: 22.5 inches\nCao: 38.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-ghe",
       "price_minor": 1600000,
@@ -270,8 +298,360 @@
       ]
     },
     {
+      "sku": "DEMO-ABO-B00GBUJF3G",
+      "name": "Ghế Strathwood by Amazon.com · BUJF3G",
+      "description": "Tên nguồn: Strathwood All-Weather Wicker Deep Seating Outdoor Recliner\nThương hiệu: Strathwood by Amazon.com\nChất liệu: Steel +Glass\nRộng: 26.3779536 inches\nDài: 36.2204736 inches\nCao: 38.5826784 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ghe",
+      "price_minor": 1300000,
+      "stock": 29,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B00GBUJF3G",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "f4e21b5f15e227fb78424645.jpg",
+          "image_id": "81Hnb-ty7sL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4a/4a5896d4.jpg",
+          "sha256": "849aa479920c9358222ec65a6fba0b51932188b9e729c5e8befbab37e1b5a9df",
+          "width": 2146,
+          "height": 2453
+        },
+        {
+          "file": "a5d7097df13b4cc18428a9af.jpg",
+          "image_id": "811MbP8rIVL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d2/d25ce327.jpg",
+          "sha256": "092dbe4f3d14c13b6231618781b4a5d1980af7dfb1104198657f7430f4af1f53",
+          "width": 2560,
+          "height": 1592
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B00GBVDLMQ",
+      "name": "Ghế Strathwood by Amazon.com · BVDLMQ",
+      "description": "Tên nguồn: Strathwood Whidbey Cast-Aluminum Dining Arm Chair, Set of 2\nThương hiệu: Strathwood by Amazon.com\nChất liệu: Aluminum\nRộng: 25.19 inches\nDài: 25.98 inches\nCao: 36.22 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ghe",
+      "price_minor": 1350000,
+      "stock": 10,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B00GBVDLMQ",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "5693a934d6a97035286908af.jpg",
+          "image_id": "816pHl2pXRL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/de/de02803a.jpg",
+          "sha256": "60c723e01f75f894f702d3ebac624f7620c41532658fc15c3f8fe0a1822d2333",
+          "width": 2560,
+          "height": 1495
+        },
+        {
+          "file": "c67a9ebc24729d6c21c5f24a.jpg",
+          "image_id": "81KJVzQ-vkL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b0/b0843e63.jpg",
+          "sha256": "9a5e1de49faf6c38cf0b6013f0fa770c4512dbd1018f2acc9135e270a4c4de36",
+          "width": 2560,
+          "height": 1495
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B071FMSYCH",
+      "name": "Ghế Rivet · FMSYCH",
+      "description": "Tên nguồn: Amazon Brand – Rivet Farr Lotus Accent Chair, Felt Grey\nThương hiệu: Rivet\nChất liệu: Stainless-Steel\nMàu nguồn: Felt Grey\nRộng: 33.9 inches\nDài: 39.8 inches\nCao: 33.9 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ghe",
+      "price_minor": 1650000,
+      "stock": 0,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B071FMSYCH",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "08598872e4b9b7d3d1029749.jpg",
+          "image_id": "91mlJsUrSML",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/49/496e8a3d.jpg",
+          "sha256": "7261297f77de0c04301f3c3d81e9e283ff47956bd118391ecf5da27998f2a72b",
+          "width": 2560,
+          "height": 2113
+        },
+        {
+          "file": "1309c9c078253f3c1af86039.jpg",
+          "image_id": "A1xEEIDuKhL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7e/7e0551ce.jpg",
+          "sha256": "b876a43b0ab70831f438ef1c77b28954ad13f332fb7282823deb2c1b329fbc21",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B071PDYKYB",
+      "name": "Ghế Stone & Beam · PDYKYB",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Lummi Modern Armless Living Room Accent Chair, 21.6\" W, Shell\nThương hiệu: Stone & Beam\nChất liệu: Polyester fabric; Wood frame\nMàu nguồn: Shell\nRộng: 29.9 inches\nDài: 21.7 inches\nCao: 32.7 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ghe",
+      "price_minor": 1200000,
+      "stock": 17,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B071PDYKYB",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "5f18f2a792081f53d1a01d58.jpg",
+          "image_id": "91czg5Nkc5L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/64/647b7112.jpg",
+          "sha256": "0f5a70fd4b60f3548302bcb2cae78625c23611fb9a3e6005081ad97221dc2cdd",
+          "width": 2176,
+          "height": 2560
+        },
+        {
+          "file": "425c80da2c9325557bd9560f.jpg",
+          "image_id": "B1Pk6iJWjwS",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3f/3f331197.jpg",
+          "sha256": "5be9c4d560b2204519753306f790af52f1897b0dc3ca8a03e0c9ddab8b39ddfb",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B0728NW87S",
+      "name": "Ghế Urban Living · 8NW87S",
+      "description": "Tên nguồn: Urban Living AMZ420099BLANCO Linon Living Room Chair\nThương hiệu: Urban Living\nMàu nguồn: Gray\nRộng: 28.5 inches\nDài: 28.5 inches\nCao: 23.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ghe",
+      "price_minor": 1650000,
+      "stock": 10,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B0728NW87S",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "048618782f66bdfd32b72cdf.jpg",
+          "image_id": "61kVdTXTJ4L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/87/874f86c4.jpg",
+          "sha256": "a8f48a9e1ef51009fa541bb1248aa769d4445afb4ab6c0d6d812ec0661724c60",
+          "width": 2000,
+          "height": 2000
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B0728NW8FP",
+      "name": "Ghế Rivet · 8NW8FP",
+      "description": "Tên nguồn: Amazon Brand – Rivet Ashworth Armless Velvet Accent Chair, 21.6\"W, Navy\nThương hiệu: Rivet\nChất liệu: solid beech wood/ Velvet\nMàu nguồn: Navy\nRộng: 26.8 inches\nDài: 21.7 inches\nCao: 32.3 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ghe",
+      "price_minor": 1400000,
+      "stock": 13,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B0728NW8FP",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "36d364d19aa639705689cf6e.jpg",
+          "image_id": "811GRGOrfCL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f4/f4d9b756.jpg",
+          "sha256": "3a2adbf16eb799110356cecb6b3bf33ae292db8b52ffb1ffa8f673daf3db9c8b",
+          "width": 2115,
+          "height": 2560
+        },
+        {
+          "file": "dafa5f1369cf15e743778ab3.jpg",
+          "image_id": "A1UyeQTmODL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d0/d0da835c.jpg",
+          "sha256": "722d61a34cb5d53f9996180dc848bf7e966e704f829bf2f1f2dd69558195090c",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B072PZ4LQ2",
+      "name": "Ghế Rivet · PZ4LQ2",
+      "description": "Tên nguồn: Amazon Brand – Rivet Emerly Modern Living Room Chair, 41\"W, Ecru\nThương hiệu: Rivet\nChất liệu: Velvet, Hardwood frame, Metal legs\nMàu nguồn: Ecru\nRộng: 35 inches\nDài: 41 inches\nCao: 34 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ghe",
+      "price_minor": 1200000,
+      "stock": 27,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B072PZ4LQ2",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "a47c616a228e456c2db6f85b.jpg",
+          "image_id": "819T0UMf4XL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f4/f44b9672.jpg",
+          "sha256": "4ac98e25947c7fac4a9c81ce9ec72088600471ee2633ad0abb6a39f71b0e59fc",
+          "width": 2560,
+          "height": 2062
+        },
+        {
+          "file": "78f66803ba919b21d61f4ac3.jpg",
+          "image_id": "81XQja5GUWL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1f/1fcfbceb.jpg",
+          "sha256": "eee505608935f299a973811910a7fbdaf85c9d321ee8a954100be9474c503f4a",
+          "width": 2560,
+          "height": 2062
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B072Y5MZQH",
+      "name": "Ghế AmazonBasics · Y5MZQH",
+      "description": "Tên nguồn: AmazonBasics Classic Leather Office Desk Guest Chair with Metal Frame, Black\nThương hiệu: AmazonBasics\nChất liệu: Bonded Leather and metal frame\nMàu nguồn: Black\nRộng: 23.6 inches\nDài: 27.4 inches\nCao: 35.8 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ghe",
+      "price_minor": 1400000,
+      "stock": 5,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B072Y5MZQH",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "1101a05e11b13aa5babbc44a.jpg",
+          "image_id": "71mmyV3ig7L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bcdada52.jpg",
+          "sha256": "b7175c1455d55ed75ae8adce8a1cbfcbd45ca569329c38d9831ffd80b13ded38",
+          "width": 1913,
+          "height": 2560
+        },
+        {
+          "file": "61dff32d9e9dd11a3b0313f6.jpg",
+          "image_id": "71824rMZOeL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8b/8b6ad91c.jpg",
+          "sha256": "9c7e6a646d3909f9e7e7cf92f6cff984a81ca5e8cd5a8646017a44ab56f1766b",
+          "width": 1996,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073G81Y7K",
+      "name": "Ghế Rivet · G81Y7K",
+      "description": "Tên nguồn: Urban Living Skyline Lane Collection Lane Collection Living Room Chair Living Room Chair Klein Emerald\nThương hiệu: Rivet\nMàu nguồn: Emerald\nRộng: 32 inches\nDài: 32 inches\nCao: 35 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ghe",
+      "price_minor": 1200000,
+      "stock": 19,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073G81Y7K",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "bfc3099c4a03f79046b1bb7e.jpg",
+          "image_id": "A1BuB2DmwtL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1e/1e4f6308.jpg",
+          "sha256": "878419ae949f0b57695d02092c0dfa4348d5ab394135cfeeb80b9adb1d0f1530",
+          "width": 2560,
+          "height": 2492
+        },
+        {
+          "file": "039bb5eb1b9666355159b811.jpg",
+          "image_id": "B1-f-3KYwoS",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c8/c8e2c668.jpg",
+          "sha256": "272caac719a84d25fb988c3cb10d6550d313847bd5a29eedb1dcf4d03c2ccee2",
+          "width": 2559,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073G856FB",
+      "name": "Ghế Stone & Beam · G856FB",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Modern Sweeping Arm Accent Chair, 28\"W, Damask Taupe\nThương hiệu: Stone & Beam\nChất liệu: Stone\nMàu nguồn: Taupe\nRộng: 28 inches\nDài: 29 inches\nCao: 34 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ghe",
+      "price_minor": 1650000,
+      "stock": 16,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073G856FB",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "2ac1eb908179efae79748b86.jpg",
+          "image_id": "A1rJHvXXseL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/35/3568af85.jpg",
+          "sha256": "4c9abba0cdff007e6c43ac939076fba0e0782ff7eb698f05573a9774cd6f5fa0",
+          "width": 2551,
+          "height": 2560
+        },
+        {
+          "file": "58de2d5ca88c56036863f25e.jpg",
+          "image_id": "91DHZN3CbzL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6e/6e1edce9.jpg",
+          "sha256": "0922d60bb37fa15865324d0839db8e7fd5cf7c4ee08d2d7972db0a71d3d8d9f5",
+          "width": 2551,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073G947W3",
+      "name": "Ghế Stone & Beam · G947W3",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Modern Sweeping Arm Accent Chair, 28\"W, Merlot\nThương hiệu: Stone & Beam\nChất liệu: Stone\nMàu nguồn: Merlot\nRộng: 28 inches\nDài: 29 inches\nCao: 34 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ghe",
+      "price_minor": 1650000,
+      "stock": 10,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073G947W3",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "5861b9095e9cac9dae441455.jpg",
+          "image_id": "91loqpgh4lL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f7/f77de41b.jpg",
+          "sha256": "d9afd5cbb9688dbad78cacd7cf60ba7ce4bc9901add8ed09aae6c3b7ea6588ac",
+          "width": 2483,
+          "height": 2560
+        },
+        {
+          "file": "fdc0dd8f83bc9a74e5dc13c6.jpg",
+          "image_id": "B1hnoCKhiVS",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/da/da517985.jpg",
+          "sha256": "48260e51b1fd8347c11f9ab3eb97673622dedaf524b5229d9b53e389b0451cce",
+          "width": 2559,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B075X2WN27",
+      "name": "Ghế Rivet · X2WN27",
+      "description": "Tên nguồn: Amazon Brand – Rivet Aiden Tufted Mid-Century Modern Leather Accent Chair, 35.4\"W, Cognac\nThương hiệu: Rivet\nChất liệu: Leather\nMàu nguồn: Cognac\nRộng: 35.4 inches\nDài: 36.2 inches\nCao: 30.3 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ghe",
+      "price_minor": 1300000,
+      "stock": 15,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B075X2WN27",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "53cf87c8bb3360a0fcf58c8b.jpg",
+          "image_id": "91DhlhgLNcL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/94/94871e53.jpg",
+          "sha256": "72b356024c4b2398e432993d3b2a69c450d976ced10c11a5eafb36ddc5f1c5ac",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "94b0d9ebb774f3d6d2949ca6.jpg",
+          "image_id": "B15pHkvfoKS",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/48/48717c2b.jpg",
+          "sha256": "76143018fbfeb500ddf082d189eb7887c2b02a44183b7f25590f897e54ae236c",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
       "sku": "DEMO-ABO-B000S1DKLW",
-      "name": "Strathwood Grosse Pointe Leather Loveseat, Mahogany",
+      "name": "Sofa Strathwood by Amazon.com · S1DKLW",
       "description": "Tên nguồn: Strathwood Grosse Pointe Leather Loveseat, Mahogany\nThương hiệu: Strathwood by Amazon.com\nChất liệu: Hardwood\nMàu nguồn: Mahogony\nRộng: 35 inches\nDài: 65 inches\nCao: 37 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-sofa",
       "price_minor": 6900000,
@@ -293,7 +673,7 @@
     },
     {
       "sku": "DEMO-ABO-B001CZJGAW",
-      "name": "Strathwood Falkner Sectional Left Arm Loveseat with Cushions",
+      "name": "Sofa Strathwood by Amazon.com · CZJGAW",
       "description": "Tên nguồn: Strathwood Falkner Sectional Left Arm Loveseat with Cushions\nThương hiệu: Strathwood by Amazon.com\nChất liệu: Aluminum\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-sofa",
       "price_minor": 6700000,
@@ -323,7 +703,7 @@
     },
     {
       "sku": "DEMO-ABO-B071SLGX8T",
-      "name": "Amazon Brand – Stone & Beam Kristin Round Arm Performance Fabric Loveseat Sofa Couch, 76\"W, Stone",
+      "name": "Sofa Stone & Beam · SLGX8T",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Kristin Round Arm Performance Fabric Loveseat Sofa Couch, 76\"W, Stone\nThương hiệu: Stone & Beam\nChất liệu: Solid Hardwood/Laminate Wood Frame/Polyester/Nylon Performance Fabric\nMàu nguồn: Stone\nRộng: 76 inches\nDài: 37 inches\nCao: 37.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-sofa",
       "price_minor": 6550000,
@@ -353,7 +733,7 @@
     },
     {
       "sku": "DEMO-ABO-B071W5VCTH",
-      "name": "Amazon Brand – Stone & Beam Kristin Round Arm Performance Fabric Loveseat Sofa Couch, 76\"W, Sand",
+      "name": "Sofa Stone & Beam · W5VCTH",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Kristin Round Arm Performance Fabric Loveseat Sofa Couch, 76\"W, Sand\nThương hiệu: Stone & Beam\nChất liệu: Solid Hardwood/Laminate Wood Frame/Polyester/Nylon Performance Fabric\nMàu nguồn: Sand\nRộng: 76 inches\nDài: 37 inches\nCao: 37.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-sofa",
       "price_minor": 6900000,
@@ -383,7 +763,7 @@
     },
     {
       "sku": "DEMO-ABO-B072M1WJC7",
-      "name": "Amazon Brand – Rivet North End Modern Wood Accent Loveseat Sofa Couch, 58.7\"W, Grey Weave",
+      "name": "Sofa Rivet · M1WJC7",
       "description": "Tên nguồn: Amazon Brand – Rivet North End Modern Wood Accent Loveseat Sofa Couch, 58.7\"W, Grey Weave\nThương hiệu: Rivet\nChất liệu: Hardwood; Polyester\nMàu nguồn: Grey Weave\nRộng: 37.8 inches\nDài: 58.7 inches\nCao: 34.6 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-sofa",
       "price_minor": 6800000,
@@ -413,7 +793,7 @@
     },
     {
       "sku": "DEMO-ABO-B072PZ4LVN",
-      "name": "Amazon Brand – Rivet Revolve Modern Upholstered Sofa Couch, 80\"W, Grey Weave",
+      "name": "Sofa Rivet · PZ4LVN",
       "description": "Tên nguồn: Amazon Brand – Rivet Revolve Modern Upholstered Sofa Couch, 80\"W, Grey Weave\nThương hiệu: Rivet\nChất liệu: Polyester fabric, sturdy hardwood frame and solid beech wood legs\nMàu nguồn: Grey Weave\nRộng: 34.6 inches\nDài: 79.9 inches\nCao: 35.4 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-sofa",
       "price_minor": 6500000,
@@ -443,7 +823,7 @@
     },
     {
       "sku": "DEMO-ABO-B075X4QMW7",
-      "name": "Amazon Brand – Rivet Eva Mid-Century Modern Tufted Velvet Down-Filled Sectional Sofa Couch, 87\"W, Navy",
+      "name": "Sofa Rivet · X4QMW7",
       "description": "Tên nguồn: Amazon Brand – Rivet Eva Mid-Century Modern Tufted Velvet Down-Filled Sectional Sofa Couch, 87\"W, Navy\nThương hiệu: Rivet\nChất liệu: Velvet, Hardwood frame, Metal legs\nMàu nguồn: Navy\nRộng: 87 inches\nDài: 35.25 inches\nCao: 30.25 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-sofa",
       "price_minor": 6650000,
@@ -473,7 +853,7 @@
     },
     {
       "sku": "DEMO-ABO-B075X4VW2P",
-      "name": "Amazon Brand – Rivet Uptown Mid-Century Velvet Tufted Customizable Daybed Sofa, 78\"W, Dove Grey &amp; Black",
+      "name": "Sofa Rivet · X4VW2P",
       "description": "Tên nguồn: Amazon Brand – Rivet Uptown Mid-Century Velvet Tufted Customizable Daybed Sofa, 78\"W, Dove Grey &amp; Black\nThương hiệu: Rivet\nChất liệu: Solid wood frame; Velvet upholstery; Metal\nMàu nguồn: Dove Grey\nRộng: 78 inches\nDài: 27 inches\nCao: 25 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-sofa",
       "price_minor": 6950000,
@@ -502,8 +882,248 @@
       ]
     },
     {
+      "sku": "DEMO-ABO-B07B4MF6S6",
+      "name": "Sofa Stone & Beam · 4MF6S6",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Andover Modern Loveseat Sofa, 67\"W, Grey\nThương hiệu: Stone & Beam\nChất liệu: Wood\nMàu nguồn: Grey\nRộng: 67 inches\nDài: 38 inches\nCao: 35 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-sofa",
+      "price_minor": 6750000,
+      "stock": 6,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4MF6S6",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "7e4a95ea71319df3ac2468bf.jpg",
+          "image_id": "A1D1yyrJeSL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0a/0a19f419.jpg",
+          "sha256": "0ac9eb6e628bdb796e1c4dcaac7c0ad675c1f87da6cf26616043c9445dc6e265",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "4ca4550d3d7993d4b2340d5b.jpg",
+          "image_id": "91M8WWfvJmL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cd/cdbeca82.jpg",
+          "sha256": "5e162ee17e406ba0b662f522f4603111ea97fc2f7e6549bbaf69d52ee61c2dcf",
+          "width": 2000,
+          "height": 2000
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4MHTM6",
+      "name": "Sofa Stone & Beam · 4MHTM6",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Brandeberry Farmhouse Charles of London Sofa, 82\"W, Stone\nThương hiệu: Stone & Beam\nChất liệu: stone\nMàu nguồn: Stone\nRộng: 82 inches\nDài: 43 inches\nCao: 39 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-sofa",
+      "price_minor": 6500000,
+      "stock": 0,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4MHTM6",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "ecdb5d96a22012a92c374aef.jpg",
+          "image_id": "91J8sWZrJtL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ea/ea679a7f.jpg",
+          "sha256": "37f7dfe314a4ed53d78c9727dd7a4b91ac225f95b05464e559a677eb53c42a67",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "68143c1383a0f13f345896c2.jpg",
+          "image_id": "81KkVvNT5QL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/96/967208ab.jpg",
+          "sha256": "3dfa5064dcdd10efcaaa6cb1737e4a6b02ac5fcae93c083a5de49e0147d1ef04",
+          "width": 2560,
+          "height": 1339
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4MSYPS",
+      "name": "Sofa Stone & Beam · 4MSYPS",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Andover Modern Right L-Sectional Sofa, 124\"W, Tan\nThương hiệu: Stone & Beam\nChất liệu: stone\nMàu nguồn: Tan\nRộng: 31 inches\nDài: 88 inches\nCao: 41 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-sofa",
+      "price_minor": 6850000,
+      "stock": 6,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4MSYPS",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "3cfa7774248dd56fbb1abd02.jpg",
+          "image_id": "81DtqF96WfL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/32/32de356b.jpg",
+          "sha256": "578eb6300d442ae8d976c223f6c4aa806ec9d57ffebcae9b292a1f6629dc7603",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "45f711285a08d9a56b714419.jpg",
+          "image_id": "814AwmQXNNL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bc5f7c56.jpg",
+          "sha256": "8fc8aed1d4fc940e929b55dfb79e507e08f18e51c8d1ed41558efe49335a3811",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4N29DG",
+      "name": "Sofa Rivet · 4N29DG",
+      "description": "Tên nguồn: Amazon Brand – Rivet Frederick Mid-Century Modern Tufted Velvet Sofa Couch, 77.5\"W, Navy Blue\nThương hiệu: Rivet\nChất liệu: Velvet\nMàu nguồn: Navy Blue Velvet\nRộng: 32 inches\nDài: 84 inches\nCao: 34 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-sofa",
+      "price_minor": 6600000,
+      "stock": 11,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4N29DG",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "f283a2f51ab7bdabcc7de5ad.jpg",
+          "image_id": "81f4K+PGY-L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/93/93b7ae5f.jpg",
+          "sha256": "7e7ef19b48dc7f01a77479cdbef6ccfbd992648267bc4763b9106f1a7ffc9503",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "e3274c928739f5bb735d2e72.jpg",
+          "image_id": "91RpCGl2pNL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/16/16db1737.jpg",
+          "sha256": "1f218502634bb5dc40f7c886af3ea5b3145e7d3ebde896e6c49bf7d062451c18",
+          "width": 2559,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4NVYM9",
+      "name": "Sofa Rivet · 4NVYM9",
+      "description": "Tên nguồn: Amazon Brand – Rivet Edgewest Low Back Modern Loveseat, 65\"W, Rouge Red\nThương hiệu: Rivet\nChất liệu: Metal\nMàu nguồn: Rouge Red\nRộng: 65 inches\nDài: 33 inches\nCao: 32 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-sofa",
+      "price_minor": 6750000,
+      "stock": 20,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4NVYM9",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "93529b4545e2e62fe2011bd5.jpg",
+          "image_id": "81NOlr5HUTL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/04/04c50ddb.jpg",
+          "sha256": "f8d58377dd40638135bb486b3478cc09c8c71c868a280e35b210e271bf90985b",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "a6280a532dc907014ab6d90e.jpg",
+          "image_id": "917AxVjpyzL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/98/98e4d0f8.jpg",
+          "sha256": "0cf353e788ee225d43cf0e4b46dcd342af39bbb439b56339322e91a19ae62718",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4NW6J9",
+      "name": "Sofa Stone & Beam · 4NW6J9",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Andover Modern Right Chaise Sofa Sectional, 126\"W, Charcoal\nThương hiệu: Stone & Beam\nChất liệu: stone\nMàu nguồn: Charcoal\nRộng: 31 inches\nDài: 88 inches\nCao: 41 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-sofa",
+      "price_minor": 6750000,
+      "stock": 6,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4NW6J9",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "97750171c9de19bd3b161ce9.jpg",
+          "image_id": "81LrWQh4zhL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b7/b77274ef.jpg",
+          "sha256": "e62a18bf95c10313f5e777f215c7f5822704ef22228d967c4f53cdbed4270148",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "8c543ce3b90dbf1700c782a8.jpg",
+          "image_id": "91iiqWd2gtL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/28/2829715f.jpg",
+          "sha256": "dc1d1088f358340d78423e14cc71835c55012d364314e792fd12d07e347d1eb5",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07BW8Q16K",
+      "name": "Sofa Stone & Beam · W8Q16K",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Andover Modern Right U-Sectional Sofa, 134\"W, Pewter\nThương hiệu: Stone & Beam\nChất liệu: pewter\nMàu nguồn: Pewter\nRộng: 41 inches\nDài: 88 inches\nCao: 31 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-sofa",
+      "price_minor": 6550000,
+      "stock": 20,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07BW8Q16K",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "af1459ca5498ca8e01ca50d4.jpg",
+          "image_id": "71qEdMnEwwL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5b/5b409a1e.jpg",
+          "sha256": "a5788091b4f747b3c76293134916aa77798cbcaaa8cfbe413674311cbaf3d4c4",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "98971c90e13bd92767d7d364.jpg",
+          "image_id": "8113n7TkA-L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/32/32247bda.jpg",
+          "sha256": "12a1409a24acbcb5e3182919ddf4f187653415b33b4a643e393896c449ff364b",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07BWJCPPP",
+      "name": "Sofa Stone & Beam · WJCPPP",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Andover Modern Left Chaise Sofa Sectional, 126\"W, Grey\nThương hiệu: Stone & Beam\nChất liệu: stone\nMàu nguồn: Grey\nRộng: 41 inches\nDài: 88 inches\nCao: 31 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-sofa",
+      "price_minor": 6850000,
+      "stock": 0,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07BWJCPPP",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "9498c02ed9e826f196d071e3.jpg",
+          "image_id": "91tAMnlRPmL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ce/cee2fae8.jpg",
+          "sha256": "15cfa7e141266c1d7792f71b2e72102423cbdcedf8f9a43f2c1e662cfe7cc05f",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "aae055a5232f1c4afa148767.jpg",
+          "image_id": "91e4LNjfcrL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e5/e5618940.jpg",
+          "sha256": "2d75fad63ec7ee9dee9cebce55fcdcac47c4cd0457b386c8d0958ad9743fdbe9",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
       "sku": "DEMO-ABO-B000HC0E16",
-      "name": "Strathwood Falkner 72-Inch Dining Table with Umbrella Hole",
+      "name": "Bàn Strathwood by Amazon.com · HC0E16",
       "description": "Tên nguồn: Strathwood Falkner 72-Inch Dining Table with Umbrella Hole\nThương hiệu: Strathwood by Amazon.com\nChất liệu: Aluminum\nMàu nguồn: Black\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-ban",
       "price_minor": 1950000,
@@ -533,7 +1153,7 @@
     },
     {
       "sku": "DEMO-ABO-B000HVGJMK",
-      "name": "Strathwood Sanibel Cast Aluminum Balcony Table",
+      "name": "Bàn Strathwood by Amazon.com · HVGJMK",
       "description": "Tên nguồn: Strathwood Sanibel Cast Aluminum Balcony Table\nThương hiệu: Strathwood by Amazon.com\nChất liệu: Aluminum\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-ban",
       "price_minor": 1750000,
@@ -563,7 +1183,7 @@
     },
     {
       "sku": "DEMO-ABO-B000WSIZC0",
-      "name": "Pinzon Dark Wedge Coffee Table",
+      "name": "Bàn Pinzon by Amazon · WSIZC0",
       "description": "Tên nguồn: Pinzon Dark Wedge Coffee Table\nThương hiệu: Pinzon by Amazon\nChất liệu: glass\nMàu nguồn: Dark Wenge\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-ban",
       "price_minor": 1800000,
@@ -585,7 +1205,7 @@
     },
     {
       "sku": "DEMO-ABO-B0011MXVMU",
-      "name": "Pinzon Ellington 3 Piece Set Wood Coffee, Java",
+      "name": "Bàn Pinzon by Amazon · 1MXVMU",
       "description": "Tên nguồn: Pinzon Ellington 3 Piece Set Wood Coffee, Java\nThương hiệu: Pinzon by Amazon\nChất liệu: Hardwood\nMàu nguồn: Brown\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-ban",
       "price_minor": 1950000,
@@ -615,7 +1235,7 @@
     },
     {
       "sku": "DEMO-ABO-B001BQAK0C",
-      "name": "Pinzon Jonesport Glasstop Wooden Desk with Hutch, Kona",
+      "name": "Bàn Pinzon · BQAK0C",
       "description": "Tên nguồn: Pinzon Jonesport Glasstop Wooden Desk with Hutch, Kona\nThương hiệu: Pinzon\nMàu nguồn: Kona\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-ban",
       "price_minor": 1950000,
@@ -637,7 +1257,7 @@
     },
     {
       "sku": "DEMO-ABO-B002KMI97W",
-      "name": "Strathwood Grand Isle 48-Inch Round Dining Table with Umbrella Hole",
+      "name": "Bàn Strathwood by Amazon.com · KMI97W",
       "description": "Tên nguồn: Strathwood Grand Isle 48-Inch Round Dining Table with Umbrella Hole\nThương hiệu: Strathwood by Amazon.com\nChất liệu: Aluminum\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-ban",
       "price_minor": 1900000,
@@ -667,7 +1287,7 @@
     },
     {
       "sku": "DEMO-ABO-B00GBVDK40",
-      "name": "Strathwood Whidbey Cast-Aluminum Round Dining Table",
+      "name": "Bàn Strathwood by Amazon.com · BVDK40",
       "description": "Tên nguồn: Strathwood Whidbey Cast-Aluminum Round Dining Table\nThương hiệu: Strathwood by Amazon.com\nChất liệu: Aluminum\nRộng: 0.02 inches\nDài: 48 inches\nCao: 28.3 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-ban",
       "price_minor": 1750000,
@@ -697,7 +1317,7 @@
     },
     {
       "sku": "DEMO-ABO-B01N3MBCKT",
-      "name": "Ameriwood Home Carver End Table, Gray/Sonoma Oak",
+      "name": "Bàn Ameriwood Home · 3MBCKT",
       "description": "Tên nguồn: Ameriwood Home Carver End Table, Gray/Sonoma Oak\nThương hiệu: Ameriwood Home\nChất liệu: MDF and laminated particleboard\nMàu nguồn: Grey\nRộng: 23.3 inches\nDài: 20.1 inches\nCao: 20.1 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-ban",
       "price_minor": 1950000,
@@ -726,8 +1346,248 @@
       ]
     },
     {
+      "sku": "DEMO-ABO-B072ZLCB3M",
+      "name": "Bàn Rivet · ZLCB3M",
+      "description": "Tên nguồn: Amazon Brand – Rivet Bristol Natural Edge Black Metal Side Table, Walnut\nThương hiệu: Rivet\nChất liệu: Metal\nMàu nguồn: Brown\nRộng: 18.2 inches\nDài: 18.9 inches\nCao: 18.9 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ban",
+      "price_minor": 1750000,
+      "stock": 12,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B072ZLCB3M",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "5ec98aac9b2f0880a19cd11e.jpg",
+          "image_id": "81Xh+yZvD1L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d9/d93b23d1.jpg",
+          "sha256": "4f8bc48e2762df14f5a95c622f2bc04d6a47eb32516c2c2461390c3e5582b1dc",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "31764bdf699a3178b26fc198.jpg",
+          "image_id": "A1OdfC9iHhL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bcc8aed7.jpg",
+          "sha256": "a8be29897c949a0d79ed7e713812cbee850306dd8aaffd7c0519894118902fb1",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B072ZMT5SD",
+      "name": "Bàn Rivet · ZMT5SD",
+      "description": "Tên nguồn: Amazon Brand – Rivet King Street Industrial TV Media Console Table with Three Drawers, Black Metal and Wood, Glass\nThương hiệu: Rivet\nChất liệu: wood, walnut veneer drawers, metal legs and tempered glass top\nMàu nguồn: Black\nRộng: 59.1 inches\nDài: 15.7 inches\nCao: 15.7 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ban",
+      "price_minor": 1750000,
+      "stock": 12,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B072ZMT5SD",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "91b33d88470f6d69b69ab492.jpg",
+          "image_id": "81R2R61WNzL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e9/e978e4d3.jpg",
+          "sha256": "2db0b81f113dd625ab1e7778e593392a526c39422fc33bdc3453e322320f5f13",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "738ff3759f0b77b19ba76e94.jpg",
+          "image_id": "91ZdBibiJPL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7b/7b47649a.jpg",
+          "sha256": "2e6a1f771af63e052564fde9e0dd08914461ebc0e86060ed46dc557491668811",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B075Z8GZ9X",
+      "name": "Bàn Stone & Beam · Z8GZ9X",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Bateman Casual Rustic Wood Bedside Table Nightstand, Brass Hardware, 24 Inch Wide, Brown\nThương hiệu: Stone & Beam\nChất liệu: stone\nMàu nguồn: Brown\nRộng: 24 inches\nDài: 17 inches\nCao: 24 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ban",
+      "price_minor": 1950000,
+      "stock": 26,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B075Z8GZ9X",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "bef412402747ac2d532c33a7.jpg",
+          "image_id": "91RV2zEXh2L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/06/06fe53a6.jpg",
+          "sha256": "a447e9822aba39ac7c0965f4e9aa44e1c94eab9f1974cef2c765d0de6c81ef3b",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "22122cd2e56a8a29db49162b.jpg",
+          "image_id": "A1GRdMKCh2L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b6/b69de685.jpg",
+          "sha256": "1c46cc6b235bd30a5a5de12b4c237d95c1a97b6014836fee68aa5cba47e7618c",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B7B8KNR",
+      "name": "Bàn Stone & Beam · 7B8KNR",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Reclaimed Wood Ladder-Rung Counter-Height Dining Table Bar, 36\"H x 44\"L, Fir\nThương hiệu: Stone & Beam\nChất liệu: stone\nMàu nguồn: Brown\nRộng: 20 inches\nDài: 44 inches\nCao: 36 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ban",
+      "price_minor": 1850000,
+      "stock": 6,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B7B8KNR",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "22f9cec2f833d49c65773cbd.jpg",
+          "image_id": "81fQ+TfKRKL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a5/a5d30228.jpg",
+          "sha256": "01bef0498b159b147d1f615dc3c3f0cca0a6e651e4e2e96c0075dad796c00794",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "65eedc27aeb67456917c94a0.jpg",
+          "image_id": "91WL90+c3tL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5c/5ce095fa.jpg",
+          "sha256": "a2a7cd96c96b5f1f6ce171812e77e363618ebf80a490dec62c0593c7846bcc72",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B7BJK89",
+      "name": "Bàn Rivet · 7BJK89",
+      "description": "Tên nguồn: Amazon Brand – Rivet Boundary Modern Reclaimed Fir Wood Dining Kitchen Table, 66\"L, Honey Brown\nThương hiệu: Rivet\nChất liệu: Wood\nMàu nguồn: Brown\nRộng: 37.4 inches\nDài: 60 inches\nCao: 30.7 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ban",
+      "price_minor": 1500000,
+      "stock": 9,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B7BJK89",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "7ba7c12a8cd877277debb3a5.jpg",
+          "image_id": "81kGdCge1mL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/84/84bbe4b8.jpg",
+          "sha256": "1dd8b5beeefb131e158fc0e17ce1d93ccbb75582a42043141aedd80b3099fb4d",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "9a57bcb105764a72c7891de9.jpg",
+          "image_id": "912j+Md7qVL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c1/c1022934.jpg",
+          "sha256": "12fb8e0fcc86a5d1c89604db9d6f149bfcafd866adba3774a420592aad8a47de",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B7BX336",
+      "name": "Bàn Rivet · 7BX336",
+      "description": "Tên nguồn: Amazon Brand – Rivet Boundary Mid-Century Modern Dining Kitchen Wood Bench, 18 Inch Height, Brown\nThương hiệu: Rivet\nChất liệu: wood\nMàu nguồn: Brown\nRộng: 31.5 inches\nDài: 63 inches\nCao: 30 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ban",
+      "price_minor": 1550000,
+      "stock": 6,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B7BX336",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "069afa203a40501b68b8aa62.jpg",
+          "image_id": "817GwX7vbLL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/10/10226886.jpg",
+          "sha256": "725e564efa3bb4e2b8c3b1e04f374561355d5fd10f782ffb1f57143b141d160c",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "b5585b96150736d0ccccb493.jpg",
+          "image_id": "91A66x5JEfL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/44/445ab13a.jpg",
+          "sha256": "66d112f2c13501c43fb79bd004980ca746b579c3f4a132b9d14a42e08a551d81",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B7DL3GX",
+      "name": "Bàn Stone & Beam · 7DL3GX",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Casual Wood Office Computer Desk, 60\"W, Birch\nThương hiệu: Stone & Beam\nChất liệu: birch\nMàu nguồn: Birch\nRộng: 30 inches\nDài: 60 inches\nCao: 30 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ban",
+      "price_minor": 1550000,
+      "stock": 22,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B7DL3GX",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "bebac9aa73a93eabbc850983.jpg",
+          "image_id": "81HI2CE9k-L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e0/e0e26614.jpg",
+          "sha256": "e7093b99723bc9ee6e56284af359e012e53c9d446f426fadb0bb7b0624f5c3c6",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "3015ebeb02e5a5379df4f8fe.jpg",
+          "image_id": "81GViVFHQvL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4b/4b7a45bf.jpg",
+          "sha256": "bf057bc1c0f00d7e885a864e8e4ffa9ee57829cb0fd0895ebd71fb00be38d74a",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B7DPKRJ",
+      "name": "Bàn Rivet · 7DPKRJ",
+      "description": "Tên nguồn: Amazon Brand – Rivet Mid-Century Modern Wood Media TV Console Coffee Table, 47\"D, Walnut &amp; Black\nThương hiệu: Rivet\nChất liệu: wood\nRộng: 18.9 inches\nDài: 47.2 inches\nCao: 18.9 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-ban",
+      "price_minor": 1750000,
+      "stock": 16,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B7DPKRJ",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "a174b1fb7517f7aca093bc9a.jpg",
+          "image_id": "81ZxHSYhUrL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cc/ccda011e.jpg",
+          "sha256": "e4546e9ea619d5514cc989177e1478b34756b1834c015363fcb5588376aff678",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "eeb094cb99c46e635cb18a61.jpg",
+          "image_id": "71cSCUdDwLL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e7/e7e92989.jpg",
+          "sha256": "ecc05eb3ba2c16e80f2e085ce858590fb6f42c050f045f849540d5c1585d25ef",
+          "width": 1500,
+          "height": 1500
+        }
+      ]
+    },
+    {
       "sku": "DEMO-ABO-B000BUU45K",
-      "name": "Strathwood LED Grill Light with Stand",
+      "name": "Đèn Strathwood by Amazon.com · BUU45K",
       "description": "Tên nguồn: Strathwood LED Grill Light with Stand\nThương hiệu: Strathwood by Amazon.com\nChất liệu: Steel\nMàu nguồn: Stainless Steel\nRộng: 16 inches\nDài: 5 inches\nCao: 6 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-den",
       "price_minor": 850000,
@@ -749,7 +1609,7 @@
     },
     {
       "sku": "DEMO-ABO-B071F6W28T",
-      "name": "Amazon Brand – Stone & Beam Emmons Industrial Ceiling Pendant Chandelier Fixture With Light Bulb, Adjustable 11.25\"- 59.25\"H, Oil-Rubbed Bronze",
+      "name": "Đèn Stone & Beam · F6W28T",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Emmons Industrial Ceiling Pendant Chandelier Fixture With Light Bulb, Adjustable 11.25\"- 59.25\"H, Oil-Rubbed Bronze\nThương hiệu: Stone & Beam\nChất liệu: Metal\nMàu nguồn: Oil-rubbed Bronze\nRộng: 6.25 inches\nDài: 6.25 inches\nCao: 59.25 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-den",
       "price_minor": 900000,
@@ -779,7 +1639,7 @@
     },
     {
       "sku": "DEMO-ABO-B07374QGD8",
-      "name": "Amazon Brand – Stone & Beam Industrial Triple Glass Shade Ceiling Hanging Pendant Chandelier Fixture - 23 x 7 x 36 Inches, Gunmetal Black",
+      "name": "Đèn Stone & Beam · 74QGD8",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Industrial Triple Glass Shade Ceiling Hanging Pendant Chandelier Fixture - 23 x 7 x 36 Inches, Gunmetal Black\nThương hiệu: Stone & Beam\nChất liệu: Metal\nMàu nguồn: Black\nRộng: 7 inches\nDài: 23 inches\nCao: 36 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-den",
       "price_minor": 600000,
@@ -809,7 +1669,7 @@
     },
     {
       "sku": "DEMO-ABO-B07374SBFN",
-      "name": "Amazon Brand – Stone & Beam Glass Column Brass Floor Lamp, With Bulb, Linen Shade, 13.0\" x 13.0\" x 59.0\", Brushed Brass",
+      "name": "Đèn Stone & Beam · 74SBFN",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Glass Column Brass Floor Lamp, With Bulb, Linen Shade, 13.0\" x 13.0\" x 59.0\", Brushed Brass\nThương hiệu: Stone & Beam\nChất liệu: Glass+Metal+Fabric\nMàu nguồn: Brushed Brass\nRộng: 17 inches\nDài: 17 inches\nCao: 59 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-den",
       "price_minor": 650000,
@@ -839,7 +1699,7 @@
     },
     {
       "sku": "DEMO-ABO-B073P3NK7T",
-      "name": "Amazon Brand – Stone & Beam Modern Crystal Glass Rectangle Table Desk Lamp With Bulb And White Shade - 18 x 12 x 12 Inches",
+      "name": "Đèn Stone & Beam · P3NK7T",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Modern Crystal Glass Rectangle Table Desk Lamp With Bulb And White Shade - 18 x 12 x 12 Inches\nThương hiệu: Stone & Beam\nChất liệu: Metal+Crystal+Fabric\nMàu nguồn: Polished Nickel\nRộng: 12 inches\nDài: 12 inches\nCao: 18 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-den",
       "price_minor": 850000,
@@ -869,7 +1729,7 @@
     },
     {
       "sku": "DEMO-ABO-B07B4SC2JF",
-      "name": "Amazon Brand – Stone & Beam Vintage Industrial Cage Flush Mount Ceiling Chandelier Fixture With 4 Light Bulbs - 18.5 x 18.5 x 9.3 Inches, Matte Black",
+      "name": "Đèn Stone & Beam · 4SC2JF",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Vintage Industrial Cage Flush Mount Ceiling Chandelier Fixture With 4 Light Bulbs - 18.5 x 18.5 x 9.3 Inches, Matte Black\nThương hiệu: Stone & Beam\nChất liệu: stone\nMàu nguồn: Matte Black\nRộng: 18.5 inches\nDài: 18.5 inches\nCao: 9.25 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-den",
       "price_minor": 750000,
@@ -899,7 +1759,7 @@
     },
     {
       "sku": "DEMO-ABO-B07B4SC2KW",
-      "name": "Amazon Brand – Stone & Beam Vintage Bathroom Vanity Fixture With 4 Light Bulbs And Glass Shade - 32.25 x 7 x 11.5 Inches, Chrome",
+      "name": "Đèn Stone & Beam · 4SC2KW",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Vintage Bathroom Vanity Fixture With 4 Light Bulbs And Glass Shade - 32.25 x 7 x 11.5 Inches, Chrome\nThương hiệu: Stone & Beam\nChất liệu: Glass\nMàu nguồn: Chrome\nRộng: 32.25 inches\nDài: 7 inches\nCao: 11.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-den",
       "price_minor": 550000,
@@ -929,7 +1789,7 @@
     },
     {
       "sku": "DEMO-ABO-B07B4SC9N7",
-      "name": "Amazon Brand – Rivet Mid Century Modern 2 Light Living Room Floor Lamp With Integrated LED - 61 Inches, Matte Black &amp; Antique Brass",
+      "name": "Đèn Adesso · 4SC9N7",
       "description": "Tên nguồn: Amazon Brand – Rivet Mid Century Modern 2 Light Living Room Floor Lamp With Integrated LED - 61 Inches, Matte Black &amp; Antique Brass\nThương hiệu: Adesso\nMàu nguồn: Matte Black With Antique Brass\nRộng: 9.85 inches\nDài: 11.6 inches\nCao: 61.25 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-den",
       "price_minor": 550000,
@@ -958,8 +1818,248 @@
       ]
     },
     {
+      "sku": "DEMO-ABO-B07B4YYC31",
+      "name": "Đèn Stone & Beam · 4YYC31",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Alexa-Enabled Lamp, 76\" x 56\" x 15.5\", Brass\nThương hiệu: Stone & Beam\nMàu nguồn: Brass\nRộng: 15.5 inches\nDài: 56 inches\nCao: 76 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-den",
+      "price_minor": 500000,
+      "stock": 6,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4YYC31",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "188a6da8901eab056abbf93d.jpg",
+          "image_id": "71xoCU9ZAyL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/67/677bac66.jpg",
+          "sha256": "3ce8f8290ea2848101d2621294a59bacc57627c37e679b1ee465eef4b01403d9",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "2e12504703cc855879aabf78.jpg",
+          "image_id": "719RqIsfRJL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b2/b2a3df9e.jpg",
+          "sha256": "5a40f9e2303b7ffe9cadee9484b88bf8b0ffb0eaa61e78c8986e568cae86c1b7",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4YZWKD",
+      "name": "Đèn Stone & Beam · 4YZWKD",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Schoolhouse Ceiling Pendant Chandelier Fixture With 2 Light Bulbs With Glass Milk White Shade - 21 x 8 x 53 Inches, 42 Inch Cord, Black\nThương hiệu: Stone & Beam\nChất liệu: Metal\nMàu nguồn: Black\nRộng: 20.5 inches\nDài: 8 inches\nCao: 53 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-den",
+      "price_minor": 900000,
+      "stock": 0,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4YZWKD",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "f497fb90d68869c6864107fd.jpg",
+          "image_id": "71T2BzFFOGL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/28/28279e3e.jpg",
+          "sha256": "800d0c6f488fe8b05bd1a57460818e5a76ffd5c02ed1cefc6e1dfc6fd552a0f7",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "9008008696da22d43bedec03.jpg",
+          "image_id": "81TkiUgVn-L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/db/db116990.jpg",
+          "sha256": "ec19d4da3a9a554240fc58e1e504e71223305530a20d57164e89b0bb7b34a6d7",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4ZXKFQ",
+      "name": "Đèn Stone & Beam · 4ZXKFQ",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Modern Art Deco Living Room Table Desk Lamp With Light Bulb - 6 x 6 x 24 Inches, Brass with Linen Shade\nThương hiệu: Stone & Beam\nMàu nguồn: Brass\nRộng: 6 inches\nDài: 6 inches\nCao: 24 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-den",
+      "price_minor": 700000,
+      "stock": 26,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4ZXKFQ",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "19688b008383221b6a38f29b.jpg",
+          "image_id": "81FhAlFtd1L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/01/01311450.jpg",
+          "sha256": "2d2670a9244442cde9701b3fe275ac7e5a02eb214d2c9c7445054d1b621596cd",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "264a58018ee51f82a57fcb1f.jpg",
+          "image_id": "81nohe5r1ZL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a2/a2181e91.jpg",
+          "sha256": "bc11455ab0714aa6651386b26dc578f03c76b9d51e8ec51bc1db5124427a8fcd",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07DBCG1Q2",
+      "name": "Đèn Ravenna Home · BCG1Q2",
+      "description": "Tên nguồn: Amazon Brand – Ravenna Home Glass Stacked Ball Living Room Floor Lamp with LED Light Bulb - 59.75 Inches, Dark Bronze with White Linen Shade\nThương hiệu: Ravenna Home\nMàu nguồn: Dark Bronze\nRộng: 16.54 inches\nDài: 16.54 inches\nCao: 15.75 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-den",
+      "price_minor": 800000,
+      "stock": 30,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07DBCG1Q2",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "03980220e28af633fabdc2cc.jpg",
+          "image_id": "41gZ0BM3dnL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8c/8cef24be.jpg",
+          "sha256": "0a15f054e8d8b634b14c211e7fb59827f758f90e9f55035bbb21c37dc3d0503a",
+          "width": 1010,
+          "height": 1010
+        },
+        {
+          "file": "a8b98f73e31df0795827f6c3.jpg",
+          "image_id": "91puucSc-kL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aa13d6d6.jpg",
+          "sha256": "efdbf6c3e736c6d5bc7c7fddbd37a7a01bf78cc68676827926a137bdcdfb2488",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07DBDV3FH",
+      "name": "Đèn Ravenna Home · BDV3FH",
+      "description": "Tên nguồn: Amazon Brand – Ravenna Home Swing Arm Living Room Floor Lamp With LED Light Bulb - 58 Inches, Brushed Steel\nThương hiệu: Ravenna Home\nMàu nguồn: Brushed Steel\nRộng: 15.75 inches\nDài: 15.75 inches\nCao: 15.35 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-den",
+      "price_minor": 850000,
+      "stock": 21,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07DBDV3FH",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "76d3ef8c51d06e56f816b313.jpg",
+          "image_id": "41YZdSq2qBL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/98/981466b0.jpg",
+          "sha256": "0ddc8406eaed8adbc445b806e0f16b0a29b603f801a3b79ca88c19519880154b",
+          "width": 1010,
+          "height": 1010
+        },
+        {
+          "file": "017991fc78cefff5a8295bd0.jpg",
+          "image_id": "41pk3IEz8IL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/02/029bf8d1.jpg",
+          "sha256": "ec1815c9ad618a854ba27d5c350b39ff7eab03028cd9cbd517555892608ef112",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07DBHB6B5",
+      "name": "Đèn Ravenna Home · BHB6B5",
+      "description": "Tên nguồn: Amazon Brand – Ravenna Home Modern Round Table Lamp With LED Light Bulb - 17.50 Inches, Chrome with Clear Glass\nThương hiệu: Ravenna Home\nMàu nguồn: Chrome With Clear Glass\nRộng: 12.01 inches\nDài: 12.01 inches\nCao: 16.34 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-den",
+      "price_minor": 450000,
+      "stock": 15,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07DBHB6B5",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "f8e7d81536ae408d23a604f0.jpg",
+          "image_id": "41SHn0jzPOL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/56/56162342.jpg",
+          "sha256": "91cb56feb009007848951367500a688313b0d811793852b73919d4fb9308773e",
+          "width": 1010,
+          "height": 1010
+        },
+        {
+          "file": "d575c7acd38379c031b253f6.jpg",
+          "image_id": "516RJn2Ak-L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/9f/9ff61de4.jpg",
+          "sha256": "f5b022cb84fe4e2e84d9f81e890d727fcbab23c1fae0840b913fb95835d53295",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07DBHB6D4",
+      "name": "Đèn Ravenna Home · BHB6D4",
+      "description": "Tên nguồn: Amazon Brand – Ravenna Home Metal Adjustable Pharmacy Table Desk Lamp With LED Light Bulb - 29.75 Inches, Brushed Nickel\nThương hiệu: Ravenna Home\nMàu nguồn: Brushed Nickel\nRộng: 12.5 inches\nDài: 4.92 inches\nCao: 18.11 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-den",
+      "price_minor": 550000,
+      "stock": 17,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07DBHB6D4",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "06ae7c6b7c14f17390f60512.jpg",
+          "image_id": "41semNG8zaL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b4/b4ac1f53.jpg",
+          "sha256": "b2df89f40094505701bba87ca8fd994e5a894ac9a321fd2b895bec804d93ad2e",
+          "width": 1010,
+          "height": 1010
+        },
+        {
+          "file": "c891b345f51fc738cdcafcb1.jpg",
+          "image_id": "51YXJTivadL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ec/ece53c1b.jpg",
+          "sha256": "80b12e017cc10e5dc695567765681ede5f929fb08285fc0ac5be0eb562179663",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07DBHC36Z",
+      "name": "Đèn Ravenna Home · BHC36Z",
+      "description": "Tên nguồn: Amazon Brand – Ravenna Home Clear Glass Table Lamp with LED Light Bulb - 24.25 Inches, Dark Bronze\nThương hiệu: Ravenna Home\nMàu nguồn: Dark Bronze\nRộng: 15.75 inches\nDài: 15.63 inches\nCao: 16.88 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-den",
+      "price_minor": 600000,
+      "stock": 12,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07DBHC36Z",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "a179537ea9bf2090e53ac5eb.jpg",
+          "image_id": "41gQirA2zsL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/73/73820696.jpg",
+          "sha256": "3ce314252379f6f610508fb271b6630bc4f5dc7de31ecf4625221974d0e8aed9",
+          "width": 1010,
+          "height": 1010
+        },
+        {
+          "file": "2dd146788ab0c0e1a98f8b82.jpg",
+          "image_id": "519X5TwxvCL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f8/f8d42985.jpg",
+          "sha256": "dce414989da822fa3020216f379f7c496a4cf714634a226bbe1ee74715bd5921",
+          "width": 1000,
+          "height": 1000
+        }
+      ]
+    },
+    {
       "sku": "DEMO-ABO-B071P9WJBT",
-      "name": "Amazon Brand – Stone & Beam Parson 6-Drawer Wood Bedroom Dresser, 60\"W, Natural",
+      "name": "Tủ và kệ Stone & Beam · P9WJBT",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Parson 6-Drawer Wood Bedroom Dresser, 60\"W, Natural\nThương hiệu: Stone & Beam\nChất liệu: stone\nMàu nguồn: Brown\nRộng: 19 inches\nDài: 60 inches\nCao: 35 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-tu-ke",
       "price_minor": 1950000,
@@ -989,7 +2089,7 @@
     },
     {
       "sku": "DEMO-ABO-B075YQXQ5C",
-      "name": "Amazon Brand – Stone & Beam Dunbar Modern Wood Buffet, 55\"W, Oak",
+      "name": "Tủ và kệ Stone & Beam · YQXQ5C",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Dunbar Modern Wood Buffet, 55\"W, Oak\nThương hiệu: Stone & Beam\nChất liệu: Wood\nMàu nguồn: Buffet\nRộng: 55 inches\nDài: 19 inches\nCao: 36 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-tu-ke",
       "price_minor": 1950000,
@@ -1019,7 +2119,7 @@
     },
     {
       "sku": "DEMO-ABO-B075YZ16V7",
-      "name": "Amazon Brand – Rivet Mid-Century Stark 6-Drawer Dresser, 61\"W, Warm Espresso",
+      "name": "Tủ và kệ Rivet · YZ16V7",
       "description": "Tên nguồn: Amazon Brand – Rivet Mid-Century Stark 6-Drawer Dresser, 61\"W, Warm Espresso\nThương hiệu: Rivet\nChất liệu: metal\nMàu nguồn: Brown\nRộng: 61 inches\nDài: 18 inches\nCao: 32 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-tu-ke",
       "price_minor": 2200000,
@@ -1049,7 +2149,7 @@
     },
     {
       "sku": "DEMO-ABO-B075ZBW1RR",
-      "name": "Amazon Brand – Stone & Beam Larson Industrial Wood and Metal 2-Shelf Bookcase, 39\"H, Walnut",
+      "name": "Tủ và kệ Stone & Beam · ZBW1RR",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Larson Industrial Wood and Metal 2-Shelf Bookcase, 39\"H, Walnut\nThương hiệu: Stone & Beam\nChất liệu: walnut\nMàu nguồn: Walnut + Metal\nRộng: 34 inches\nDài: 14 inches\nCao: 39.25 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-tu-ke",
       "price_minor": 2100000,
@@ -1079,7 +2179,7 @@
     },
     {
       "sku": "DEMO-ABO-B075ZF4S39",
-      "name": "Amazon Brand – Stone & Beam Barrett Reclaimed Wood 4-Shelf Bookcase, 40\"W, White and Sandstone Pine",
+      "name": "Tủ và kệ Stone & Beam · ZF4S39",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Barrett Reclaimed Wood 4-Shelf Bookcase, 40\"W, White and Sandstone Pine\nThương hiệu: Stone & Beam\nChất liệu: wood\nMàu nguồn: White/Brown\nRộng: 15 inches\nDài: 40 inches\nCao: 74 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-tu-ke",
       "price_minor": 2100000,
@@ -1109,7 +2209,7 @@
     },
     {
       "sku": "DEMO-ABO-B07B4Y45GY",
-      "name": "Amazon Brand – Stone & Beam Modern Dresser, 60\"W, Weathered Oak",
+      "name": "Tủ và kệ Stone & Beam · 4Y45GY",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Modern Dresser, 60\"W, Weathered Oak\nThương hiệu: Stone & Beam\nChất liệu: Oak\nMàu nguồn: Weathered Oak\nRộng: 60 inches\nDài: 17 inches\nCao: 34 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-tu-ke",
       "price_minor": 2150000,
@@ -1139,7 +2239,7 @@
     },
     {
       "sku": "DEMO-ABO-B07B7J5BC2",
-      "name": "Amazon Brand – Stone & Beam Alan Casual Wood Media TV Console Table, 62\"W, Washed Navy and Gold",
+      "name": "Tủ và kệ Stone & Beam · 7J5BC2",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Alan Casual Wood Media TV Console Table, 62\"W, Washed Navy and Gold\nThương hiệu: Stone & Beam\nChất liệu: wood\nMàu nguồn: Washed Navy\nRộng: 28.25 inches\nDài: 62 inches\nCao: 18 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-tu-ke",
       "price_minor": 2000000,
@@ -1169,7 +2269,7 @@
     },
     {
       "sku": "DEMO-ABO-B07HSLQY2F",
-      "name": "Amazon Brand – Rivet Modern Corner Floating Triangle 5 Shelf Wall Unit Decor - 36 Inch, Natural Wood and Gold",
+      "name": "Tủ và kệ Rivet · SLQY2F",
       "description": "Tên nguồn: Amazon Brand – Rivet Modern Corner Floating Triangle 5 Shelf Wall Unit Decor - 36 Inch, Natural Wood and Gold\nThương hiệu: Rivet\nChất liệu: Wood\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-tu-ke",
       "price_minor": 2200000,
@@ -1199,7 +2299,7 @@
     },
     {
       "sku": "DEMO-ABO-B07HK8YJ69",
-      "name": "Amazon Brand – Stone & Beam Modern Remote Control Flush Mount Ceiling Fan With Integrated LED Light - 52 x 52 x 11.54 Inches, Black",
+      "name": "Quạt điện Stone & Beam · K8YJ69",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Modern Remote Control Flush Mount Ceiling Fan With Integrated LED Light - 52 x 52 x 11.54 Inches, Black\nThương hiệu: Stone & Beam\nChất liệu: Alloy Steel\nMàu nguồn: Black\nRộng: 52 inches\nDài: 52 inches\nCao: 11.54 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-quat",
       "price_minor": 1350000,
@@ -1229,7 +2329,7 @@
     },
     {
       "sku": "DEMO-ABO-B082XCPNH5",
-      "name": "Amazon Brand – Stone & Beam Remote-Controlled 4-Blade Ceiling Fan with Light, 52\" Diameter, Brushed Nickel",
+      "name": "Quạt điện Stone & Beam · XCPNH5",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Remote-Controlled 4-Blade Ceiling Fan with Light, 52\" Diameter, Brushed Nickel\nThương hiệu: Stone & Beam\nMàu nguồn: Brushed Nickel\nRộng: 52 inches\nDài: 52 inches\nCao: 15 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-quat",
       "price_minor": 1250000,
@@ -1259,7 +2359,7 @@
     },
     {
       "sku": "DEMO-ABO-B082XCSHKB",
-      "name": "Amazon Brand – Stone & Beam Remote-Controlled 5-Blade Ceiling Fan with Light, 52\" Diameter, Antique Brass",
+      "name": "Quạt điện Stone & Beam · XCSHKB",
       "description": "Tên nguồn: Amazon Brand – Stone & Beam Remote-Controlled 5-Blade Ceiling Fan with Light, 52\" Diameter, Antique Brass\nThương hiệu: Stone & Beam\nMàu nguồn: Antique Brass\nRộng: 52 inches\nDài: 52 inches\nCao: 14 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-quat",
       "price_minor": 1300000,
@@ -1289,7 +2389,7 @@
     },
     {
       "sku": "DEMO-ABO-B08CBKMR51",
-      "name": "AmazonBasics Window Fan with Manual Controls, Twin 9-Inch Reversible Airflow Blades (Renewed)",
+      "name": "Quạt điện AmazonBasics · BKMR51",
       "description": "Tên nguồn: AmazonBasics Window Fan with Manual Controls, Twin 9-Inch Reversible Airflow Blades (Renewed)\nThương hiệu: AmazonBasics\nMàu nguồn: White\nRộng: 5.35 inches\nDài: 23.43 inches\nCao: 12.6 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-quat",
       "price_minor": 1250000,
@@ -1319,7 +2419,7 @@
     },
     {
       "sku": "DEMO-ABO-B000UCZFSU",
-      "name": "Pinzon 8 Cup Coffee press - Metalic Red",
+      "name": "Dụng cụ nhà bếp Pinzon by Amazon · UCZFSU",
       "description": "Tên nguồn: Pinzon 8 Cup Coffee press - Metalic Red\nThương hiệu: Pinzon by Amazon\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-nha-bep",
       "price_minor": 400000,
@@ -1349,7 +2449,7 @@
     },
     {
       "sku": "DEMO-ABO-B001JAH4YK",
-      "name": "Pinzon Wine Openers with Foil Cutter and Corkscrew",
+      "name": "Dụng cụ nhà bếp Pinzon by Amazon · JAH4YK",
       "description": "Tên nguồn: Pinzon Wine Openers with Foil Cutter and Corkscrew\nThương hiệu: Pinzon by Amazon\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-nha-bep",
       "price_minor": 500000,
@@ -1379,7 +2479,7 @@
     },
     {
       "sku": "DEMO-ABO-B01MEEBCHA",
-      "name": "AmazonBasics 18-Piece Dinnerware Set, Service for 6 and Rubbermaid No-Slip Silverware Organizer Cutlery Tray, Large, Black, 1.9 x 11.9 x 15.1 Bundle",
+      "name": "Dụng cụ nhà bếp AmazonBasics · EEBCHA",
       "description": "Tên nguồn: AmazonBasics 18-Piece Dinnerware Set, Service for 6 and Rubbermaid No-Slip Silverware Organizer Cutlery Tray, Large, Black, 1.9 x 11.9 x 15.1 Bundle\nThương hiệu: AmazonBasics\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-nha-bep",
       "price_minor": 700000,
@@ -1401,7 +2501,7 @@
     },
     {
       "sku": "DEMO-ABO-B073Q9GT4N",
-      "name": "AmazonBasics Pre-Seasoned Cast Iron 5-Piece Kitchen Cookware Set, Pots and Pans",
+      "name": "Dụng cụ nhà bếp AmazonBasics · Q9GT4N",
       "description": "Tên nguồn: AmazonBasics Pre-Seasoned Cast Iron 5-Piece Kitchen Cookware Set, Pots and Pans\nThương hiệu: AmazonBasics\nChất liệu: Cast Iron\nRộng: 12.2 inches\nDài: 14.17 inches\nCao: 10.63 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
       "category": "demo-nha-bep",
       "price_minor": 350000,
@@ -1426,6 +2526,2106 @@
           "sha256": "c1541edcb1b09d987e8c9ba788a5bca733db3fc89470ac7306a14a5f1bc8c9f4",
           "width": 375,
           "height": 500
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B0725Z2499",
+      "name": "Giường Stone & Beam · 5Z2499",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Parson King Wood Bed with Headboard, 80.5\"W, Natural\nThương hiệu: Stone & Beam\nChất liệu: stone\nMàu nguồn: Brown\nRộng: 86 inches\nDài: 80.5 inches\nCao: 56 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-giuong",
+      "price_minor": 3600000,
+      "stock": 0,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B0725Z2499",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "336d60d8ce180e9cc79a0743.jpg",
+          "image_id": "91QIA-U2AfL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2e/2e368cd7.jpg",
+          "sha256": "d83975eb91e7fc9ee6594132b13970e86bde17c457e95fec2279a292eeed7033",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "fe09d4e3fad01f0b3e630f53.jpg",
+          "image_id": "A1GEDFFP4wL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ae/aee0172a.jpg",
+          "sha256": "b2882efbb5c3284c3795b6915d98b87d7fed3c44b024efaaae6fbc72d3af5a83",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B075QFCHM9",
+      "name": "Giường Rivet · QFCHM9",
+      "description": "Tên nguồn: Rivet York Modern Extended Platform Queen Bed, 90.2\"L, Grey\nThương hiệu: Rivet\nChất liệu: polyester\nMàu nguồn: Orly Silver\nRộng: 90.17 inches\nDài: 72 inches\nCao: 42.33 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-giuong",
+      "price_minor": 3550000,
+      "stock": 6,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B075QFCHM9",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "c8f381c6348f04a794f8d466.jpg",
+          "image_id": "81+pGfGwy+L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ab/ab213a65.jpg",
+          "sha256": "6236e6aa5e277ab461b54a07952237997e5ef0008ef0de6cfbffbe0e39fb05ba",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "10fba64ba494be693a4b52fd.jpg",
+          "image_id": "81XWQfjY1HL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/87/876f2d2c.jpg",
+          "sha256": "ffc88eab415c55c61cfe952c268831faf8840210ba6ab0963e2e06edf2e8eeaf",
+          "width": 2560,
+          "height": 1358
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B075QG3JWL",
+      "name": "Giường Rivet · QG3JWL",
+      "description": "Tên nguồn: Rivet Kyler Mid-Century Upholstered Tufted Queen Bed with Headboard, 66\"W, Charcoal\nThương hiệu: Rivet\nChất liệu: fabric\nMàu nguồn: Charcoal\nRộng: 88.2 inches\nDài: 66 inches\nCao: 45.2875 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-giuong",
+      "price_minor": 3850000,
+      "stock": 20,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B075QG3JWL",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "76202bc167c27d4b5678d30e.jpg",
+          "image_id": "91Z7s5G-E3L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/17/17c62f00.jpg",
+          "sha256": "f67028313301a9fbaf6435760e382aa70494c3309cb8113b3e0e31c3317496af",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "ca266cc970acfe4230a3eeed.jpg",
+          "image_id": "81-dQrsiZmL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f8/f88df13a.jpg",
+          "sha256": "837762c11be2090e3da0d5e227c05bea25523f28f579d1c8f83e9eee0eac453e",
+          "width": 2560,
+          "height": 1528
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4SCB6T",
+      "name": "Giường Stone & Beam · 4SCB6T",
+      "description": "Tên nguồn: Stone & Beam Tisbury Nailhead Trim Queen Bed, 66\"W, Spinnsol Cocoa\nThương hiệu: Stone & Beam\nChất liệu: stone\nMàu nguồn: Spinnsol Cocoa\nRộng: 92 inches\nDài: 66 inches\nCao: 56 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-giuong",
+      "price_minor": 3800000,
+      "stock": 27,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4SCB6T",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "3a47e4b974b6c0b4c00062dd.jpg",
+          "image_id": "81cVhl8HXmL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4a/4a744c83.jpg",
+          "sha256": "e81e9ce940e407305a8f7cfed640cfa46cd237f80983ebe96ce08aecc62c456d",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "0b673ce8d95a3c65e39f98a0.jpg",
+          "image_id": "81aLkCO2DiL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f6/f68d3643.jpg",
+          "sha256": "827384306c1361f62562afbcd6656d4042d6710834349323dc815a28eaa88852",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4SCPMY",
+      "name": "Giường Stone & Beam · 4SCPMY",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Prudence Tufted King Bed, 84\"W, Curious Indigo\nThương hiệu: Stone & Beam\nChất liệu: stone\nMàu nguồn: Curious Indigo\nRộng: 92 inches\nDài: 84 inches\nCao: 56 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-giuong",
+      "price_minor": 3950000,
+      "stock": 18,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4SCPMY",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "24d19759f474ee0757041490.jpg",
+          "image_id": "91WdMgozzbL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/94/94745691.jpg",
+          "sha256": "ca0952524e6f5f9db48d65a0837a91171971370b8864859cda30ba4b57b79681",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "40336b6b74e1a9176bcb6ac8.jpg",
+          "image_id": "A1I9WflVU2L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a659e7f6.jpg",
+          "sha256": "71adc7cc8bc1084349c875ab15ae05f2b4fee7ed0825f6b28d76f61fb1141e2e",
+          "width": 2559,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4W2FKR",
+      "name": "Giường Rivet · 4W2FKR",
+      "description": "Tên nguồn: Amazon Brand – Rivet A8910 Dresser\nThương hiệu: Rivet\nChất liệu: Wood\nRộng: 60 inches\nDài: 18 inches\nCao: 33 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-giuong",
+      "price_minor": 3500000,
+      "stock": 13,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4W2FKR",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "3993855f20b3e1874bbc0519.jpg",
+          "image_id": "91nKXR1iwIL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fc/fc68397a.jpg",
+          "sha256": "a9723d6d64b0ab0ba39fa31e7d61e53411fa567eff7f601c82898081c91cad4d",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "801d0b88b33ee6c9517d130c.jpg",
+          "image_id": "91ZzSYuzqOL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b8/b8b2112f.jpg",
+          "sha256": "c1a58f80a449592dbe91abf66540d9c2f16f9fca960e3edecca76a2c00e5d326",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4W2ZFM",
+      "name": "Giường Rivet · 4W2ZFM",
+      "description": "Tên nguồn: Amazon Brand – Rivet Fisher Rustic Wood Nightstand, 22\", Reclaimed-Look Wood\nThương hiệu: Rivet\nChất liệu: Wood\nMàu nguồn: Reclaimed-look Wood\nRộng: 22 inches\nDài: 16 inches\nCao: 24 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-giuong",
+      "price_minor": 3850000,
+      "stock": 20,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4W2ZFM",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "4e8c1b60f7d6865cf2ff5cf3.jpg",
+          "image_id": "917-rcz0aCL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cb/cbc817b3.jpg",
+          "sha256": "94294f08322a8970300e729fd25f60e688382d5126c4a1be124318f58b264a75",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "6a8644d2c76f5a8e739f3644.jpg",
+          "image_id": "A10XAfcqzmL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/19/199fc5ee.jpg",
+          "sha256": "f5df325092cc0daf9458a86fb46583767fea46c80c0f0dfd95ef68ad28450734",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4W31CX",
+      "name": "Giường Stone & Beam · 4W31CX",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Industry French Metal Queen Bed with Headboard, 63.5\"W, Black\nThương hiệu: Stone & Beam\nChất liệu: Metal\nMàu nguồn: Black\nRộng: 63.5 inches\nDài: 85 inches\nCao: 56 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-giuong",
+      "price_minor": 3900000,
+      "stock": 29,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4W31CX",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "777c60a6a77d5a5fe988f9c3.jpg",
+          "image_id": "81ruA2WzAmL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c1/c1ab9976.jpg",
+          "sha256": "c7dec7edd900787eb192c5c9f50c21fe6906b7bd5725e21fcba1a46fa684b26e",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "f158f71288f43b9266023210.jpg",
+          "image_id": "91hFQ88JMAL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/08/08474858.jpg",
+          "sha256": "8d15803ae5248c6f3f1690c9850ac53b0b5ec326ab4d90de291bc1ff07e19dd4",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4W5V3C",
+      "name": "Giường Stone & Beam · 4W5V3C",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Tisbury Nailhead Trim Queen Bed, 66\"W, Curious Pearl\nThương hiệu: Stone & Beam\nChất liệu: stone\nMàu nguồn: Curious Pearl\nRộng: 92 inches\nDài: 66 inches\nCao: 56 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-giuong",
+      "price_minor": 3850000,
+      "stock": 10,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4W5V3C",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "1f95cf7a61444568f181e9f9.jpg",
+          "image_id": "91qktrcsWgL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e5/e5c6217b.jpg",
+          "sha256": "6b9a21f71780c7835179f4a418b63fa59c6441e710c4bf1f63031f282f09dfcc",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "07e757d422a189463ef9e950.jpg",
+          "image_id": "A1EuNs9SJ5L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cd/cd4cf137.jpg",
+          "sha256": "ccc437c22c4e4615422ece0eb5c2c2212afefc17bb921e9ebf2eb3a9c4bffe37",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4YNHPQ",
+      "name": "Giường Stone & Beam · 4YNHPQ",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Dorffel Bed, King , Gray\nThương hiệu: Stone & Beam\nChất liệu: stone\nMàu nguồn: Gray\nRộng: 84.25 inches\nDài: 89.75 inches\nCao: 57.875 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-giuong",
+      "price_minor": 3950000,
+      "stock": 0,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4YNHPQ",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "a884e7322b4d3e7061ff2296.jpg",
+          "image_id": "916rS6fST2L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f2/f2ca58fb.jpg",
+          "sha256": "8a1635e1806f595aa6d946031db88c05d69ec62956dfe1c71789a00fa4b58ed9",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "bfc376fa2e7651a9ad35af53.jpg",
+          "image_id": "91vsLNX-h5L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/96/962866b0.jpg",
+          "sha256": "4814c498e56a7450dad61fbb57d6ba04327271c0fcd0fb897e101b1864900161",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B0714MJLPX",
+      "name": "Thảm Rivet · 4MJLPX",
+      "description": "Tên nguồn: Amazon Brand – Rivet Vibrant Medallion Rug, 5' x 8', Pink\nThương hiệu: Rivet\nChất liệu: Polypropylene\nMàu nguồn: Ivory\nRộng: 60.0 inches\nDài: 96.0 inches\nCao: 0.2 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tham",
+      "price_minor": 800000,
+      "stock": 26,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B0714MJLPX",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "e6c608284200f1b231557661.jpg",
+          "image_id": "A1w5RyibnML",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0e/0eaddd3d.jpg",
+          "sha256": "8a9c59c455648bbb751b74eaaf74df3a00060070f3a165a05eabbb2738716df3",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "ed559a7dc23d11f7572b000a.jpg",
+          "image_id": "A13fOigFAyL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a6/a62f7667.jpg",
+          "sha256": "5ca7a4a18ee6cc2b5991b64097138bd82dfcf8f7b29ea22ae38d9129b9db5e8f",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B071777YN3",
+      "name": "Thảm Stone & Beam · 777YN3",
+      "description": "Tên nguồn: Stone & Beam Mid-Century Modern Blooming Medallion Rug, 4' x 6', Dark Grey\nThương hiệu: Stone & Beam\nChất liệu: stone\nMàu nguồn: Dark Grey\nRộng: 48.0 inches\nDài: 72.0 inches\nCao: 0.2 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tham",
+      "price_minor": 1000000,
+      "stock": 20,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B071777YN3",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "25769229601b230204d94d5c.jpg",
+          "image_id": "A194kPVvFmL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f5/f54cda07.jpg",
+          "sha256": "3b04a76b14b7cbfbe5e541f4972244b1cc0591978f5aceaea0c7150b63e83e60",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "c20f4f13ba7159229c8d015c.jpg",
+          "image_id": "A162n3KdbsL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/22/22b5ffa1.jpg",
+          "sha256": "ee090f95e88ec91ef91920d977de74afd88dc143744831ef8bb8000f9b2a95ae",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B0719STKS9",
+      "name": "Thảm Stone & Beam · 9STKS9",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Contemporary Border Jute Rug, 2'6\" x 8', Natural\nThương hiệu: Stone & Beam\nChất liệu: Jute\nMàu nguồn: Natural\nRộng: 32.0 inches\nDài: 96.0 inches\nCao: 0.65 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tham",
+      "price_minor": 1000000,
+      "stock": 26,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B0719STKS9",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "2122c72c771e1760ce918621.jpg",
+          "image_id": "B1RM4BaxJIS",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/84/84b21542.jpg",
+          "sha256": "4f71245ecb1fbbb85db36a39b9275dfdd0b8e48efb1c79de705393f15f0d9e06",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "c27a616a7889d5ae8592c88d.jpg",
+          "image_id": "A1YzW8pFFeL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5a/5a68a71e.jpg",
+          "sha256": "46f053e47fb78fc8ac4674e735b5c03b8a3c2a6731ceba758269137400ae6414",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B0719STLL8",
+      "name": "Thảm Rivet · 9STLL8",
+      "description": "Tên nguồn: Amazon Brand – Rivet Charcoal Distressed Medallion Area Rug, 2' 8\" x 8'\nThương hiệu: Rivet\nChất liệu: Pile: 100% Polypropylene, Backing: 100% Jute\nMàu nguồn: Charcoal\nRộng: 34.0 inches\nDài: 96.0 inches\nCao: 0.2 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tham",
+      "price_minor": 950000,
+      "stock": 21,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B0719STLL8",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "776e0efd6473cc6b89765f04.jpg",
+          "image_id": "A1RUY-g6U+L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5d/5d00c75b.jpg",
+          "sha256": "37b3492287a392c83b3e2f7467d60d33f46c9cd24b89e8a5523ea7f997925cc3",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "45d9254d2899a8dbf306ddfc.jpg",
+          "image_id": "A1rPzQftq0L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/24/24f81957.jpg",
+          "sha256": "67dbf925072f9027670cfdfa2acdfbcae4aa95d592815e6dcb188b6a4176f5b8",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B071J4VYJL",
+      "name": "Thảm Stone & Beam · J4VYJL",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Modern Textured Pattern Farmhouse Wool Area Rug, 8 x 10 Foot, Aqua\nThương hiệu: Stone & Beam\nChất liệu: wool\nMàu nguồn: Aqua\nRộng: 96.0 inches\nDài: 120.0 inches\nCao: 0.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tham",
+      "price_minor": 650000,
+      "stock": 5,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B071J4VYJL",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "350a932447195a808916b5e7.jpg",
+          "image_id": "A1A3cHQ+-rL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/47/47f73b68.jpg",
+          "sha256": "4b83786ea62645a8682d2c1a17aab29a26846c9f7295565e0fabd0b730dcb643",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "1675c457d3b9eff6c76ba8db.jpg",
+          "image_id": "A1mQ2EYy9CL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/56/56609327.jpg",
+          "sha256": "b03e9e48f1a431d4eb03ee9a7ed4ee9b0df845a28d8a7a3de81abe5f2abe65c6",
+          "width": 2077,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B071SHLFLM",
+      "name": "Thảm Stone & Beam · SHLFLM",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Contemporary Textured Jute Area Rug, 5 x 7 Foot, Natural\nThương hiệu: Stone & Beam\nChất liệu: Jute\nMàu nguồn: Natural\nRộng: 60.0 inches\nDài: 84.0 inches\nCao: 0.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tham",
+      "price_minor": 1000000,
+      "stock": 10,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B071SHLFLM",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "c148dd6258882331be5d673a.jpg",
+          "image_id": "A1paU8jPXoL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/38/3867e9f6.jpg",
+          "sha256": "3edff9175f8b95846fd2fb6eab1aded38efea6cf86bd228dde0696b83c8cd13f",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "1b8967a3424ffca68e988415.jpg",
+          "image_id": "B1JM2aUZe2S",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/87/877ae61a.jpg",
+          "sha256": "5ba17a70673450cf5c32d00d802a14682a1a4b20bdadc6c730360c24b7d9b00f",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B071ZJ6BGG",
+      "name": "Thảm Stone & Beam · ZJ6BGG",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Contemporary Speckle Wool Runner Rug, 2' 3\" x 7' 6\", Copper\nThương hiệu: Stone & Beam\nChất liệu: copper\nMàu nguồn: Copper\nRộng: 27.0 inches\nDài: 90.0 inches\nCao: 0.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tham",
+      "price_minor": 900000,
+      "stock": 16,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B071ZJ6BGG",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "f60c459615305dd93e04d046.jpg",
+          "image_id": "A19ATg+NUmL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/20/204b09e4.jpg",
+          "sha256": "0d7d06a8b76e5decc9aef01558d2e3e474c860a73dbb65b29ab9e30f100716c3",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "09047a81c23874d763b23297.jpg",
+          "image_id": "91jy0E+RDsL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c6/c6be44e3.jpg",
+          "sha256": "eecb5c81f747f5bb01020a62af2060ab4a368151a5e218f1a932472b52933fec",
+          "width": 2000,
+          "height": 2000
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B071ZJ6CD5",
+      "name": "Thảm Stone & Beam · ZJ6CD5",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Modern Textured Pattern Farmhouse Wool Area Rug, 8 x 10 Foot, Sand\nThương hiệu: Stone & Beam\nChất liệu: 76% Wool, 24% Rayon\nMàu nguồn: Sand\nRộng: 96.0 inches\nDài: 120.0 inches\nCao: 0.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tham",
+      "price_minor": 750000,
+      "stock": 21,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B071ZJ6CD5",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "bd9c1e04e78178e536d50457.jpg",
+          "image_id": "A1lArknSlQL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f1/f18baacb.jpg",
+          "sha256": "266d014cc273ebe673cebd1595c7dbb3a50263779ed7d6502290d505d9cc0f3d",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "848476e070e2f5b8735d5c04.jpg",
+          "image_id": "A1uJwggVsJL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8b/8b6a676c.jpg",
+          "sha256": "ef26f5e6030e1daa696298f3e2fe5a23e1083cc57a4e4e014ad74b8a1d974aff",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B071ZJ6CK3",
+      "name": "Thảm Rivet · ZJ6CK3",
+      "description": "Tên nguồn: Amazon Brand – Rivet Textured Zen Hand-Woven Jute Area Rug, 7'6'' x 9'6'', Champagne\nThương hiệu: Rivet\nChất liệu: jute\nMàu nguồn: Champagne\nRộng: 90.0 inches\nDài: 114.0 inches\nCao: 0.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tham",
+      "price_minor": 900000,
+      "stock": 8,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B071ZJ6CK3",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "527fe7d2cdbe550b0a1b3cd0.jpg",
+          "image_id": "A1z9A7b3WaL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/57/57793844.jpg",
+          "sha256": "00aa59ae2a45859094096a6f10d8d9537f7887f4b409189535d4bc0a6642df40",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "d187cf732558c2dbfe8f8b7a.jpg",
+          "image_id": "A16MhfsKu4L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/05/05a630a2.jpg",
+          "sha256": "60848388f4681eedf6222841fc7a56119d34d9a88b0215972b1ac580f121c1b6",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B0723DGNP6",
+      "name": "Thảm Rivet · 3DGNP6",
+      "description": "Tên nguồn: Amazon Brand – Rivet Woven Bordered Sisal Rug, 8' x 10', Natural\nThương hiệu: Rivet\nChất liệu: sisal\nMàu nguồn: Natural\nRộng: 96.0 inches\nDài: 120.0 inches\nCao: 0.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tham",
+      "price_minor": 600000,
+      "stock": 14,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B0723DGNP6",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "70e862eed39c9bb7e67c8539.jpg",
+          "image_id": "A1xNpgiUxZL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/dd/dd52347a.jpg",
+          "sha256": "b435ebb38a5050b45d56ca5266ff333e559b8cb2057ebb22a116f469188e7e4f",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "88b2c9af513fbf56b3ee1694.jpg",
+          "image_id": "A1aDmnKCKBL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/92/924cfa26.jpg",
+          "sha256": "82549761a57b2d19e34e5506111f24b1dfe65c3e6e545c062d7bd74cf10f536a",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B0725Z9MWX",
+      "name": "Thảm Stone & Beam · 5Z9MWX",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Contemporary Speckle Wool Area Rug, 5' x 7' 6\", Seafoam\nThương hiệu: Stone & Beam\nChất liệu: wool\nMàu nguồn: Seafoam\nRộng: 60.0 inches\nDài: 90.0 inches\nCao: 0.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tham",
+      "price_minor": 700000,
+      "stock": 0,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B0725Z9MWX",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "51ccc5db6d4b4feb56cbdcb0.jpg",
+          "image_id": "A1+ikEqbBSL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2d/2d7f81d4.jpg",
+          "sha256": "bdb3f6e13c713ffa69f453ba6cd4be6f1ce42f36738ed231ea83502be27b2815",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "f1d13646dbb7df80551ed334.jpg",
+          "image_id": "A1hYG7PXGUL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/93/939e8b94.jpg",
+          "sha256": "bf20005c6f74872e0548bad7838cd9c49ea2e3c5d839c2c0432ad42910ecbe42",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B0725Z9MX3",
+      "name": "Thảm Stone & Beam · 5Z9MX3",
+      "description": "Tên nguồn: Stone & Beam Contemporary Speckle Wool Area Rug, 5' x 7' 6\", Chestnut\nThương hiệu: Stone & Beam\nChất liệu: wool\nMàu nguồn: Chestnut\nRộng: 60.0 inches\nDài: 90.0 inches\nCao: 0.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tham",
+      "price_minor": 650000,
+      "stock": 21,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B0725Z9MX3",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "5de8684a31a1b3fea9397000.jpg",
+          "image_id": "A11tNiF6IgL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cb/cbc47d7c.jpg",
+          "sha256": "9f0e6c7d0111ad42c0852dbaaabd1b654c763ca6ec34a49db03d5bbaaa2df7f0",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "b40b88bd496496e386b7a836.jpg",
+          "image_id": "91s64POt4hL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/69/6912624a.jpg",
+          "sha256": "2739e7ad5ca0727d942f505c941537b33a7e15f290e8d6e537368eda5c8bd702",
+          "width": 2560,
+          "height": 1510
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B072C5WNZF",
+      "name": "Thảm Stone & Beam · C5WNZF",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Traditional Royal Area Rug, 5' 3\"x 7' 3\", Teal\nThương hiệu: Stone & Beam\nChất liệu: Polypropylene\nMàu nguồn: Teal\nRộng: 63.0 inches\nDài: 87.0 inches\nCao: 0.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tham",
+      "price_minor": 950000,
+      "stock": 29,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B072C5WNZF",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "1aacd2e1f429e46903d4653a.jpg",
+          "image_id": "A16crVrJ1ML",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d4/d45e666c.jpg",
+          "sha256": "eb80877168f85c9d89832a34e690e891f3b60afe059923e3f6ea39f66aeb34d2",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "3b59f1387bf23da945a67ceb.jpg",
+          "image_id": "A1QA2YfhpSL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/50/50650cdd.jpg",
+          "sha256": "6ff92bbc235b7515827f4389f2a8b6990233abb10396a9e8ac5189c979fb9462",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B072LY33XF",
+      "name": "Thảm Stone & Beam · LY33XF",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Contemporary Hourglass Wool Area Rug, 5 x 7 Foot, Beige\nThương hiệu: Stone & Beam\nChất liệu: wool\nMàu nguồn: Beige\nRộng: 60.0 inches\nDài: 84.0 inches\nCao: 0.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tham",
+      "price_minor": 700000,
+      "stock": 14,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B072LY33XF",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "974ac0bd5942cc12e23950fd.jpg",
+          "image_id": "A1L6x4k8-OL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/01/01160e3f.jpg",
+          "sha256": "3beb98e49cec6c8a1af4ce743fcae85d3b90ff3abd17549e024b92e5536fe2ab",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "919dbd63b856bc9addf12053.jpg",
+          "image_id": "81DrWRO6uVL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b9/b9b623ee.jpg",
+          "sha256": "e29cfa967f1c186f1b3e66bbe08ef4113402dc8a46db462ad06d3fdc692c9aff",
+          "width": 1020,
+          "height": 1020
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B072PXBV6W",
+      "name": "Thảm Rivet · PXBV6W",
+      "description": "Tên nguồn: Amazon Brand – Rivet Leather and Metallic Faded Lines Rug, 7'6\" x 9'6\", Beige &amp; Silver\nThương hiệu: Rivet\nChất liệu: silver\nMàu nguồn: Beige & Silver\nRộng: 91.0 inches\nDài: 115.0 inches\nCao: 0.65 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tham",
+      "price_minor": 550000,
+      "stock": 15,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B072PXBV6W",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "a69aeff93967293b899fa5a0.jpg",
+          "image_id": "A198DYztxOL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/dc/dc4993a9.jpg",
+          "sha256": "2f24ff8925db0428b5de666ed404283dba1b94c25c1a18380c9ab364ec7b9764",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "5d3ab3c3caaa447455c9247a.jpg",
+          "image_id": "A105sCTP1NL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/aa/aaa410ff.jpg",
+          "sha256": "93ed4d93c1799922e4325c2ff9b8a1cd6c81e404eb2453b10dc3a2bf237da8be",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B0732JLK97",
+      "name": "Thảm Stone & Beam · 2JLK97",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Contemporary Mode Tone Wool Area Rug, 4 x 6 Foot, Rust\nThương hiệu: Stone & Beam\nChất liệu: wool\nMàu nguồn: Rust\nRộng: 48.0 inches\nDài: 72.0 inches\nCao: 0.54 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tham",
+      "price_minor": 1000000,
+      "stock": 8,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B0732JLK97",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "72e65472723bfc5db8228eb7.jpg",
+          "image_id": "A1ah8y0pR-L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/8f/8f80ecaa.jpg",
+          "sha256": "00d90bd567b6e84ef2ae8d6d46df7d341ed3e77f9dacc88edd8453076e115eef",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "26b416bb639023f06ebdef69.jpg",
+          "image_id": "A1S3DkLbwzL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5f/5fb2bda4.jpg",
+          "sha256": "c1be57399ef07f4e9d5f5985512484e295c744e2725c0922c8b0ee28052514ae",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073NZGLK3",
+      "name": "Tranh treo tường Rivet · NZGLK3",
+      "description": "Tên nguồn: Amazon Brand – Rivet Be a Little Wild Black and White Word Wall Art in Black Frame, 17.75\" x 21.75\"\nThương hiệu: Rivet\nChất liệu: canvas\nMàu nguồn: Black\nRộng: 1.5 inches\nDài: 17.75 inches\nCao: 21.75 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tranh",
+      "price_minor": 650000,
+      "stock": 27,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073NZGLK3",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "b33b49e9f492b0dba14ff64e.jpg",
+          "image_id": "81pOBRCEJ3L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/89/898c4dd8.jpg",
+          "sha256": "c3bb1b528b5a7ba01ef34d1a020270d0809a002b56b851803fc64e5c7fd57549",
+          "width": 1950,
+          "height": 2560
+        },
+        {
+          "file": "db732144fa0e04af9ddde271.jpg",
+          "image_id": "913L7u62XqL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/da/daa268a5.jpg",
+          "sha256": "e47975fe5989ca330f5e2099edc6f5735b5233a0bc68b1cb4782708961f2be42",
+          "width": 2560,
+          "height": 2530
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073NZPP8N",
+      "name": "Tranh treo tường Stone & Beam · NZPP8N",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Modern Red & Pink Floral Print Wall Art on Canvas, 30\" x 40\"\nThương hiệu: Stone & Beam\nChất liệu: canvas\nMàu nguồn: Multicolor\nRộng: 1.125 inches\nDài: 30.0 inches\nCao: 40.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tranh",
+      "price_minor": 450000,
+      "stock": 19,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073NZPP8N",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "87f42364f3c01243cf72b3be.jpg",
+          "image_id": "A1ne2g-S7GL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/75/75acbd8a.jpg",
+          "sha256": "ede5c863845ac747378293fe4d631bcfae7793426591973bf4d19f074abeda83",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "6fc0ff8af0fb2a5e0c4dbc23.jpg",
+          "image_id": "91YqbnDYEzL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bb/bb42eaca.jpg",
+          "sha256": "dc5027ec3322eb3b1a6f11fc69336b7d2ce318a94ae2847a2c488fdafe9a4948",
+          "width": 2133,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073P14C3L",
+      "name": "Tranh treo tường Stone & Beam · P14C3L",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Boho Blue and White Print Wall Art, White Frame, 22\" x 22\"\nThương hiệu: Stone & Beam\nMàu nguồn: Multicolor\nRộng: 1.125 inches\nDài: 22.0 inches\nCao: 22.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tranh",
+      "price_minor": 550000,
+      "stock": 0,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073P14C3L",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "70c6429591469f13c047b3c1.jpg",
+          "image_id": "919KOxRQxML",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d2/d2dbaed5.jpg",
+          "sha256": "18878144e7594ddcc4abe1b656e3149c46833c604ce81012b5b8b4d743293acd",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "287660e14bd675f7e49afbd4.jpg",
+          "image_id": "91Z3F-pEQPL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3a/3a80432c.jpg",
+          "sha256": "9a323bceae534dd1630b9123c513ca0b5df582154862b4c4f6ed499ad0f06e1c",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073P15S8J",
+      "name": "Tranh treo tường Stone & Beam · P15S8J",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Contemporary Blue and Tan Moroccan Print Wall Art on Canvas, 36\" x 36\"\nThương hiệu: Stone & Beam\nChất liệu: canvas\nMàu nguồn: Multicolor\nRộng: 1.5 inches\nDài: 36.0 inches\nCao: 36.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tranh",
+      "price_minor": 850000,
+      "stock": 5,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073P15S8J",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "d3bff5dbb1507f00b43a2c81.jpg",
+          "image_id": "91xTQOul-oL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/40/4032d690.jpg",
+          "sha256": "217689c39bf60c7eb43077b2c8f8c3266589b325a862ca0d606efc65128e5508",
+          "width": 2500,
+          "height": 2500
+        },
+        {
+          "file": "b6d2fe1397ed5e1f01d7c64d.jpg",
+          "image_id": "9110xwuUQ3L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1c57f3e7.jpg",
+          "sha256": "3056b630c735b77f399bd30c0ccd926fe124b21e33131b39acc86eca55b153a3",
+          "width": 1969,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073P16R7Q",
+      "name": "Tranh treo tường Stone & Beam · P16R7Q",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Modern Red and Gold Tulip Print on Canvas, Brown Frame, 31.75\" x 31.75\"\nThương hiệu: Stone & Beam\nChất liệu: canvas\nMàu nguồn: Multicolor\nRộng: 1.5 inches\nDài: 31.75 inches\nCao: 31.75 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tranh",
+      "price_minor": 550000,
+      "stock": 25,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073P16R7Q",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "0b355dc15c3410ce43a06163.jpg",
+          "image_id": "A1L0wK-1DZL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f4/f470edb3.jpg",
+          "sha256": "ea286ec74ee9e427097c7582b561310d1a8275f7004438d346b6d5b59355a06f",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "2658f9d3db7cc52c85dfa8bb.jpg",
+          "image_id": "91Lq7tYTn4L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/05/052539cf.jpg",
+          "sha256": "b0e8ddf4282a8e67c8502511e79744f6e239d859f3b65d5f2d67ae1828c62585",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073P17SZZ",
+      "name": "Tranh treo tường Rivet · P17SZZ",
+      "description": "Tên nguồn: Amazon Brand – Rivet Blue Ocean Waves Print Wall Art on Canvas, 36\" x 24\"\nThương hiệu: Rivet\nChất liệu: canvas\nMàu nguồn: Multi\nRộng: 1.5 inches\nDài: 24.0 inches\nCao: 36.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tranh",
+      "price_minor": 500000,
+      "stock": 28,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073P17SZZ",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "79b419dbd020543af6e2715a.jpg",
+          "image_id": "91NCaDVKPEL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/85/85d5420a.jpg",
+          "sha256": "a81e64adf8344e78789a7c86954750f27eaf8458ee65c0ac014358fe09432797",
+          "width": 2560,
+          "height": 1719
+        },
+        {
+          "file": "3d4ec4a37e578d9df489ce05.jpg",
+          "image_id": "A107OIZIfnL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/62/625f4dd5.jpg",
+          "sha256": "c485723595f9569e3da4022082c8c57c4af49387092c199234f5df8281093e9f",
+          "width": 2560,
+          "height": 2288
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073P19S6S",
+      "name": "Tranh treo tường Rivet · P19S6S",
+      "description": "Tên nguồn: Amazon Brand – Rivet Sun Exposed Cactus Canvas Photo Print 36\" x 24\"\nThương hiệu: Rivet\nChất liệu: canvas\nMàu nguồn: Multi\nRộng: 1.5 inches\nDài: 24.0 inches\nCao: 36.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tranh",
+      "price_minor": 650000,
+      "stock": 0,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073P19S6S",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "f8d05acd7fb548f2c15b15e2.jpg",
+          "image_id": "9181KB+PRJL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f8/f863c15b.jpg",
+          "sha256": "d834dab44e02130f1b829949c128ee7b04c07e610c8f8ef7fb9ec9a30484358e",
+          "width": 2560,
+          "height": 1705
+        },
+        {
+          "file": "1099e0ee85a46438ce1fe90a.jpg",
+          "image_id": "910q5BikfjL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/98/98dfb43f.jpg",
+          "sha256": "3ecef09c8e7e8cb484eadff918a1b07c9fdfb0c25638ffd9eaed757775d5f620",
+          "width": 2559,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073P1GGC6",
+      "name": "Tranh treo tường Stone & Beam · P1GGC6",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Modern Gold/White and White Print Wall Art of Statue of Liberty, White Frame, 32\" x 47\"\nThương hiệu: Stone & Beam\nMàu nguồn: Multicolor\nRộng: 0.5 inches\nDài: 32.0 inches\nCao: 47.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tranh",
+      "price_minor": 800000,
+      "stock": 10,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073P1GGC6",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "e895fd8b5bae33c1f6c68ac2.jpg",
+          "image_id": "81do0ESDQUL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/94/9406554b.jpg",
+          "sha256": "d22339448e4374ec19e219effa1b7fd1d0de3f052cf89baf61c2c43483703106",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "e31c69a761f121a30d2b775a.jpg",
+          "image_id": "811IAFlV3mL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5d/5dd76f54.jpg",
+          "sha256": "13c0ee69a751d2213a81b0cfcd80a09215bc894947ea9f52b022dcbc4ab9dd8f",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073P1H655",
+      "name": "Tranh treo tường Rivet · P1H655",
+      "description": "Tên nguồn: Amazon Brand – Rivet Abstract Black, Silver, Pink Canvas Wall Art Print, 16\" x 24\"\nThương hiệu: Rivet\nChất liệu: canvas\nMàu nguồn: Multi\nRộng: 1.5 inches\nDài: 16.0 inches\nCao: 24.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tranh",
+      "price_minor": 750000,
+      "stock": 27,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073P1H655",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "c4bb985dd1a4a4fd3879970f.jpg",
+          "image_id": "81A9scn2dhL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/84/84505a4f.jpg",
+          "sha256": "b60a41aca1f5be16fb682a5a5555f8d1efb9b63d6cb591312a2706d5d0af919d",
+          "width": 1709,
+          "height": 2560
+        },
+        {
+          "file": "1d2871fb948d23f0f505e906.jpg",
+          "image_id": "91NEDNtG4DL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/72/72bcc4fc.jpg",
+          "sha256": "5c8e37f4703d66dd2557b5aa7d638aac6145663005b1ec2d9582ab73ff5056d2",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073P1H7KQ",
+      "name": "Tranh treo tường Rivet · P1H7KQ",
+      "description": "Tên nguồn: Amazon Brand – Rivet Seagulls Across The Water Sunset Horizon Canvas Print Wall Art, 45\" x 30\"\nThương hiệu: Rivet\nChất liệu: canvas\nMàu nguồn: Multi\nRộng: 1.5 inches\nDài: 30.0 inches\nCao: 45.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tranh",
+      "price_minor": 450000,
+      "stock": 7,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073P1H7KQ",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "33e83776af807f8e3bc592c9.jpg",
+          "image_id": "918yi6B32aL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7c/7c49a0e8.jpg",
+          "sha256": "5fdb460be0189c448b161928e0642afccd7720455ee82dfc0af5258ae5166979",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "c03c667b3697ad12647176a4.jpg",
+          "image_id": "91NUHvpXKOL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/34/348a360c.jpg",
+          "sha256": "0b61243e529dda8714ebe3b37cee625ead86fd268971c624918beb410bed4099",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073P1HYG2",
+      "name": "Tranh treo tường Stone & Beam · P1HYG2",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Abstract Hues of Blue, White Wood Frame, 26\" x 26\"\nThương hiệu: Stone & Beam\nMàu nguồn: Pink\nRộng: 0.5 inches\nDài: 26.0 inches\nCao: 26.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tranh",
+      "price_minor": 450000,
+      "stock": 9,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073P1HYG2",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "eff66727d60ed76f36ec2599.jpg",
+          "image_id": "A1PGg-aEpAL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/05/05f26e1f.jpg",
+          "sha256": "c69c8917be06670078c74d67edb3cf41f1076d078327c4984d0eafd60651d366",
+          "width": 2553,
+          "height": 2560
+        },
+        {
+          "file": "282fbdc0f64716823160ff04.jpg",
+          "image_id": "A1FUuUwMG8L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/19/19f1cbc7.jpg",
+          "sha256": "88982290cb1f74075008d018868a43fcab3149f606629172f5b5548cb3d0be65",
+          "width": 2547,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073P1J8FB",
+      "name": "Tranh treo tường Stone & Beam · P1J8FB",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Modern Abstract Pale Rose and White Textured Print, in Gold Frame, 15\" x 18\"\nThương hiệu: Stone & Beam\nChất liệu: paper\nMàu nguồn: Multicolor\nRộng: 1.0 inches\nDài: 15.0 inches\nCao: 18.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-tranh",
+      "price_minor": 450000,
+      "stock": 15,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073P1J8FB",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "3edfd786f850c7aa269eff3c.jpg",
+          "image_id": "A1LMnqY0-4L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/57/57518853.jpg",
+          "sha256": "49dd36f4700a9148c23c8b51a4a5ee63f57cb6496d52202c02ecfc5c1f03919b",
+          "width": 2164,
+          "height": 2560
+        },
+        {
+          "file": "1cc5c5812b10f4c675f6a604.jpg",
+          "image_id": "91scezjC0LL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/c5/c5063e15.jpg",
+          "sha256": "6187efef8b31d4df9c04f6799a6f3c3f41e99955be1a5063f9ac041054b82ac0",
+          "width": 1683,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B074VLQ3GX",
+      "name": "Gối trang trí Stone & Beam · VLQ3GX",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam French Laundry Stripe Decorative Throw Pillow, 12\" x 24\", Ivory, Turquoise\nThương hiệu: Stone & Beam\nChất liệu: cotton_blend\nMàu nguồn: Turquoise\nRộng: 12.0 inches\nDài: 24.0 inches\nCao: 3.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-goi",
+      "price_minor": 230000,
+      "stock": 26,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B074VLQ3GX",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "41a06307a772613fafdbc36c.jpg",
+          "image_id": "A1GmfzxLezL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0d/0d3fdd33.jpg",
+          "sha256": "165e6a790824006affa7b726cb731e1cf97304a60df649ce17a31e8c41eaa5f6",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "20d75230fb72ed564927e07a.jpg",
+          "image_id": "91oG7ENe27L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ef/efa7170b.jpg",
+          "sha256": "330e6e0ffe8516692a05809f1f38f7312190fcdd93c226419fe5e7e12bbf1726",
+          "width": 1500,
+          "height": 1500
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B074VLST26",
+      "name": "Gối trang trí Rivet · VLST26",
+      "description": "Tên nguồn: Amazon Brand – Rivet Velvet Texture Decorative Throw Pillow, 12\" x 24\", Azure\nThương hiệu: Rivet\nChất liệu: Polyester\nMàu nguồn: Azure\nRộng: 12.0 inches\nDài: 24.0 inches\nCao: 3.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-goi",
+      "price_minor": 230000,
+      "stock": 8,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B074VLST26",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "e54ef5f7573693219db970e6.jpg",
+          "image_id": "A1OiAslM+gL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/4e/4ed85b9b.jpg",
+          "sha256": "3551d32b49fbff3b56a64f52faa3bd3782e6253c26f39982e1dd487e13022cc2",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "71934766490903316798da73.jpg",
+          "image_id": "91T6Zaeo76L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7f/7ff5ee3b.jpg",
+          "sha256": "463dde03020370144e30a48907844bdebdd72ddbbdd1b5da958f937c66e64c54",
+          "width": 1500,
+          "height": 1500
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07BMQXWX1",
+      "name": "Gối trang trí Stone & Beam · MQXWX1",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Farmhouse Buffalo Check Plaid Decorative Throw Pillow, 20\" x 20\", Cover and Insert, Light Grey\nThương hiệu: Stone & Beam\nMàu nguồn: Light Grey\nRộng: 20.0 inches\nDài: 20.0 inches\nCao: 7.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-goi",
+      "price_minor": 380000,
+      "stock": 25,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07BMQXWX1",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "9ae4ccf7df23532a4c1ce642.jpg",
+          "image_id": "B10LS0CdOxS",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e4/e4319f1f.jpg",
+          "sha256": "d28daedae1c934ad583d35e4673cf8812e69610b2dbeef483fbdabc8c41b3e9f",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "3c542825f0f7b670bac3d556.jpg",
+          "image_id": "A1OJr9q2nvL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/d3/d3779247.jpg",
+          "sha256": "a0e939a183232728b3016d7d9c6c8c576afcb0ae3357babf8cc252d50ec67aae",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07DB92HMS",
+      "name": "Gối trang trí Ravenna Home · B92HMS",
+      "description": "Tên nguồn: Amazon Brand – Ravenna Home Darian Oversized Pillow Sofa, 92\"W, Tan\nThương hiệu: Ravenna Home\nChất liệu: Polyester\nMàu nguồn: Tan\nRộng: 92.0 inches\nDài: 37.0 inches\nCao: 36.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-goi",
+      "price_minor": 280000,
+      "stock": 17,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07DB92HMS",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "1c253c202ba1413f5aa6f927.jpg",
+          "image_id": "71pHU3bxGzL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0c/0c7a76ce.jpg",
+          "sha256": "fbc8ee1e2fe3d9899b7eb86233cdc8558b25e16be19ebd8afb29e257a8f0bf60",
+          "width": 2560,
+          "height": 1374
+        },
+        {
+          "file": "1b115fb3562d3a4c7f1ef750.jpg",
+          "image_id": "A1feWz0ECxL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ab/ab4287a8.jpg",
+          "sha256": "7fee8931fc614964073936b4e3ad3aa15a4851184c7d2e0047970158c4e4bd63",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07DBDYYF9",
+      "name": "Gối trang trí Ravenna Home · BDYYF9",
+      "description": "Tên nguồn: Amazon Brand – Ravenna Home Darian Oversized Pillow Sofa, 92\"W, Grey\nThương hiệu: Ravenna Home\nChất liệu: Polyester\nMàu nguồn: Grey\nRộng: 92.0 inches\nDài: 37.0 inches\nCao: 36.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-goi",
+      "price_minor": 530000,
+      "stock": 24,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07DBDYYF9",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "469503b70921866ff050f3ac.jpg",
+          "image_id": "71bb17FPxyL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bf/bf09572a.jpg",
+          "sha256": "65f1fccfb75c10884190df32f668e8eb23e3cc77c6aaa333aadb8ee48e641c3b",
+          "width": 2560,
+          "height": 1410
+        },
+        {
+          "file": "e08e9d403528cc34376a9dca.jpg",
+          "image_id": "710gHCyDbRL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/72/722bbc0e.jpg",
+          "sha256": "518db2e50bb0497a4dfa5e2f545a4d10870cf699ffc4a0862ef418c8110f5856",
+          "width": 2560,
+          "height": 1092
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07DBF3TWR",
+      "name": "Gối trang trí Ravenna Home · BF3TWR",
+      "description": "Tên nguồn: Amazon Brand – Ravenna Home Darian Oversized Pillow Sofa, 92\"W, Cream\nThương hiệu: Ravenna Home\nChất liệu: Polyester\nMàu nguồn: Cream\nRộng: 92.0 inches\nDài: 37.0 inches\nCao: 36.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-goi",
+      "price_minor": 630000,
+      "stock": 16,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07DBF3TWR",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "a97b6043823970ec0efe04a8.jpg",
+          "image_id": "811mRNtELXL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ee/ee105c7b.jpg",
+          "sha256": "311adf4e5779df659ff23b7586ff891e9731195bcb8c27753b5cd2370768c3d8",
+          "width": 2560,
+          "height": 1327
+        },
+        {
+          "file": "9be892d2bc03143d55fc27ce.jpg",
+          "image_id": "818VghjLIuL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6b/6b8d31a7.jpg",
+          "sha256": "f7c1de66f9c672fb2a3075cb1733e08dfc8faaff8464638232cc567f640746ed",
+          "width": 2560,
+          "height": 1045
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07JKJSTVJ",
+      "name": "Gối trang trí Rivet · KJSTVJ",
+      "description": "Tên nguồn: Amazon Brand – Rivet Modern Macrame Fringe Lumbar Throw Pillow - 18 x 12 Inch, White\nThương hiệu: Rivet\nMàu nguồn: White\nRộng: 18.0 inches\nDài: 12.0 inches\nCao: 3.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-goi",
+      "price_minor": 530000,
+      "stock": 10,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07JKJSTVJ",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "b23787cad043f18830a19d8d.jpg",
+          "image_id": "81QAkzSPz-L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/e0/e0bef02d.jpg",
+          "sha256": "602d6511d236d8542e497a553b041830cf58193807530bf3f9ad8644eb6207a0",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "f3c3a42bc9efd8e28485e1ad.jpg",
+          "image_id": "81n1lgG9QgL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1c/1c176800.jpg",
+          "sha256": "cddb539d6aa325e5e4884b09b23888cedf462ade26ba303f253e6bb0ec729abf",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07JLGC56Z",
+      "name": "Gối trang trí Stone & Beam · LGC56Z",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Classic Outdoor Patterened Throw Pillow - 20 x 20 Inch, Antique Red\nThương hiệu: Stone & Beam\nMàu nguồn: Antique Red\nRộng: 20.0 inches\nDài: 20.0 inches\nCao: 6.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-goi",
+      "price_minor": 530000,
+      "stock": 0,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07JLGC56Z",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "b59077c29f11035fffd45c18.jpg",
+          "image_id": "A1Wj59yx87L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b4/b42aa2c3.jpg",
+          "sha256": "4e3f0c2265dced628863a750f27540b5f1199f75584b4e9fc53cfc4ebd5d17a7",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "b6ef54576eb6e711d01475d1.jpg",
+          "image_id": "91h7dxH79UL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6f/6ff70498.jpg",
+          "sha256": "402be8b92ad586e186dc39df3cf69e65107093849866eb7fa2af9f1ba19c75e8",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07JLSNZ1K",
+      "name": "Gối trang trí Stone & Beam · LSNZ1K",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Casual Pom-Pom Throw Pillow - 24 x 12 Inch, Dark Gold\nThương hiệu: Stone & Beam\nMàu nguồn: Dark Gold\nRộng: 12.0 inches\nDài: 24.0 inches\nCao: 4.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-goi",
+      "price_minor": 530000,
+      "stock": 26,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07JLSNZ1K",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "b35a5e6ae0e14f957322ad23.jpg",
+          "image_id": "91zAm6a0wgL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/45/458c5b39.jpg",
+          "sha256": "5b84fa9e711d91db2a20e539d1cf168275a49cdb5b4fbb5f2fd476c63169298f",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "1cf26a851496739fb9f832ba.jpg",
+          "image_id": "91MbadN2M8L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/22/22038068.jpg",
+          "sha256": "7d7bcfee5bdd8a2f72285e7f081ff7d89e07bf0a2aba7de0a9ca4f66ae79c80c",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07JLSSWLN",
+      "name": "Gối trang trí Rivet · LSSWLN",
+      "description": "Tên nguồn: Amazon Brand – Rivet Contemporary Tassel Throw Pillow - 17 x 17 Inch, Mustard\nThương hiệu: Rivet\nMàu nguồn: Mustard\nRộng: 17.0 inches\nDài: 17.0 inches\nCao: 5.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-goi",
+      "price_minor": 580000,
+      "stock": 7,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07JLSSWLN",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "a9cca7bf942b9a90797d1439.jpg",
+          "image_id": "A1QCW2O8QTL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/69/691fdec2.jpg",
+          "sha256": "0f4d80810302858a445791ab5184e1f043059419eef2d8c70be19645b97acf87",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "a2039a4cbd870d38dfce0dd9.jpg",
+          "image_id": "A145f3TxYjL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/05/0506a0fc.jpg",
+          "sha256": "9c6a525354b3640f03ee05c1e099b7eed89492dffd486388b80d205b76d68837",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073WGP8YJ",
+      "name": "Gương Stone & Beam · WGP8YJ",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Curved Vintage-Look Wood Frame Wall Mirror - 28-Inch Height, White\nThương hiệu: Stone & Beam\nChất liệu: wood\nMàu nguồn: White\nRộng: 1.0 inches\nDài: 16.0 inches\nCao: 28.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-guong",
+      "price_minor": 800000,
+      "stock": 29,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073WGP8YJ",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "6bcca871788e35bf95db1217.jpg",
+          "image_id": "81oXt1aOoDL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/65/659dbf9b.jpg",
+          "sha256": "5318df9d4150cb2fc2d22eaf16085d781cb4031e7b1f70d6b1515711780b6a28",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "c2b6a218a33df120c2da7cb7.jpg",
+          "image_id": "81fM9U-Hu2L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/54/5438f724.jpg",
+          "sha256": "db52224b2008c3f6e0ecfd67862aed1b2e4c6ff5de786dd6f0d04dc7942d88fd",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073WH6N3R",
+      "name": "Gương Stone & Beam · WH6N3R",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Vintage-Look Square Hanging Wall Mirror, 39.5 Inch Height, Tan and White\nThương hiệu: Stone & Beam\nChất liệu: glass\nMàu nguồn: Glass\nRộng: 2.5 inches\nDài: 31.5 inches\nCao: 31.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-guong",
+      "price_minor": 1050000,
+      "stock": 10,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073WH6N3R",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "de5918bdb184c97be11df233.jpg",
+          "image_id": "A1Jj90-Rb9L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0c/0c1cdf47.jpg",
+          "sha256": "08197d1721d3bb980e4979a29e4b066f636fd9e45289ae09c7832d7cb5db5279",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "46ec114d11a2a5d5ef9e88a5.jpg",
+          "image_id": "91kF1rD-rCL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/84/847f88ac.jpg",
+          "sha256": "3ff088a01bb37ffd778b557c83716f05bd8bb4a1d7c25ed9209de839caa3e5c5",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073WHZK9W",
+      "name": "Gương Stone & Beam · WHZK9W",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Rustic Ridged Metal Mirror, 24\" Diameter, Rust Finish\nThương hiệu: Stone & Beam\nChất liệu: glass\nMàu nguồn: Glass\nRộng: 2.75 inches\nDài: 24.0 inches\nCao: 24.0 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-guong",
+      "price_minor": 1100000,
+      "stock": 23,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073WHZK9W",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "2d12167ebbcafea81b6cb6af.jpg",
+          "image_id": "81YzR+1qcRL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b3/b335044f.jpg",
+          "sha256": "4191f022bec693eced60c6e0a9021b9f8ffb11289d5336eed3e8c440637f5967",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "40a8e6444b4bed52b14a6c84.jpg",
+          "image_id": "B1quNp96x8S",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/7b/7bf390fa.jpg",
+          "sha256": "7933d36b2c1a3160fdf99f23c1a4aab0bbf031e093a88a5b89009a211d0f999e",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B8NW6GG",
+      "name": "Gương Stone & Beam · 8NW6GG",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Rustic Farmhouse Round Wood Iron Mirror with Faux Leather Strap - 22 Inch, Black Metal\nThương hiệu: Stone & Beam\nChất liệu: Hardwood\nMàu nguồn: Galvanized\nRộng: 21.75 inches\nDài: 14.25 inches\nCao: 1.75 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-guong",
+      "price_minor": 1000000,
+      "stock": 25,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B8NW6GG",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "58e189a58a7108623cd529ed.jpg",
+          "image_id": "71RnsaI7V4L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/23/23b0cd12.jpg",
+          "sha256": "27956cb0238f4eaaec69a9957d833edff825d1d52bfbd5c6fcaa6b201f85866c",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "b3268860860479cb517342f3.jpg",
+          "image_id": "911Bv5ZjHYL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/80/80b93fba.jpg",
+          "sha256": "20a1090e985f5d8f44603021062832ace06192ee63f55378e583055aea62d8d3",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07HSLQYF1",
+      "name": "Gương Rivet · SLQYF1",
+      "description": "Tên nguồn: Amazon Brand – Rivet Industrial Round Metal Wall Mirror Set - Set of 3, Black\nThương hiệu: Rivet\nChất liệu: metal\nMàu nguồn: Black\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-guong",
+      "price_minor": 900000,
+      "stock": 21,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07HSLQYF1",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "c00751afddcad2681c12a596.jpg",
+          "image_id": "81ughCYYUfL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5d/5df025b6.jpg",
+          "sha256": "ae8114ea772d8578d0b8be91aca475315ec69896eb8e896d4a7fe561da5dcb59",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "a93f3851d4c0b6c0db1419ee.jpg",
+          "image_id": "91ajXEd8UQL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/6c/6cccfbfb.jpg",
+          "sha256": "0db00252d09f0b52f13598f077e4edeac1256a025dbbb78cd442d012ec54dfdb",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07QC8CC1V",
+      "name": "Chậu cây Stone & Beam · C8CC1V",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Mid-Century Two-Toned Planter, 10.53\"H, Indigo Blue\nThương hiệu: Stone & Beam\nChất liệu: Stone\nMàu nguồn: Indigo\nRộng: 10.43 inches\nDài: 10.43 inches\nCao: 10.53 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-chau",
+      "price_minor": 470000,
+      "stock": 10,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07QC8CC1V",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "78e0a2c52572cddc802a99ce.jpg",
+          "image_id": "814wQJvdcjL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/24/24e5db48.jpg",
+          "sha256": "0e68b7344cc968a4f69632b103bf97cbd245906f3859b8137f6c8f32aee5e51f",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "9bd19e792df77834cd197c65.jpg",
+          "image_id": "81R1oVNPVSL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5b/5b26fe81.jpg",
+          "sha256": "162ad6c294d9d687f535876c84f1bede0a08ae6725a5a1038fa119428a84f1b4",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07QD5G1KC",
+      "name": "Chậu cây Rivet · D5G1KC",
+      "description": "Tên nguồn: Amazon Brand – Rivet Rustic Textured Stoneware Indoor Planter Pot, 7.9\"H, Dark Grey\nThương hiệu: Rivet\nChất liệu: Stoneware\nMàu nguồn: Dark Grey\nRộng: 8.66 inches\nDài: 8.66 inches\nCao: 7.87 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-chau",
+      "price_minor": 670000,
+      "stock": 14,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07QD5G1KC",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "50f5f379ba795d8b4af21f7d.jpg",
+          "image_id": "91kM61IDGPL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cb/cb78efcc.jpg",
+          "sha256": "c56ea8772b968af41a2e4dde7dcd7ca1498dc63c90a0bcb629d02ef27d050e6e",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "f6c6fe3c1d606be8af66053c.jpg",
+          "image_id": "91AklEY1W5L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/48/48e52b38.jpg",
+          "sha256": "4b6e914336f9b0ece40dc3d33356dd41b5981f84838f529720d646715bf221b6",
+          "width": 2158,
+          "height": 1963
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07QD6ZDDH",
+      "name": "Chậu cây Rivet · D6ZDDH",
+      "description": "Tên nguồn: Amazon Brand – Rivet Modern Lattice-Patterned Stoneware Planter, 6.3\"H, Gray and White\nThương hiệu: Rivet\nChất liệu: Stoneware\nRộng: 7.48 inches\nDài: 7.48 inches\nCao: 6.3 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-chau",
+      "price_minor": 420000,
+      "stock": 21,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07QD6ZDDH",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "7819159fdd766aa42c174044.jpg",
+          "image_id": "81GdPzZ4B7L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/27/271bdaf9.jpg",
+          "sha256": "afcede3c39ac685567f03e9d18c0d0248153e3ccbf2fba274aabf00f416d2cb1",
+          "width": 2287,
+          "height": 2287
+        },
+        {
+          "file": "aec80c62b0f3cb7cb654cb5c.jpg",
+          "image_id": "811zrtuwEFL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f3cf7401.jpg",
+          "sha256": "712ccd7bd9bd7a35cf0ac8fdd8a9c8b11054d51e4c70f99922bfe8e53d95684b",
+          "width": 1555,
+          "height": 1555
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07QGG6BJY",
+      "name": "Chậu cây Rivet · GG6BJY",
+      "description": "Tên nguồn: Amazon Brand – Rivet Mid-Century 2-Toned Stoneware Planter, 5.7\"H, Pink\nThương hiệu: Rivet\nChất liệu: Stoneware\nMàu nguồn: Pink\nRộng: 6.3 inches\nDài: 6.3 inches\nCao: 5.7 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-chau",
+      "price_minor": 320000,
+      "stock": 11,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07QGG6BJY",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "76067ace75a2413ee47d3866.jpg",
+          "image_id": "81vnK0Oxa1L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/94/943562ed.jpg",
+          "sha256": "9134f5769799b23b7e71885e0ae176c3d803cc1e6a867ea705644961a880196b",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "09eb3b05011ed65d5886599b.jpg",
+          "image_id": "71XkyDCTEPL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/ca/cacf830e.jpg",
+          "sha256": "7dba5ff190eaf82c014152e636384bce8a91a48644ea936d7aa605d7e77f3b6a",
+          "width": 1950,
+          "height": 2027
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07QGG6C67",
+      "name": "Chậu cây Stone & Beam · GG6C67",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Mid-Century Two-Toned Planter, 8.46\"H, Teal Green\nThương hiệu: Stone & Beam\nChất liệu: Stone\nMàu nguồn: Teal\nRộng: 7.87 inches\nDài: 7.87 inches\nCao: 8.46 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-chau",
+      "price_minor": 470000,
+      "stock": 28,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07QGG6C67",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "6da0833a71b8829465cc09ab.jpg",
+          "image_id": "81MQKkW-xJL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/5a/5ad459cf.jpg",
+          "sha256": "321058573ba604354e64496dd6eeb4ed7b8c447c06764188ce6d13e475437ebb",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "df56fe79301efd737f880ba6.jpg",
+          "image_id": "81fkSUu4HdL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/a8/a867f8fc.jpg",
+          "sha256": "d6536ccc96f0cf6818e1482789ec8a38a672e4deb5411c0b4bc32c1dacffc140",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B071J7Q9WM",
+      "name": "Ghế đôn Rivet · J7Q9WM",
+      "description": "Tên nguồn: Amazon Brand – Rivet Audrey Modern Ottoman, 39\"W, Grey Storm\nThương hiệu: Rivet\nChất liệu: Wood /synthetic\nMàu nguồn: Grey Storm\nRộng: 39.4 inches\nDài: 39.4 inches\nCao: 17.7 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-don",
+      "price_minor": 750000,
+      "stock": 14,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B071J7Q9WM",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "212a8814f85b392257fda0b0.jpg",
+          "image_id": "A1IID5eZUhL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/57/574cfa9f.jpg",
+          "sha256": "af6ab7391a1f312b0397ab20aeeea56882ca9978717f2962a19e87c064b45ef6",
+          "width": 2560,
+          "height": 1243
+        },
+        {
+          "file": "d50b48783d0af1ed033efbbc.jpg",
+          "image_id": "B1yzTnc5QtS",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/50/5097a544.jpg",
+          "sha256": "8d8b9115bd448ac857f2a2c41d71eeacc0bacab4707424223fd69a3e0fce5d1f",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B0728NWFGY",
+      "name": "Ghế đôn Rivet · 8NWFGY",
+      "description": "Tên nguồn: Amazon Brand – Rivet Madison Modern Round Lift-Top Storage Tray Ottoman Pouf, 19.7\"W, Caviar\nThương hiệu: Rivet\nChất liệu: Wood frame\nMàu nguồn: Caviar\nRộng: 19.7 inches\nDài: 19.7 inches\nCao: 16.5 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-don",
+      "price_minor": 750000,
+      "stock": 16,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B0728NWFGY",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "d38351bc87e15509e1c83eca.jpg",
+          "image_id": "B13nlR1frXS",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/bc/bcb9f0cc.jpg",
+          "sha256": "ff70cdf0602c8be260b909950988d78160f5d12857af59a6dee5eed413b26048",
+          "width": 2560,
+          "height": 2541
+        },
+        {
+          "file": "2c8a12ffacf3b3abd4eeb85c.jpg",
+          "image_id": "B1cW8g7CeSS",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/66/66347a54.jpg",
+          "sha256": "f84412aeedb7122e13f79b3aff23785b1d025987a6e1fec70645a80c9ec84820",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B073G8VWJ6",
+      "name": "Ghế đôn Stone & Beam · G8VWJ6",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Benton Square Ottoman, 35\"W, Damask Navy\nThương hiệu: Stone & Beam\nChất liệu: stone\nMàu nguồn: Navy\nRộng: 35 inches\nDài: 35 inches\nCao: 16 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-don",
+      "price_minor": 750000,
+      "stock": 30,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B073G8VWJ6",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "54fd77b6e38608b13ffaa095.jpg",
+          "image_id": "91GXhRh6QML",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/64/64460354.jpg",
+          "sha256": "714c4852d99ef686a3a9efd26388ee4e3ec64e74589d78f271c50cc71cc1ebf6",
+          "width": 2560,
+          "height": 1316
+        },
+        {
+          "file": "a688589966abac445ec6c033.jpg",
+          "image_id": "919-ED78PHL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/97/975a25ee.jpg",
+          "sha256": "92e5430652aa602cb02919a2d0f6f4372fe1d07a9fdafe9ccc118f4c2251ef8b",
+          "width": 2560,
+          "height": 1395
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B075X4YDJT",
+      "name": "Ghế đôn Rivet · X4YDJT",
+      "description": "Tên nguồn: Amazon Brand – Rivet Modern Upholstered Cube Ottoman Pouf, 20\"W, Gold Leaf\nThương hiệu: Rivet\nMàu nguồn: Gold Leaf\nRộng: 20 inches\nDài: 20 inches\nCao: 17 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-don",
+      "price_minor": 750000,
+      "stock": 30,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B075X4YDJT",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "38945e318363a85b1a89bfa7.jpg",
+          "image_id": "A1AV8kc3XSL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/1d/1d5af4ae.jpg",
+          "sha256": "8349ae44ddffad34f7dfeb031c28ecc6300e04bdcfab9e06436efea003e92e6c",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "4453a0f4a3573a5612ee41b6.jpg",
+          "image_id": "A16G6znCbtL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f3483dd6.jpg",
+          "sha256": "34eede476d4e910cc11a9cdf7f92eeda3982357635e9c99bd9e89126c4049893",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B075X61WKJ",
+      "name": "Ghế đôn Stone & Beam · X61WKJ",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Norah Leather and Wood Round Ottoman, 39.5\", Saddle Brown\nThương hiệu: Stone & Beam\nChất liệu: stone\nMàu nguồn: Chaps Saddle\nRộng: 39.5 inches\nDài: 39.5 inches\nCao: 17.25 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-don",
+      "price_minor": 950000,
+      "stock": 28,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B075X61WKJ",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "0f5cae0bd7babfaf9830190d.jpg",
+          "image_id": "91X+8Y0xhyL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/3e/3ee0840f.jpg",
+          "sha256": "ffb54cff9cad52fb8ee20e57dd5c4138818096b915e511abfccdfcb9c2088628",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "813d9b6f0f653a084976d453.jpg",
+          "image_id": "A1MCesN-faL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/35/35610ad2.jpg",
+          "sha256": "48a1c0304aa37af2ccd263170ba21bf2419bd7ba6cf1d4ac0c55c0c918d99bb9",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B0792PHPPH",
+      "name": "Ghế đôn Stone & Beam · 2PHPPH",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Janelle Button Tufted Round Leather Wheeled Ottoman, 37\"W\nThương hiệu: Stone & Beam\nChất liệu: stone\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-don",
+      "price_minor": 750000,
+      "stock": 28,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B0792PHPPH",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "edc4d15e0bc16d8bfbd859c2.jpg",
+          "image_id": "91FFA4oDOrL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/50/506c6743.jpg",
+          "sha256": "bc23084a3bd7ca8a91f76b6ded218fe2c1631f56dec59de28407c0e24e56473a",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "0808da420370a22837e1dd70.jpg",
+          "image_id": "91w65yOHBCL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f9/f9faeee4.jpg",
+          "sha256": "0a00b8734959a5d8b15206ff074a02659ba0fd90a30dad3c752cb1bfc743c9f8",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4MF6YH",
+      "name": "Ghế đôn Stone & Beam · 4MF6YH",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Andover Modern Rectangle Ottoman, 32\"W, Tan\nThương hiệu: Stone & Beam\nMàu nguồn: Tan\nRộng: 24 inches\nDài: 35 inches\nCao: 28 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-don",
+      "price_minor": 900000,
+      "stock": 17,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4MF6YH",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "32d338fff4799919fc1441b2.jpg",
+          "image_id": "914TrKIu0lL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/38/38db4e8a.jpg",
+          "sha256": "8446ae09d25f94abcd7467db6e7f45dfa2eec93f62c6cf4a270470e6c28493bd",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "a984b8794b4284fbf58996eb.jpg",
+          "image_id": "A1JOvS2iPqL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f3/f30ac6f7.jpg",
+          "sha256": "6343705b1946b9efc375d7408d09ca1b95353127237fb44432e1cde0edd7d1b2",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4MN1L2",
+      "name": "Ghế đôn Stone & Beam · 4MN1L2",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Andover Modern Rectangle Ottoman, 32\"W, Grey\nThương hiệu: Stone & Beam\nMàu nguồn: Grey\nRộng: 24 inches\nDài: 35 inches\nCao: 28 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-don",
+      "price_minor": 850000,
+      "stock": 18,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4MN1L2",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "7cbc36a46a9937e23e303f03.jpg",
+          "image_id": "91mB6fODoYL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/76/76dc3ab3.jpg",
+          "sha256": "9096b6105f7c7cdcaaa9d5be44324d338c8610b0d371b3cee5d6279bff7c7426",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "e9094b6d1420f126055d872f.jpg",
+          "image_id": "A1jEINsUpAL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/fd/fd8eaf51.jpg",
+          "sha256": "a5f6fffcc8b4086f761eef0edb0adc35e403f2accd82a0bafa0a81eaf30fff44",
+          "width": 2560,
+          "height": 2560
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07B4MN2W9",
+      "name": "Ghế đôn Stone & Beam · 4MN2W9",
+      "description": "Tên nguồn: Amazon Brand – Stone & Beam Andover Modern Rectangle Ottoman, 32\"W, Light Blue\nThương hiệu: Stone & Beam\nMàu nguồn: Light Blue\nRộng: 24 inches\nDài: 35 inches\nCao: 28 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-don",
+      "price_minor": 600000,
+      "stock": 9,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07B4MN2W9",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "70d801db264b7d8ebb349cb1.jpg",
+          "image_id": "91DgAzZ7aAL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/81/81a0b666.jpg",
+          "sha256": "06e693bcd2251e9e2853fb79b1031a9183892dd40a089fe715622937cf505a7e",
+          "width": 2560,
+          "height": 2560
+        },
+        {
+          "file": "43c421534c1d3b4aaecf07d0.jpg",
+          "image_id": "A1SUMgqX0OL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/29/2998c3e6.jpg",
+          "sha256": "84ac685d311583352c8890362d8ce049d61301d13aa4af31fc21a0204f510788",
+          "width": 2560,
+          "height": 2559
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07D4FS7GY",
+      "name": "Ghế đôn Red Hook · 4FS7GY",
+      "description": "Tên nguồn: Red Hook Leda Rectangular Upholstered Ottoman Bench - 27 x 14.5 x 18.5 Inches, Stone Grey\nThương hiệu: Red Hook\nChất liệu: Wood\nMàu nguồn: Grey\nRộng: 14.4 inches\nDài: 26.8 inches\nCao: 18.4 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-don",
+      "price_minor": 650000,
+      "stock": 16,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07D4FS7GY",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "5a1a025edde1cc649125ba12.jpg",
+          "image_id": "91A0KqYVW+L",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/2a/2a1a61ad.jpg",
+          "sha256": "3b575def1a92a4863e7c34ed4e854cbe752a2e9e9264eb015d5f61994961590f",
+          "width": 2560,
+          "height": 2108
+        },
+        {
+          "file": "0fa65f76144cf3c5f718aa53.jpg",
+          "image_id": "81wExef8vqL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/0e/0e4c95fc.jpg",
+          "sha256": "1175e3a1d71d12da1c3af51266abaded120a783819258566e8a37127b85359cf",
+          "width": 1216,
+          "height": 1390
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07DB8V5PB",
+      "name": "Ghế đôn Ravenna Home · B8V5PB",
+      "description": "Tên nguồn: Amazon Brand – Ravenna Home Barrow Nailhead Storage Ottoman Bench, 35.5\"W, Light Grey\nThương hiệu: Ravenna Home\nMàu nguồn: Light Grey\nRộng: 35.5 inches\nDài: 19.5 inches\nCao: 16.75 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-don",
+      "price_minor": 800000,
+      "stock": 17,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07DB8V5PB",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "c0c8f85b199e7828bb9ca693.jpg",
+          "image_id": "61qK74pu7zL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/f7/f75dc613.jpg",
+          "sha256": "4047bc70e11346607721b394e729851684d6d7d9dbf99cf2aff7482535216dd3",
+          "width": 1459,
+          "height": 944
+        },
+        {
+          "file": "38797151b7295c7cac3cb96b.jpg",
+          "image_id": "81qS9AD9qWL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/cf/cfd78aec.jpg",
+          "sha256": "987a109b9b4cb12d204831ed4eb4da2c87c7cb1fe4fc9861c037e76764f4eb32",
+          "width": 1415,
+          "height": 944
+        }
+      ]
+    },
+    {
+      "sku": "DEMO-ABO-B07DBFQ4CT",
+      "name": "Ghế đôn Ravenna Home · BFQ4CT",
+      "description": "Tên nguồn: Ravenna Home Larry Contemporary Tufted Round Ottoman, 33.46\"W, Beige\nThương hiệu: Ravenna Home\nMàu nguồn: Beige\nRộng: 33.46 inches\nDài: 33.46 inches\nCao: 18.89 inches\nDữ liệu minh họa đồ án; giá VND và tồn kho được tạo giả lập.\nẢnh và metadata: Amazon.com / Amazon Berkeley Objects (CC BY 4.0).",
+      "category": "demo-don",
+      "price_minor": 950000,
+      "stock": 16,
+      "price_origin": "synthetic-vnd",
+      "stock_origin": "synthetic",
+      "source_id": "B07DBFQ4CT",
+      "source_domain": "amazon.com",
+      "images": [
+        {
+          "file": "c37b0600b290828e532f43cc.jpg",
+          "image_id": "61aoZKBFjyL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/48/484f4b99.jpg",
+          "sha256": "e5000ad235cac4ab2e35a45d406443d5e631dcd6ef19dcb9c1bf7e4d7ff5d7b3",
+          "width": 1120,
+          "height": 944
+        },
+        {
+          "file": "6e909307e865024a8a40fc79.jpg",
+          "image_id": "41ccEMnxNjL",
+          "source_url": "https://amazon-berkeley-objects.s3.amazonaws.com/images/original/b7/b7a89661.jpg",
+          "sha256": "8cf92a97de2460b8b041a5efb5d8a2f1eafd2cabbbfe4fd71c2bb1c5ea9c4eb5",
+          "width": 500,
+          "height": 475
         }
       ]
     }

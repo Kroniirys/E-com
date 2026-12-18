@@ -12,7 +12,7 @@ import (
 	"gorm.io/gorm/logger"
 )
 
-const SchemaVersion = 5
+const SchemaVersion = 6
 const defaultStoreName = "Daisy"
 
 type StoreSettings struct {

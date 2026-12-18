@@ -52,7 +52,7 @@ func Open(raw, prefix string) (*Broker, error) {
 		}
 		patterns := []string{"order.#", "payment.completed"}
 		if purpose == "catalog" {
-			patterns = []string{"product.changed", "category.changed", "inventory.updated"}
+			patterns = []string{"product.viewed", "product.changed", "category.changed", "inventory.updated"}
 		}
 		for _, pattern := range patterns {
 			if e = ch.QueueBind(q, pattern, prefix+".events", false, nil); e != nil {

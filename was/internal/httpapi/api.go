@@ -293,9 +293,18 @@ func (a *API) Register(r *gin.Engine) {
 		err := a.Users.DeleteAddress(c.Request.Context(), principal(c).User.ID, c.Param("id"))
 		respond(c, 204, struct{}{}, err)
 	})
+	v.GET("/popular", func(c *gin.Context) {
+		ids := a.Catalog.Cache.Popular(c.Request.Context())
+		page := users.Page{Number: 1, Size: 4, Sort: "trending", Available: true, IDs: strings.Join(ids, ",")}
+		list, err := a.Catalog.Products(c.Request.Context(), page, false)
+		respond(c, 200, list.Items, err)
+	})
 	v.GET("/products", func(c *gin.Context) { a.products(c, false) })
 	v.GET("/products/:id", func(c *gin.Context) {
 		value, err := a.Catalog.Product(c.Request.Context(), c.Param("id"), false)
+		if err == nil && c.Query("view") == "true" {
+			a.Catalog.RecordView(c.Request.Context(), value.ID)
+		}
 		respond(c, 200, value, err)
 	})
 	v.GET("/categories", a.categories)
@@ -411,6 +420,28 @@ func (a *API) products(c *gin.Context, admin bool) {
 	if !ok {
 		return
 	}
+	for name, dest := range map[string]*int64{"min_price": &p.MinPrice, "max_price": &p.MaxPrice} {
+		if raw := c.Query(name); raw != "" {
+			n, e := strconv.ParseInt(raw, 10, 64)
+			if e != nil || n < 0 || n > catalog.MaxMoney {
+				fail(c, problem.Invalid("Invalid price"))
+				return
+			}
+			*dest = n
+		}
+	}
+	if raw := c.Query("rating"); raw != "" {
+		n, e := strconv.Atoi(raw)
+		if e != nil || n < 1 || n > 5 {
+			fail(c, problem.Invalid("Invalid rating"))
+			return
+		}
+		p.Rating = n
+	}
+	p.Available = c.Query("available") == "true"
+	p.Sale = c.Query("sale") == "true"
+	p.IDs = c.Query("ids")
+	p.Room = c.Query("room")
 	value, err := a.Catalog.Products(c.Request.Context(), p, admin)
 	respond(c, 200, value, err)
 }

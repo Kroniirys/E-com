@@ -14,12 +14,20 @@ type Range struct {
 	To       *time.Time `json:"to"`
 	Timezone string     `json:"timezone"`
 }
+type Seller struct {
+	Name  string `json:"name"`
+	Units int64  `json:"units"`
+}
 type Dashboard struct {
-	UserCount               int64  `json:"user_count"`
-	ProductCount            int64  `json:"product_count"`
-	OrderCount              int64  `json:"order_count"`
-	DeliveredPaidTotalMinor string `json:"delivered_paid_total_minor"`
-	Range                   Range  `json:"range"`
+	CartSessions            int64    `json:"cart_sessions"`
+	ConvertedCarts          int64    `json:"converted_carts"`
+	TopProducts             []Seller `json:"top_products"`
+	DeliveredPaidCount      int64    `json:"delivered_paid_count"`
+	UserCount               int64    `json:"user_count"`
+	ProductCount            int64    `json:"product_count"`
+	OrderCount              int64    `json:"order_count"`
+	DeliveredPaidTotalMinor string   `json:"delivered_paid_total_minor"`
+	Range                   Range    `json:"range"`
 }
 type Service struct{ DB *gorm.DB }
 
@@ -74,6 +82,19 @@ func (s *Service) Get(ctx context.Context, r Range) (Dashboard, error) {
 		}
 		if e := filtered(tx.Table("orders"), "", r).Count(&d.OrderCount).Error; e != nil {
 			return e
+		}
+		var sessions struct{ Started, Converted int64 }
+		if err := filtered(tx.Table("cart_sessions"), "", r).Select("count(*) AS started,count(order_id) AS converted").Scan(&sessions).Error; err != nil {
+			return err
+		}
+		d.CartSessions, d.ConvertedCarts = sessions.Started, sessions.Converted
+		paid := filtered(tx.Table("orders o").Joins("JOIN payments p ON p.order_id=o.id").Where("o.status='Delivered' AND p.status='Paid'"), "o.", r)
+		if err := paid.Session(&gorm.Session{}).Count(&d.DeliveredPaidCount).Error; err != nil {
+			return err
+		}
+		d.TopProducts = []Seller{}
+		if err := paid.Joins("JOIN order_items i ON i.order_id=o.id").Select("MAX(i.name) AS name, SUM(i.quantity) AS units").Group("i.product_id").Order("units DESC, i.product_id").Limit(5).Scan(&d.TopProducts).Error; err != nil {
+			return err
 		}
 		return filtered(tx.Table("orders o").Joins("JOIN payments p ON p.order_id=o.id").Where("o.status='Delivered' AND p.status='Paid'"), "o.", r).Select("COALESCE(SUM(o.total_minor),0)::text").Scan(&d.DeliveredPaidTotalMinor).Error
 	}, &sql.TxOptions{Isolation: sql.LevelRepeatableRead, ReadOnly: true})

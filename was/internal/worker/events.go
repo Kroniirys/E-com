@@ -27,7 +27,7 @@ type Event struct {
 	Payload          json.RawMessage `json:"payload"`
 }
 
-var kinds = map[string]string{"order.created": "order", "order.confirmed": "order", "order.cancelled": "order", "order.status_changed": "order", "payment.completed": "payment", "inventory.updated": "inventory", "product.changed": "product", "category.changed": "category"}
+var kinds = map[string]string{"product.viewed": "product", "order.created": "order", "order.confirmed": "order", "order.cancelled": "order", "order.status_changed": "order", "payment.completed": "payment", "inventory.updated": "inventory", "product.changed": "product", "category.changed": "category"}
 
 type Permanent struct{ Reason string }
 
@@ -50,6 +50,15 @@ type Processor struct {
 func (p *Processor) Process(ctx context.Context, purpose string, event Event) error {
 	if e := Validate(event); e != nil {
 		return e
+	}
+	if event.Type == "product.viewed" {
+		if purpose != "catalog" {
+			return &Permanent{"unexpected view consumer"}
+		}
+		if p.Cache == nil {
+			return errors.New("cache unavailable")
+		}
+		return p.Cache.StoreViews(ctx, event.AggregateID, event.OccurredAt, event.AggregateVersion)
 	}
 	if purpose == "catalog" {
 		if event.Type != "product.changed" && event.Type != "category.changed" && event.Type != "inventory.updated" {

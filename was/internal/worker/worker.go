@@ -108,7 +108,15 @@ func (w *Worker) Run(ctx context.Context) error {
 		wg.Add(1)
 		go func() {
 			defer wg.Done()
+			nextExpiry := time.Time{}
 			for session.Err() == nil {
+				if time.Now().After(nextExpiry) {
+					// Checkout also verifies expiry under lock even when the worker is offline.
+					if err := w.DB.WithContext(session).Exec("UPDATE coupons SET enabled=false,version=version+1,updated_at=now() WHERE enabled AND deleted_at IS NULL AND campaign<>'' AND expires_at<=now()").Error; err != nil && session.Err() == nil {
+						slog.Warn("campaign expiry sweep failed")
+					}
+					nextExpiry = time.Now().Add(time.Minute)
+				}
 				worked, e := RelayOnce(session, w.DB, b)
 				if e != nil {
 					errs <- e
