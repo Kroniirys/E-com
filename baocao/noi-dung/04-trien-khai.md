@@ -55,3 +55,35 @@ Hình được chụp từ Viewer hiện tại với dữ liệu minh họa. Vi�
 **Cách tính tỷ lệ chuyển đổi.** Hệ thống mở một phiên giỏ khi khách thêm hàng và đóng phiên khi khách tạo đơn hoặc bỏ hết hàng. Báo cáo chọn các phiên theo ngày bắt đầu. Tử số là số phiên đã gắn với đơn hàng, mẫu số là tổng số phiên bắt đầu trong kỳ. Ví dụ, 12 trong 40 phiên đã tạo đơn tương ứng 30%. Khi chưa có phiên nào, bảng tổng quan hiển thị dấu gạch ngang.
 
 **Giới hạn khi so sánh.** Một giỏ mở cuối tháng có thể tạo đơn vào tháng sau. Khi đó, tỷ lệ của tháng mở giỏ sẽ tăng nếu truy vấn lại. Đơn bị hủy sau khi tạo vẫn được tính là một lần chuyển đổi. Để đánh giá doanh thu, quản trị viên cần xem riêng các đơn đã giao và đã thanh toán.
+
+---
+
+## 4.7. Minh họa thao tác tìm và xem sản phẩm
+
+### 4.7.1. Từ danh mục đến danh sách kết quả
+
+@figure data/catalog/evidence/catalog-desktop.png Hình 4.6. Bộ lọc và thẻ sản phẩm trên màn hình máy tính
+
+Từ trang cửa hàng, khách có thể bắt đầu bằng phòng sử dụng hoặc nhóm sản phẩm. Dãy hình thu nhỏ giúp nhận ra loại đồ nội thất trước khi đọc tên. Hàng bộ lọc bên dưới cho phép thu hẹp kết quả theo nhu cầu cụ thể.
+
+Khi trình diễn, chọn một nhóm có nhiều sản phẩm, đặt giới hạn giá rồi đổi thứ tự sắp xếp. So sánh giá trên các thẻ với khoảng đã chọn. Mở một thẻ và quay lại để kiểm tra các điều kiện còn được giữ như mô tả ở mục 2.9.1.
+
+> Minh chứng [28] • Lần kiểm tra giao diện ghi nhận 12 thẻ trên máy tính và không phát hiện tràn ngang ở kích thước di động đã thử. Con số 12 là số thẻ quan sát được trên trang, trong khi bộ dữ liệu có 154 sản phẩm.
+
+---
+
+### 4.7.2. Xem nhiều góc chụp trước khi thêm vào giỏ
+
+@figure data/catalog/evidence/product-gallery.png Hình 4.7. Ảnh thứ hai của sản phẩm và vùng thông tin mua hàng
+
+Hình 4.7 ghi lại trạng thái sau khi chọn ảnh thu nhỏ thứ hai. Khung ảnh lớn bên trái cho phép xem phần đệm và khung ghế. Tên, giá và khu vực mua hàng nằm bên phải để khách tiếp tục so sánh trong lúc chuyển ảnh.
+
+**Điều kiện kiểm tra**
+
+Chọn sản phẩm có ít nhất hai ảnh. Ghi lại tên và giá, chọn ảnh thứ hai rồi quay về ảnh đầu. Ảnh chính phải thay đổi theo lựa chọn trong khi sản phẩm đang xem vẫn giữ nguyên. Với sản phẩm chỉ có một ảnh, thao tác chuyển sang ảnh thứ hai không áp dụng.
+
+**Liên hệ với thiết kế dữ liệu**
+
+Mỗi ảnh thuộc một sản phẩm qua product_images.product_id. Thứ tự hiển thị được quản lý bằng sort_order. Khi khách đổi góc xem, mã sản phẩm dùng cho giỏ hàng không đổi. Thêm lại cùng sản phẩm vì thế vẫn phải tuân theo ràng buộc duy nhất của cặp giỏ và sản phẩm.
+
+> Minh chứng [28] • Tệp browser-results.json ghi nhận thao tác mở ảnh thứ hai thành công và 301 ảnh đã được đối chiếu mã kiểm tra. Việc đối chiếu tệp và việc kiểm tra tương tác trên trình duyệt trả lời hai câu hỏi khác nhau.

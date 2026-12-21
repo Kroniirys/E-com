@@ -143,3 +143,61 @@ Trạng thái monitor được lấy từ các kiểm tra kết nối và chỉ 
 **Kiểm duyệt.** Khi đổi trạng thái hiển thị, quản trị viên nhập lý do dài từ 1 đến 500 ký tự. Hệ thống lưu người thực hiện và thời điểm thao tác. Danh sách công khai và phép tính điểm trung bình cùng sử dụng điều kiện hiển thị.
 
 **Ví dụ kiểm chứng.** Một sản phẩm có hai đánh giá công khai, lần lượt 5 sao và 3 sao. Điểm trung bình là 4. Khi quản trị viên ẩn bài 3 sao, trang sản phẩm còn một bài với điểm trung bình 5. Khi khôi phục bài đó, điểm trung bình trở lại 4.
+
+---
+
+## 3.12. Biểu đồ tuần tự các nghiệp vụ chính
+
+### 3.12.1. Tra cứu danh mục và nạp bộ nhớ đệm
+
+Các biểu đồ sau đọc từ trên xuống. Mũi tên liền biểu diễn yêu cầu, mũi tên đứt biểu diễn phản hồi. Hình 3.12 mô tả lần đầu khách mở danh sách khi khóa tương ứng chưa có trong Redis.
+
+@figure tuan-tu-12.png Hình 3.12. Truy vấn danh mục khi chưa có dữ liệu trong Redis
+
+**Điểm cần phân biệt**
+
+Nếu bước 5 đã trả về dữ liệu hợp lệ, WAS bỏ qua bước 6 và 7. Nếu lỗi xảy ra lúc lưu bộ đệm, WAS vẫn có thể trả kết quả đã lấy từ PostgreSQL. Vì vậy chỉ nhìn thời gian mở trang chưa đủ để xác định Redis có phục vụ yêu cầu hay không.
+
+> Cách kiểm chứng • Lặp lại cùng bộ lọc khi phiên bản chưa đổi, so sánh số lần tìm thấy và số lần thiếu dữ liệu trong bộ đệm. Truy vấn quản trị nằm ngoài luồng này.
+
+---
+
+### 3.12.2. Đặt hàng và khôi phục khi mất phản hồi
+
+Tình huống minh họa giả định máy chủ đã hoàn tất giao dịch nhưng phản hồi đầu tiên bị mất. Bước 7 lặp lại yêu cầu ban đầu. Bước 8 gộp thao tác tra cứu kết quả đã lưu trong idempotency_records.
+
+@figure tuan-tu-13.png Hình 3.13. Ghi đơn và trả lại kết quả cho cùng khóa yêu cầu
+
+**Điểm cần phân biệt**
+
+Khi cùng người dùng và nghiệp vụ sử dụng lại khóa K, máy chủ còn so sánh dấu vết nội dung. Nội dung khác dẫn đến xung đột. Nếu người dùng đổi địa chỉ sau khi mất phản hồi, cần xác định đơn cũ đã tồn tại chưa trước khi tạo yêu cầu khác.
+
+> Đối chiếu • Kiểm tra mã đơn, số dòng biến động kho và số lần sử dụng ưu đãi. Hai phản hồi cùng mã đơn chỉ là một phần bằng chứng. Nhật ký kho mới cho biết hàng có bị trừ hai lần hay không.
+
+---
+
+### 3.12.3. Xác nhận thanh toán mô phỏng
+
+Khách chọn phương thức Mock. Lần thử chỉ được tạo khi thanh toán đang chờ và chưa có lần thử đang chờ hoặc đã thành công. Bước 7 và 8 nằm trong cùng giao dịch do dịch vụ đơn hàng điều phối.
+
+@figure tuan-tu-14.png Hình 3.14. Lần thử thanh toán mô phỏng thành công
+
+**Điểm cần phân biệt**
+
+Mã đơn, mã thanh toán và mã lần thử nhận diện ba đối tượng khác nhau. Một lần thử thất bại không đồng nghĩa đơn đã bị hủy. Khi thử lại, cần kiểm tra điều kiện trên thanh toán hiện tại. Mô hình này chưa chứng minh khả năng đối soát với cổng thanh toán bên ngoài.
+
+> Đối chiếu • Sau khi thành công, kiểm tra trạng thái Paid của thanh toán, Confirmed của đơn và thời điểm đổi trạng thái trong order_status_history. Xem thêm Hình 4.2.
+
+---
+
+### 3.12.4. Phát hành sự kiện và xử lý bản tin trùng
+
+Bộ phát và bộ nhận là hai vai trò của worker. Biểu đồ minh họa một thứ tự thực thi hợp lệ. RabbitMQ có thể chuyển bản tin cho bộ nhận trước khi bộ phát hoàn tất cập nhật ở bước 4.
+
+@figure tuan-tu-15.png Hình 3.15. Từ hàng chờ sự kiện đến thông báo cá nhân
+
+**Điểm cần phân biệt**
+
+Nếu bộ nhận dừng sau khi đã ghi dữ liệu nhưng trước bước 8, broker có thể giao lại cùng bản tin. Khóa ghép trong processed_events phân biệt lần xử lý theo từng bộ nhận. Một bộ nhận khác vẫn có thể thực hiện phần việc riêng cho cùng sự kiện.
+
+> Ca thử liên quan • TestPhase05CommitBeforeAckRedelivery kiểm tra cửa sổ lỗi giữa lúc lưu kết quả và lúc xác nhận. Đối chiếu event_id trong notifications thay vì chỉ đếm tổng số thông báo của cả đơn.

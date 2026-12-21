@@ -54,6 +54,12 @@ TypeScript bổ sung hệ kiểu tĩnh cho JavaScript và hỗ trợ phát hiệ
 
 Khi trường dữ liệu hoặc kiểu trạng thái thay đổi, quá trình kiểm tra kiểu có thể chỉ ra các vị trí giao diện cần cập nhật. API vẫn kiểm tra dữ liệu do trình duyệt gửi vì kiểu tĩnh của Viewer chỉ áp dụng trong quá trình phát triển.
 
+**Ví dụ về thay đổi hợp đồng dữ liệu**
+
+Giả sử máy chủ bổ sung một cách sắp xếp mới. Người phát triển cần cập nhật mô tả trong OpenAPI, tạo lại kiểu TypeScript rồi kiểm tra nơi giao diện đọc và ghi tham số sort. Nếu chỉ thêm lựa chọn vào danh sách thả xuống, hàm đọc URL có thể loại giá trị mới và âm thầm đưa khách về thứ tự mặc định khi tải lại.
+
+Daisy dùng openapi-typescript để tạo api.generated.ts từ hợp đồng của WAS. Kiểu sinh tự động giúp kiểm tra mã gọi API. Việc một lựa chọn có được giữ lại khi chuyển trang hay không vẫn cần một ca kiểm thử tương tác.
+
 ### 2.3.3. Vite và Tailwind CSS
 
 Vite cung cấp máy chủ phát triển, cơ chế cập nhật mô-đun trong lúc sửa và quy trình tạo gói tài nguyên để triển khai [15]. Daisy dùng Vite để chạy Viewer và chuyển hướng yêu cầu API khi phát triển. Bản build sau đó được Nginx phục vụ trong Docker.
@@ -61,6 +67,14 @@ Vite cung cấp máy chủ phát triển, cơ chế cập nhật mô-đun trong 
 Tailwind CSS cung cấp các lớp tiện ích để mô tả bố cục, khoảng cách, chữ và cách hiển thị theo kích thước màn hình [16]. Daisy dùng các lớp này cho biểu mẫu và bố cục thông thường, kết hợp CSS dùng chung cho logo và bảng màu vàng, kem, nâu. Cách tổ chức giúp duy trì cùng nhận diện trên cửa hàng, quản trị và monitor trong khi từng màn hình vẫn có bố cục phù hợp với công việc.
 
 @figure frontend-stack.png Hình 2.3. Vai trò của React, TypeScript, Vite và Tailwind CSS trong Viewer
+**Từ mã nguồn đến trang được phục vụ**
+
+Trong viewer/package.json, bước chuẩn bị tạo lại kiểu API và tập hợp tài liệu, dữ liệu danh mục. Sau đó trình biên dịch TypeScript kiểm tra dự án trước khi Vite đóng gói tài nguyên vào thư mục dist. Tách hai bước giúp phân biệt lỗi kiểu dữ liệu với lỗi đóng gói ảnh hoặc mô-đun.
+
+Dockerfile của Viewer dùng Node.js để dựng giao diện. Ở giai đoạn tiếp theo, Nginx nhận thư mục dist và cấu hình phục vụ web. Khi một ảnh có ở máy phát triển nhưng bị thiếu trong môi trường Docker, cần kiểm tra ảnh đầu vào, bước chuẩn bị danh mục và đường dẫn tệp trong bản đóng gói.
+
+> Kiểm tra giao diện • Dùng cùng một sản phẩm trên máy tính và điện thoại. Quan sát tên dài, mức giá và nút thêm vào giỏ. Một trang không tràn ngang vẫn có thể có nút bị che hoặc tên bị cắt quá sớm.
+
 ---
 ## 2.4. PostgreSQL và tính nhất quán giao dịch
 
@@ -111,6 +125,18 @@ Giải pháp transactional outbox ghi sự kiện cần chuyển tiếp cùng gi
 JWT là định dạng biểu diễn các thông tin xác nhận giữa các bên, có thể được ký để kiểm tra tính toàn vẹn [20]. Sau khi xác thực, Daisy cấp JWT truy cập có thời hạn. API kiểm tra token và trạng thái phiên trước khi cung cấp tài nguyên riêng. Người dùng tiếp tục phiên bằng cơ chế làm mới qua cookie. Viewer giữ token truy cập trong bộ nhớ [2], [4].
 
 Việc phân tách thông tin truy cập ngắn hạn và phiên làm mới giúp giới hạn thời gian sử dụng của token truy cập, đồng thời duy trì trải nghiệm mua sắm khi người dùng chuyển trang. Cơ sở dữ liệu lưu trạng thái phiên để áp dụng thu hồi khi người dùng đăng xuất hoặc khi phiên không còn hợp lệ.
+
+**Vòng đời của phiên trong Daisy**
+
+Khi cần làm mới phiên, Viewer gọi POST /api/v1/auth/refresh. Sau khi có mã truy cập mới, Viewer dùng mã này để gọi GET /api/v1/auth/me và lấy thông tin người dùng hiện hành. Nếu nhiều thành phần cùng yêu cầu làm mới, chúng dùng chung tác vụ đang chạy trong bộ quản lý phiên.
+
+Máy chủ lưu quan hệ giữa mã làm mới và phiên đăng nhập. Khi cấp mã kế tiếp, dịch vụ ghi thời điểm sử dụng mã cũ và liên kết tới mã thay thế. Khi xác thực yêu cầu, máy chủ kiểm tra tài khoản, phiên bản phiên, thời hạn và tình trạng thu hồi trong cơ sở dữ liệu.
+
+**Tình huống đăng xuất trong lúc chờ phản hồi**
+
+Giả sử khách chọn đăng xuất ngay khi yêu cầu làm mới đang trên đường về. Nếu giao diện chấp nhận vô điều kiện phản hồi cũ, tên tài khoản có thể xuất hiện trở lại. Trong session-runtime.ts, Viewer ghi nhận phiên bản trạng thái trước khi gửi và so sánh lại trước khi cập nhật người dùng. Kết quả đến muộn bị bỏ qua khi trạng thái đã chuyển sang phiên khác.
+
+> Phân loại lỗi • Khi thao tác làm mới trả về HTTP 401, Viewer xóa trạng thái đăng nhập của phiên tương ứng. Lỗi đường truyền được chuyển cho lớp gọi xử lý vì chưa có đủ thông tin để kết luận phiên đã bị thu hồi.
 
 ### 2.6.2. Vai trò và kiểm tra chủ sở hữu
 
@@ -169,3 +195,113 @@ Bộ giả lập của Daisy thực hiện các thao tác nghiệp vụ qua API 
 | Prometheus và monitor | Lưu lượng, lỗi, độ trễ và tác vụ nền thay đổi thế nào? |
 | pprof | Tài nguyên được sử dụng ở phần thực thi nào khi tái hiện vấn đề? |
 | Smoke và continuous | Kịch bản nghiệp vụ có đúng mong đợi và tạo hoạt động gì trên hệ thống thử? |
+
+---
+
+## 2.9. Vận dụng công nghệ trong Daisy
+
+### 2.9.1. Từ bộ lọc trên giao diện đến truy vấn sản phẩm
+
+Một khách hàng tìm ghế phòng khách, chỉ muốn xem hàng còn trong kho và sắp xếp theo giá tăng dần. Khi mở một sản phẩm rồi quay lại, khách cần thấy đúng danh sách vừa xem. Bài toán này liên quan đến cả cách trình duyệt giữ trạng thái và cách máy chủ hiểu yêu cầu.
+
+**React và trạng thái của màn hình**
+
+Trong React, giao diện được dựng từ dữ liệu hiện tại. Nếu điều kiện tìm kiếm chỉ nằm trong bộ nhớ của thành phần, việc tải lại trang có thể làm mất lựa chọn. Daisy biểu diễn các tiêu chí tra cứu trên URL. Người nhận liên kết có thể mở lại cùng điều kiện, dù số lượng hàng tại thời điểm xem có thể đã thay đổi [13].
+
+**TypeScript và dữ liệu đến từ bên ngoài**
+
+Kiểu CatalogFilters quy định từ khóa, danh mục, cách sắp xếp và số trang. Các tiêu chí về phòng, giá, điểm đánh giá và tồn kho là tùy chọn. Kiểu dữ liệu giúp phát hiện lỗi khi viết chương trình. Khi chạy, người dùng vẫn có thể tự sửa URL nên hàm đọc bộ lọc phải kiểm tra từng giá trị [14].
+
+Ví dụ, với page=0, rating=7 và sort=price_asc, Daisy đưa số trang về 1, bỏ mức điểm ngoài khoảng 1–5 và giữ thứ tự giá tăng dần. Từ khóa được bỏ khoảng trắng ở hai đầu và giới hạn ở 200 ký tự. Cách xử lý từng trường giữ lại các lựa chọn hợp lệ của khách.
+
+**Từ tham số đến kết quả**
+
+Máy chủ ánh xạ tiêu chí sắp xếp sang biểu thức truy vấn đã định sẵn. Với giá tăng dần, các sản phẩm bằng giá được xếp tiếp theo mã định danh. Thứ tự phụ giúp hai lần đọc trên cùng tập dữ liệu có ranh giới trang nhất quán. Khi giá hoặc tồn kho đổi giữa hai lần đọc, thành phần của trang vẫn có thể thay đổi.
+
+> Thực hành • Sao chép liên kết sau khi lọc, mở ở thẻ mới và so sánh các tiêu chí. Sau đó sửa số trang thành 0. Đối chiếu cách khôi phục bộ lọc trong viewer/src/catalog-filters.ts và các ca thử tương ứng.
+
+---
+
+### 2.9.2. Go, Gin và hợp đồng giữa giao diện với máy chủ
+
+Một lần bấm nút đặt hàng có thể tạo ra nhiều yêu cầu HTTP nếu đường truyền chập chờn. Để phân biệt lần gửi lại với một lần mua mới, trình duyệt và máy chủ phải thống nhất cách nhận diện thao tác, dữ liệu đầu vào và cách phản hồi khi có xung đột.
+
+**Phân chia trách nhiệm**
+
+Gin tiếp nhận yêu cầu HTTP và định tuyến đến hàm xử lý. Sau bước kiểm tra quyền và đọc dữ liệu, hàm xử lý chuyển thông tin cần thiết cho dịch vụ Go. Dịch vụ đặt hàng phối hợp giỏ, kho, ưu đãi và thanh toán. Việc tách lớp cho phép kiểm tra quy tắc đặt hàng ở mức dịch vụ và kiểm tra đường dẫn, phương thức, mã trả về ở mức HTTP [10], [11].
+
+**Hợp đồng OpenAPI**
+
+Tài liệu OpenAPI mô tả đầu vào và phản hồi theo từng thao tác. Daisy lưu hợp đồng ở was/api/openapi.yaml và sử dụng kiểu dữ liệu phía giao diện trong api.generated.ts. Việc đối chiếu các tuyến đã đăng ký với hợp đồng giúp phát hiện chênh lệch khi một bên thay đổi đường dẫn [9].
+
+Khi xác nhận đơn, khách gửi địa chỉ, phiên bản giỏ, phương thức thanh toán và mã băm báo giá. Phiên bản trả lời câu hỏi giỏ đã thay đổi chưa. Mã băm cho biết báo giá khách vừa chấp nhận có còn phù hợp với dữ liệu máy chủ tính lại hay không.
+
+**Giữ nguyên ý định khi mất phản hồi**
+
+Trong intent.ts, giao diện ghi khóa thao tác cùng phương thức, đường dẫn và nội dung vào sessionStorage theo người dùng và nghiệp vụ. Nếu phản hồi bị mất, lần thử lại cùng nội dung có thể dùng khóa cũ. Khi nội dung khác với thao tác còn treo, giao diện phát hiện xung đột trước khi gửi.
+
+> Giới hạn • Đóng thẻ có thể làm mất trạng thái cục bộ. Khi chưa rõ đơn đã tạo hay chưa, cần kiểm tra lịch sử đơn. Cơ chế lưu khóa phía máy chủ chỉ nhận biết lần thử lại khi bên gửi còn dùng đúng khóa.
+
+---
+
+### 2.9.3. GORM và PostgreSQL trong giao dịch đồng thời
+
+Giả sử kho chỉ còn một chiếc ghế. Hai khách cùng nhìn thấy số lượng 1 rồi cùng xác nhận mua. Mỗi màn hình đều có thể hiển thị thông tin đúng tại lúc xem. Yêu cầu đặt ra cho cơ sở dữ liệu là chỉ cho phép một giao dịch lấy chiếc ghế cuối cùng.
+
+**Phạm vi giao dịch**
+
+GORM cung cấp đối tượng giao dịch để các hàm nghiệp vụ cùng dùng một phiên làm việc với PostgreSQL [12], [17]. Trong Daisy, thao tác ghi đơn, ghi chi tiết, thay đổi kho, dùng mã và tạo thanh toán phải cùng thành công. Nếu việc tạo thanh toán thất bại, các bước ghi trước đó trong giao dịch cũng bị hoàn tác.
+
+**Khóa hàng và thứ tự truy cập**
+
+Dịch vụ đặt hàng lấy khóa cập nhật trên các bản ghi sản phẩm theo thứ tự mã định danh rồi tải lại giỏ. Khi hai giỏ cùng chứa A và B theo thứ tự ngược nhau, quy ước lấy khóa theo mã làm giảm nguy cơ mỗi giao dịch giữ một sản phẩm rồi chờ sản phẩm còn lại. Thời gian giữ khóa vẫn tăng khi một giỏ có nhiều dòng.
+
+Với chiếc ghế cuối cùng, giao dịch đến sau phải kiểm tra lại dữ liệu sau khi được cấp khóa. Nếu giao dịch trước đã trừ kho, bên đến sau không còn đủ hàng. Nếu giao dịch trước bị hoàn tác, lượt sau vẫn có thể tiếp tục khi các điều kiện khác hợp lệ.
+
+**Ba lớp kiểm tra kết quả**
+
+Cột số lượng cho biết trạng thái hiện tại. Nhật ký biến động giải thích vì sao số lượng thay đổi. Khóa duy nhất theo người thao tác, nghiệp vụ và khóa yêu cầu giúp phân biệt gửi lại với mua mới. Hai khách khác nhau có hai khóa độc lập, nên vẫn cần kiểm tra tồn kho dù đã có cơ chế chống gửi lặp.
+
+> Kịch bản kiểm chứng đề xuất • Dùng hai tài khoản mua cùng một sản phẩm còn một chiếc. Đối chiếu số đơn thành công, số lượng cuối và tổng biến động kho. Kết quả mong đợi là một đơn, tồn bằng 0 và biến động ròng bằng −1.
+
+---
+
+### 2.9.4. Redis và chiến lược đọc danh mục theo phiên bản
+
+Danh sách sản phẩm được nhiều khách truy cập nhưng có thể tốn chi phí tính toán do phải kết hợp giá, tồn kho, đánh giá và phân trang. Daisy lưu kết quả đọc công khai trong Redis theo mô hình cache-aside. Ứng dụng chủ động tìm dữ liệu trong bộ nhớ đệm và tự nạp lại khi cần [18].
+
+**Tạo khóa cho một lần đọc**
+
+Khi bật bộ nhớ đệm, dịch vụ đọc phiên bản hiện tại trong catalog_generation. Khóa Redis kết hợp phiên bản với dấu vết của truy vấn. Hai yêu cầu khác nhau về danh mục hoặc số trang có thể cùng dùng một phiên bản nhưng phải có khóa khác nhau. Danh sách sản phẩm được lưu 30 giây, chi tiết sản phẩm 60 giây. Truy vấn quản trị đi thẳng đến dữ liệu gốc.
+
+**Vì sao cần cả phiên bản và thời hạn?**
+
+Giả sử một trang chi tiết được lưu ở phiên bản 12. Khi một đánh giá mới được ghi và giao dịch hoàn tất, cơ chế kích hoạt trong PostgreSQL tăng phiên bản. Một lượt đọc mới thấy phiên bản 13 sẽ tìm theo khóa mới dù khóa cũ còn hạn. Thời hạn giúp dọn các kết quả cũ và giới hạn thời gian lưu khi dữ liệu phụ thuộc thay đổi mà phiên bản chưa tăng.
+
+Daisy đọc phiên bản và nạp dữ liệu khi thiếu bộ đệm trong cùng giao dịch chỉ đọc ở mức Repeatable Read. Hai phép đọc cùng nhìn thấy một ảnh chụp dữ liệu. Vì vẫn cần đọc phiên bản, ngay cả một lần tìm thấy dữ liệu trong Redis cũng cần kết nối PostgreSQL.
+
+**Khi Redis phản hồi chậm**
+
+Mỗi thao tác đọc hoặc ghi Redis ở luồng này có giới hạn 100 mili giây. Khi phải tải lại từ cơ sở dữ liệu, mỗi đối tượng bộ đệm cho phép tối đa 16 lượt nạp đồng thời. Khi hết chỗ, dịch vụ có thể phản hồi HTTP 503 để hạn chế tải dồn lên cơ sở dữ liệu.
+
+> Đối chiếu • Xem hàm Read trong was/internal/platform/cache/cache.go và hai hàm Product, Products của mô-đun catalog. Thời hạn bộ đệm không phải cam kết giữ giá. Daisy tính lại báo giá lúc đặt hàng.
+
+---
+
+### 2.9.5. RabbitMQ và Prometheus trong vận hành
+
+Khách đã thấy mã đơn nhưng chưa nhận được thông báo. Để xác định nơi xảy ra chậm trễ, cần tách thời điểm ghi đơn, thời điểm chuyển sự kiện và thời điểm ghi thông báo. Mỗi mốc có một dấu vết riêng để kiểm tra.
+
+**Bàn giao sự kiện qua RabbitMQ**
+
+Daisy ghi một bản ghi outbox cùng giao dịch tạo đơn. Worker chọn sự kiện đủ điều kiện, bỏ qua dòng đang bị khóa và nhận quyền xử lý trong 10 giây. Mã nhận việc giúp ngăn một worker cũ đánh dấu hoàn tất sau khi quyền xử lý đã chuyển cho lượt khác.
+
+Nếu phát hành thất bại, worker đặt lại thời điểm thử theo số lượt đã thực hiện, với khoảng chờ tối đa 30 giây. Nếu sự kiện đã được gửi nhưng tiến trình dừng trước khi đánh dấu, bản tin có thể xuất hiện lần nữa. Bên nhận dùng cặp tên bộ xử lý và mã sự kiện để nhận biết công việc đã làm [19].
+
+**Đọc chỉ số Prometheus**
+
+Monitor của Daisy tính tốc độ yêu cầu và tỷ lệ phản hồi lỗi 5xx trên cửa sổ 5 phút. Truy vấn loại chính đường dẫn monitor để việc tải lại màn hình ít làm sai lệch số liệu. Độ trễ trung bình được tính từ tổng thời gian và số lần xử lý. Phân vị p95 ước lượng từ các nhóm thời gian của biểu đồ tần suất [24].
+
+Giả sử có 100 lần đọc bộ đệm, gồm 80 lần tìm thấy, 15 lần thiếu và 5 lần phải dùng nguồn thay thế do lỗi. Tỷ lệ tìm thấy là 80%. Hai nhóm còn lại cùng gây tải bổ sung cho cơ sở dữ liệu, nhưng cách xử lý khác nhau. Cần kiểm tra điều kiện truy vấn ở nhóm đầu và kết nối Redis ở nhóm sau.
+
+> Chẩn đoán • Khi số sự kiện chờ và tuổi của sự kiện cũ nhất cùng tăng, kiểm tra worker và broker. Khi hàng chờ đã hết nhưng khách chưa thấy thông báo, kiểm tra tiếp bước tiêu thụ và chủ sở hữu thông báo. Các con số trong ví dụ là giả định.
