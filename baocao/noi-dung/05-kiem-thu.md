@@ -59,9 +59,17 @@ Các phép thử dùng giá và tồn kho mô phỏng. Kết quả xác nhận h
 Kết quả cho thấy cần đo riêng thời gian khách nhận phản hồi và thời gian xử lý hết sự kiện. Trong đợt đo ngày 30/11, kịch bản đặt hàng có p95 là 50,79 ms, nghĩa là khoảng 95% thời gian phản hồi đo được nằm dưới hoặc bằng mức này. Trong cùng đợt thử tải, hàng đợi có lúc đạt 14.553 sự kiện. Một đơn có thể đã được ghi thành công trong khi thông báo vẫn đang chờ chuyển [8].
 
 Mỗi lượt đo kéo dài 20 giây trên máy dùng chung. Lần đo đó diễn ra trước khi bổ sung ghi nhận lượt xem, nên chưa cho biết chi phí của luồng mới. Để đánh giá tác động, cần chạy lại cùng cấu hình với hai nhóm yêu cầu mở chi tiết sản phẩm, lần lượt tắt và bật ghi lượt xem. Các chỉ số cần so sánh gồm p95, tỷ lệ lỗi, số sự kiện tồn đọng và thời gian xử lý hết hàng đợi.
-
+---
 # KẾT LUẬN
 
-Daisy đã kết nối quá trình chọn hàng, xác nhận giá, đặt đơn và theo dõi sau mua. Kết quả kiểm thử cho thấy hệ thống nhận diện được yêu cầu gửi lại và giữ đúng số đơn, số lần trừ kho cũng như số giỏ chuyển đổi. Cơ chế ghi sự kiện cùng giao dịch cho phép tiếp tục chuyển thông báo khi kết nối được khôi phục [4], [28].
+Đồ án đã xây dựng Daisy cho một cửa hàng nội thất và thiết bị gia dụng, từ lúc khách tìm sản phẩm đến khi nhận hàng và gửi đánh giá. Qua quá trình triển khai, vấn đề quan trọng nhất là giữ cho thông tin khách nhìn thấy, số lượng trong kho và trạng thái đơn hàng nhất quán với nhau, kể cả khi giá thay đổi hoặc kết nối bị gián đoạn.
 
-Ưu tiên tiếp theo là đo độ trễ từ lúc tạo đơn đến lúc khách nhận thông báo trong các đợt tải kéo dài. Với danh mục, cần bổ sung tìm kiếm tiếng Việt không dấu và đánh giá chất lượng gợi ý bằng dữ liệu sử dụng thực tế. Trước khi tích hợp thanh toán thật, cần thiết kế thêm quy trình đối soát và hoàn tiền.
+Ở phía khách hàng, Daisy hỗ trợ tìm kiếm theo nhóm sản phẩm, lọc theo giá và tình trạng còn hàng, xem nhiều góc chụp và kiểm tra ưu đãi trước khi đặt. Hai mục Xu hướng và Bán chạy giúp khách phân biệt sản phẩm được quan tâm nhiều với sản phẩm thực sự được mua, giao và thanh toán. Ở phía quản trị, lịch sử đơn và nhật ký biến động kho cho phép người vận hành truy lại nguyên nhân thay đổi số lượng của từng mặt hàng.
+
+Kết quả kỹ thuật nổi bật của đồ án là cách xử lý khi khách đã xác nhận mua nhưng chưa nhận được phản hồi. Daisy kiểm tra lại phiên bản giỏ và báo giá trước khi tạo đơn. Nếu giao dịch đã hoàn tất, lần gửi lại cùng nội dung và khóa yêu cầu sẽ trả về đơn đã tạo. Trong các ca kiểm thử, hệ thống chỉ trừ kho một lần và chỉ ghi nhận một lượt chuyển đổi cho phiên giỏ đó [4], [28].
+
+Việc tách xử lý thông báo khỏi giao dịch đặt hàng giúp Daisy tiếp tục chuyển các sự kiện đã lưu sau khi kết nối được khôi phục. Tuy vậy, một đơn được ghi thành công vẫn có thể đi kèm thông báo đến muộn. Kết quả thử tải ở Chương 5 cho thấy cần theo dõi cả thời gian phản hồi của API và thời gian từ lúc tạo đơn đến khi thông báo xuất hiện trong tài khoản khách hàng [8].
+
+Trong phạm vi đồ án, các phép thử đã kiểm chứng những luồng nghiệp vụ chính trên dữ liệu mẫu. Thời gian thử tải còn ngắn, môi trường đo dùng chung và thanh toán trực tuyến mới được mô phỏng. Vì vậy, kết quả hiện có chưa đủ để xác định khả năng phục vụ liên tục của hệ thống hoặc mức cải thiện doanh số từ các tính năng gợi ý và ưu đãi.
+
+Hướng phát triển ưu tiên là tổ chức các đợt thử tải kéo dài với cùng cấu hình, so sánh chi phí ghi nhận lượt xem và đo thời gian xử lý hết sự kiện sau khi dịch vụ phục hồi. Trước khi tích hợp cổng thanh toán thực tế, cần bổ sung quy trình đối soát, hoàn tiền và xử lý giao dịch chưa rõ kết quả. Về trải nghiệm mua sắm, có thể mở rộng tìm kiếm tiếng Việt không dấu và đánh giá chất lượng gợi ý qua tỷ lệ thêm vào giỏ và hoàn tất đơn hàng.
