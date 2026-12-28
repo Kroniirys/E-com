@@ -7,6 +7,7 @@ Mã nguồn được chia theo trách nhiệm của giao diện, dịch vụ và
 @table Bảng 3.1. Cấu trúc mã nguồn và thành phần chạy
 
 | Đường dẫn | Nội dung và cách sử dụng |
+| --- | --- |
 | viewer/src | Trang React, bộ lọc, giỏ hàng và lớp gọi API. Kiểu TypeScript được sinh từ was/api/openapi.yaml. |
 | was/cmd | Điểm khởi chạy API, worker, công cụ cập nhật lược đồ và tạo dữ liệu mẫu. |
 | was/internal | httpapi nhận yêu cầu. modules xử lý nghiệp vụ. worker phát và nhận sự kiện. |
@@ -16,7 +17,7 @@ Mã nguồn được chia theo trách nhiệm của giao diện, dịch vụ và
 
 Đóng gói và khởi động
 
-Dockerfile phía WAS biên dịch các chương trình Go ở giai đoạn dựng rồi chuyển tệp thực thi sang ảnh Debian. Viewer dùng Node.js để tạo thư mục dist và dùng Nginx phục vụ nội dung tĩnh. Docker Compose chờ PostgreSQL sẵn sàng, chạy migrate rồi seed. API và worker sử dụng chung cơ sở dữ liệu và có điều kiện khởi động riêng như Hình 2.7.
+WAS dùng Cobra cho các lệnh và Viper để đọc cấu hình [3], [23]. Dockerfile biên dịch chương trình Go rồi chuyển tệp thực thi sang Debian. Giao diện dùng Tailwind CSS, được Vite đóng gói vào dist và phục vụ qua Nginx [15], [16], [22]. Compose chạy migrate trước seed rồi mới khởi động API và worker.
 
 Khi triển khai thử, tạo cấu hình cục bộ từ .env.example, đặt thông tin xác thực riêng và chạy docker compose up --build. Kiểm tra kết quả migrate và seed trước khi thử đăng nhập. Phép đo ở mục 3.11 sử dụng API chạy trực tiếp trên máy để tách chi phí Nginx khỏi độ trễ dịch vụ.
 
@@ -42,7 +43,7 @@ Trong Hình 3.2, một đèn bàn Halo giá 890.000 đồng cộng phí giao hà
 
 ---
 
-### Theo dõi đơn và thanh toán mô phỏng
+Theo dõi đơn và thanh toán mô phỏng
 
 @figure thanh-toan-mock-daisy.png Hình 3.3. Chi tiết đơn và lịch sử thanh toán mô phỏng trên Daisy
 
@@ -72,7 +73,7 @@ Monitor dùng nền kem, thanh điều hướng nâu đậm và các thẻ vàng
 
 @figure monitor-daisy.png Hình 3.5. Monitor Daisy khi trình diễn một dịch vụ chưa sẵn sàng
 
-Ảnh Hình 3.5 dùng snapshot đo đã lưu và mô phỏng nhãn PostgreSQL chưa sẵn sàng để kiểm hiển thị. Trang trạng thái kết nối, tài liệu API và trang nguồn ảnh cũng dùng nhận diện Daisy. WAS hiển thị Daisy khi đọc tên mặc định cũ và giữ tên riêng đã cấu hình.
+Ảnh Hình 3.5 dùng snapshot đo đã lưu và mô phỏng nhãn PostgreSQL chưa sẵn sàng để kiểm hiển thị. Trang trạng thái kết nối, tài liệu API và trang nguồn ảnh cũng dùng nhận diện Daisy. WAS hiển thị Daisy khi đọc tên mặc định cũ và giữ tên riêng đã cấu hình. Khi cần phân tích nguyên nhân, có thể dùng pprof để xem phần xử lý tiêu tốn thời gian CPU [25].
 
 Bộ giả lập chuẩn bị nhóm người dùng, sản phẩm và tồn kho riêng trên cơ sở dữ liệu thử nghiệm. Smoke kiểm các kịch bản cố định. Continuous lặp các tương tác có nhịp, áp dụng giới hạn lượt tạo đơn và tiếp tục duyệt danh mục. Dữ liệu dùng để đo kết quả giả lập đã được lưu tách riêng với hình minh họa [6].
 
@@ -134,47 +135,63 @@ Minh chứng [28] • Tệp browser-results.json ghi nhận thao tác mở ảnh
 
 ---
 
+### 3.8.3. Tài khoản và địa chỉ giao hàng
+
+@figure register.png,login.png,addresses.png Hình 3.9. Đăng ký, đăng nhập và quản lý địa chỉ [27]
+
+Sau khi đăng nhập, người mua có thể lưu địa chỉ nhận hàng trong hồ sơ. Địa chỉ mặc định giúp rút ngắn bước xác nhận khi mua lần tiếp theo. Khách vẫn cần kiểm tra tên, số điện thoại và nơi nhận trước khi tạo đơn.
+
+Khi khách sửa địa chỉ, các đơn đã đặt vẫn cần giữ thông tin giao nhận cũ. Daisy lưu bản sao địa chỉ trong đơn. Có thể kiểm tra bằng cách sửa hồ sơ, mở lại đơn trước và đối chiếu với địa chỉ hiển thị trên giỏ mới.
+
+---
+
+### 3.8.4. Đối chiếu mã giảm giá và ưu đãi combo
+
+@figure discount.png,combo.png Hình 3.10. Ưu đãi cho một sản phẩm và cho giỏ combo [27]
+
+Với mã DAISY10, đèn giá 890.000 đồng được giảm 89.000 đồng. Cộng phí vận chuyển 30.000 đồng, khách trả 831.000 đồng. Với COMBO10, giỏ có thêm ghế giá 1.490.000 đồng. Tiền hàng là 2.380.000 đồng, tiền giảm là 238.000 đồng và tổng phải trả là 2.172.000 đồng. Cả hai ví dụ đều tính giảm trên tiền hàng.
+
+---
+
+### 3.8.5. Quản lý sản phẩm và kiểm tra tồn kho
+
+@figure products.png,inventory.png Hình 3.11. Danh sách sản phẩm và màn hình điều chỉnh tồn [27]
+
+Người quản trị dùng mã SKU để đối chiếu cùng một mặt hàng ở hai màn hình. Trạng thái đang bán cho biết cửa hàng cho phép hiển thị sản phẩm. Cột tồn kho trả lời câu hỏi còn bao nhiêu chiếc có thể bán. Ví dụ, đèn treo Luna đang bán nhưng tồn bằng 0 nên chưa thể đáp ứng một đơn mới.
+
+Khi nhập kho, cần kiểm tra cả số lượng mới và bản ghi điều chỉnh. Nếu chọn nhầm sản phẩm, lịch sử phải cho phép tra cứu người thực hiện, thời điểm và lý do thay đổi.
+
+---
+
+### 3.8.6. Đánh giá sau mua và kết quả kinh doanh
+
+@figure review.png,moderation.png,dashboard.png Hình 3.12. Đánh giá, kiểm duyệt và tổng quan cửa hàng [27]
+
+Sau khi quản trị viên chuyển đơn sang trạng thái đã giao, khách gửi nhận xét cho đèn bàn Halo. Quản trị viên nhập lý do và ẩn bài. Trong lượt thử, nội dung này không còn xuất hiện trên trang công khai sau thao tác kiểm duyệt.
+
+Tổng quan hiển thị một đơn đã giao và đã thanh toán với số tiền 831.000 đồng, khớp ví dụ DAISY10. Tỷ lệ chuyển đổi 100% ở đây chỉ phản ánh một phiên giỏ tạo thành một đơn. Mẫu nhỏ này dùng để đối chiếu công thức, không đại diện cho hiệu quả kinh doanh.
+
+---
+
 ## 3.9. Phương pháp kiểm thử
 
 Kiểm thử đơn vị tập trung vào quy tắc tính tiền, trạng thái và xử lý dữ liệu. Kiểm thử tích hợp kiểm giao dịch và tương tác với PostgreSQL, Redis và broker. Kiểm thử trình duyệt đi qua các thao tác của khách và quản trị viên. Kiểm thử trên Docker bổ sung tình huống chạy lại, phục hồi dịch vụ, lưu trạng thái và chuyển tiếp yêu cầu qua Nginx [4].
 
-@table Bảng 3.2. Ca kiểm thử đại diện và bằng chứng
+@table Bảng 3.2. Ma trận truy vết ca sử dụng và bằng chứng
 
-| Ca thử | Điều kiện nghiệm thu | Kết quả ghi nhận |
-| Phân quyền và sở hữu | Customer bị từ chối tại API Admin, tài nguyên riêng được kiểm tra chủ sở hữu. | Đạt trong kiểm thử tích hợp và nhóm negative [4], [6]. |
-| Gửi checkout lặp | Gửi cùng yêu cầu vẫn chỉ có một đơn và một lần trừ kho. | Đạt trên lượt tích hợp và smoke [4], [6]. |
-| Hủy đơn và thiếu hàng | Hủy hợp lệ hoàn kho một lần. Khi thiếu hàng không ghi một phần đơn. | Đạt trong kiểm thử kho, rollback và smoke [4], [6]. |
-| Thử lại thanh toán | Lượt thất bại vẫn cho phép thử lại. Lượt thành công xác nhận đơn. | Đạt trong smoke mô phỏng [6]. |
-| Review và thông báo | Review đủ điều kiện sau giao. Thông báo xử lý và đọc theo tài khoản. | Đạt theo hồi quy nghiệp vụ và smoke [4], [6]. |
-| Monitor thiếu nguồn | Hiện cảnh báo thiếu mẫu và phục hồi cập nhật khi nguồn trở lại. | Đạt ở lượt kiểm monitor local [5]. |
+| Mã | Tiêu chí đối chiếu | Minh chứng và phạm vi |
+| --- | --- | --- |
+| UC01 | Mở đúng sản phẩm và kiểm tra số lượt ghi. | Ảnh bộ lọc, thư viện ảnh và tệp browser-results.json [28]. Số lượt ghi được đo riêng [29]. |
+| UC02 | Thay đổi dòng giỏ và tính lại số tiền. | Đối chiếu hai giỏ ở Hình 3.10 với điều kiện mã trong TestDiscovery [28]. |
+| UC03 | Gửi lại cùng khóa không tạo thêm đơn. | TestDiscovery kiểm tra phiên giỏ. Đối chiếu số đơn và biến động kho trong kiểm thử tích hợp [4], [28]. |
+| UC04 | Một lần thử lỗi vẫn cho phép thử lại khi đủ điều kiện. | Hình 3.3 và kịch bản thanh toán mô phỏng [6]. Chưa thử với tài khoản ngân hàng. |
+| UC05 | Người mua gửi đánh giá sau giao hàng. | Kịch bản trên trình duyệt và ảnh bài đánh giá tại Hình 3.12 [27]. |
+| UC06 | Có thể truy nguyên thay đổi số lượng. | Hình 3.11 cho thấy số tồn. Đối chiếu lịch sử và hoàn tác trong kiểm thử kho [4]. |
+| UC07 | Cập nhật trạng thái đúng thứ tự. | Lượt thử COD từ xác nhận đến đã giao. Kiểm tra lại tổng đã thanh toán [27]. |
+| UC08 | Ẩn bài làm thay đổi danh sách công khai. | Kịch bản kiểm duyệt mở lại trang sản phẩm sau khi ẩn và kiểm tra nội dung [27]. |
+| UC09 | Phân biệt thiếu dữ liệu với giá trị 0. | Trạng thái mô phỏng ở Hình 3.5 và kiểm tra phục hồi nguồn đo [5]. |
 
-Các ca thử trên mô tả tiêu chí kiểm chứng [4], [6]. Mục 3.12 tổng hợp kết quả chức năng ngày 18/12. Phép đo k6 ngày 28/12 dùng cùng mã nguồn ứng dụng và tập trung riêng vào thao tác xem chi tiết [29].
-
----
-
-### 3.9.1. Đối chiếu ca sử dụng với minh chứng
-
-Không phải mọi ảnh giao diện đều chứng minh được trạng thái dữ liệu bên dưới. Các nhóm kiểm tra sau chỉ rõ thao tác, bằng chứng cần đọc và giới hạn của từng kết quả.
-
-UC01 · Tìm kiếm và xem chi tiết
-
-Từ trang cửa hàng, mở cùng một sản phẩm ở hai chế độ ghi lượt xem. Kiểm tra mã sản phẩm trong phản hồi rồi so sánh bộ đếm theo ngày. Hình 3.7 và 3.8 cho thấy giao diện. Bảng 3.4 đo riêng tác động tới hệ thống.
-
-UC02–UC03 · Giỏ hàng và đơn
-
-Ca TestDiscovery kiểm tra mã combo khi giỏ có một và hai loại sản phẩm. Khi gửi lại yêu cầu cùng khóa, cần đối chiếu số đơn và số phiên giỏ chuyển đổi. Hình 3.2 chỉ ghi lại thời điểm trước khi nhấn đặt hàng.
-
-UC04 và UC07 · Thanh toán và xử lý đơn
-
-Đối chiếu trạng thái của lần thử với trạng thái thanh toán và lịch sử đơn. Một lần thử thất bại vẫn có thể xuất hiện bên cạnh lần thành công. Dữ liệu mô phỏng tại Hình 3.3 chưa phản ánh việc đối soát với ngân hàng.
-
-UC05 và UC08 · Đánh giá và kiểm duyệt
-
-Đối chiếu người mua với đơn đã giao. Khi bài bị ẩn, kiểm tra đồng thời danh sách công khai và điểm trung bình. Ví dụ hai mức điểm ở mục 2.11 là tình huống minh họa quy tắc, không phải số liệu khảo sát người mua.
-
-UC06 và UC09 · Kho và giám sát
-
-Truy nguyên biến động tồn kho theo mã tham chiếu. Với màn hình giám sát, phân biệt dịch vụ chưa sẵn sàng và trường hợp nguồn đo chưa trả mẫu. Hình 3.5 dùng trạng thái mô phỏng. Hình 3.10 được dựng từ mẫu PostgreSQL trong lần đo thực tế.
+Ảnh chụp chứng minh trạng thái hiển thị tại thời điểm thao tác. Với yêu cầu về tính nhất quán, cần thêm dữ liệu đối chiếu độc lập từ máy chủ. Các kết quả được ghi theo phiên bản và thời điểm chạy ở mục 3.11 và 3.12.
 
 ---
 
@@ -183,63 +200,53 @@ Truy nguyên biến động tồn kho theo mã tham chiếu. Với màn hình gi
 @table Bảng 3.3. Kết quả trên Docker test ngày 01/12/2026
 
 | Chế độ | Kết quả ghi nhận |
+| --- | --- |
 | Smoke hỗn hợp | 10 lượt kịch bản đạt, 131 request, 6 đơn, 8 phản hồi lỗi đúng dự kiến và 0 lỗi kịch bản ngoài dự kiến. |
 | Continuous, lượt cuối | 300 request, 4 lượt giữ chỗ tạo đơn, 2 chuỗi bị ngắt khi hết thời lượng và 0 lỗi kịch bản ngoài dự kiến. |
 | Đối chiếu sau các lượt | 32 đơn gồm 20 giao thành công và 12 đơn hủy. Kho khớp nhật ký. Có 144 thông báo, 32 thông báo đã đọc. |
 
 Smoke bao gồm duyệt catalog, COD và hủy, COD và giao, thử lại thanh toán mô phỏng và lỗi đầu vào hoặc phân quyền có chủ đích. Continuous kết thúc theo thời lượng hoặc tín hiệu dừng. Báo cáo đếm riêng chuỗi chưa hoàn thành. Giới hạn tạo đơn đếm lượt bắt đầu, vì vậy khi dừng giữa chừng cần đối chiếu cơ sở dữ liệu để biết số đơn đã ghi [6].
 
-@figure phan-bo-don-gia-lap.png Hình 3.9. Phân bố 32 đơn sau các lượt chạy giả lập [6]
+@figure phan-bo-don-gia-lap.png Hình 3.13. Phân bố 32 đơn sau các lượt chạy giả lập [6]
 
 ---
 
-## 3.11. Đo hiệu năng luồng xem sản phẩm bằng k6
+## 3.11. Đánh giá khả năng đáp ứng khi nhiều khách cùng truy cập
 
-Ngày 28/12/2026, nhóm đo trên phiên bản a116921 ngày 18/12. Đối chiếu Git cho thấy was, viewer và docker-compose.yml không thay đổi giữa phiên bản này và bản dùng để đo. Môi trường gồm PostgreSQL 17, Redis 7.4 và RabbitMQ 4.1 chạy bằng Docker Compose riêng. API và một worker chạy bằng Go trên cùng máy với bộ phát tải k6 [29].
+Khi khách mở một sản phẩm, Daisy vừa trả về giá và hình ảnh, vừa ghi nhận lượt xem cho mục Xu hướng. Phép thử đặt ra hai câu hỏi. Việc ghi thêm dữ liệu làm khách chờ lâu hơn bao nhiêu? Một lần mở trang thành công có luôn được tính vào bảng xếp hạng không?
 
-Thiết kế thí nghiệm
+Thời gian chờ khi xem sản phẩm
 
-Mỗi mức tải có hai lượt 20 giây theo mô hình constant-arrival-rate. Kịch bản gọi trực tiếp GET /api/v1/products/{id} cho cùng một ghế Nordic trong dữ liệu mẫu. Lượt đầu dùng view=false, lượt sau dùng view=true. Trước mỗi lượt, một yêu cầu đọc làm ấm bộ đệm. Kịch bản kiểm tra cả mã HTTP 200 và mã sản phẩm, với 30 người dùng ảo cấp trước và tối đa 100.
+Nhóm dùng k6 mở cùng một sản phẩm trên phiên bản ngày 18/12/2026. Mỗi mức tải được chạy ba lần, mỗi lần 60 giây cho từng chế độ. Bảng dưới trình bày trung vị của ba giá trị p95. Trong một lần đo, khoảng 95% yêu cầu hoàn tất trong thời gian không vượt quá p95 [26].
 
-@table Bảng 3.4. Thời gian phản hồi và đối chiếu lượt xem ngày 28/12 [29]
+@table Bảng 3.4. Thời gian phản hồi khi mở chi tiết sản phẩm
 
-| Tải (yêu cầu/s) | Ghi lượt | Số yêu cầu | p50 (ms) | p95 (ms) | Lượt ghi | Chờ phát¹ |
-| 50 | Tắt | 1.001 | 0,53 | 0,88 | 0 | 0 |
-| 50 | Bật | 1.000 | 1,79 | 5,54 | 1.000 | 5 |
-| 250 | Tắt | 5.000 | 0,32 | 0,62 | 0 | 0 |
-| 250 | Bật | 5.001 | 1,16 | 1,80 | 5.001 | 24 |
-| 750 | Tắt | 15.001 | 0,28 | 0,49 | 0 | 0 |
-| 750 | Bật | 15.000 | 1,14 | 2,04 | 15.000 | 7.289 |
+| Yêu cầu mỗi giây | Không ghi lượt xem | Có ghi lượt xem |
+| --- | --- | --- |
+| 50 | 2,16 ms | 3,59 ms |
+| 250 | 2,10 ms | 3,60 ms |
+| 750 | 2,41 ms | 37,87 ms |
 
-¹ Cột cuối là số lớn nhất quan sát được khi lấy mẫu khoảng một giây một lần trên outbox_events của sản phẩm, với loại product.viewed và published_at còn trống. Đây là số bản ghi chờ đánh dấu phát thành công tại PostgreSQL. Độ dài hàng đợi trong RabbitMQ cần đo riêng.
+Ở hai mức tải đầu, chênh lệch khoảng 1,5 ms. Khi nhiều lượt xem cùng tập trung vào một sản phẩm ở mức cao nhất, chênh lệch tăng lên khoảng 35,46 ms. Đây là thời gian phản hồi của API trên máy thử. Thời gian tải ảnh và hiển thị trên thiết bị của khách chưa được tính.
 
-Cả 42.003 yêu cầu đều trả đúng sản phẩm. Ba lượt bật ghi tạo thêm 21.001 lượt xem và cùng số sự kiện. Điểm Redis cuối mỗi lượt bật lần lượt là 1.000, 6.001 và 21.001. Các tổng khớp nhau cho thấy bộ đếm đã bắt kịp ở thời điểm kiểm tra. Vì Redis lưu tổng lớn nhất, kết quả này chưa chứng minh từng bản tin đều được xử lý đúng một lần.
+Ảnh hưởng đến cửa hàng
 
----
+Trong chín lượt thử kết hợp xem và đặt hàng, số đơn ghi trong cơ sở dữ liệu khớp với 519 lần đặt thành công. Tuy nhiên, trong 351.938 lần xem trả đúng sản phẩm, bộ đếm chỉ tăng 342.031 lượt. Khoảng 2,81% lượt xem chưa được ghi. Nếu chênh lệch tập trung ở một nhóm sản phẩm, thứ tự mục Xu hướng có thể thay đổi.
 
-### Phân tích điểm nghẽn trên luồng xem sản phẩm
-
-@figure pending.png Hình 3.10. Số sự kiện chờ phát ở mức 750 yêu cầu/giây [29]
-
-Ở mức 750 yêu cầu/giây, p95 tăng từ 0,49 ms lên 2,04 ms khi bật ghi. Trong cùng lượt, số sự kiện chưa được đánh dấu đã phát tăng đến 7.289. Tại mẫu đầu tiên ghi đủ 15.000 lượt mới, gần một nửa số sự kiện của lượt đo vẫn đang chờ. API trả phản hồi nhanh trong khi khâu chuyển sự kiện không theo kịp tốc độ ghi.
-
-Mẫu đạt đỉnh được ghi lúc 07:23:37,382 UTC. Mẫu đầu tiên trở về 0 lúc 07:23:57,716 UTC, cách khoảng 20,3 giây. Tốc độ giảm ròng tương ứng khoảng 358 sự kiện/giây sau khi dừng tải. Đây là tốc độ quan sát khi xử lý phần tồn, không phải thông lượng tối đa của RabbitMQ.
-
-Diễn giải và giới hạn
-
-Ở mức 50 yêu cầu/giây, p95 khi bật ghi cao hơn hai mức sau. Mỗi cấu hình chỉ chạy một lần, theo thứ tự cố định trên máy dùng chung. Chưa đủ căn cứ để quy chênh lệch này cho một thành phần cụ thể. Kịch bản tập trung vào một sản phẩm nhằm tạo cạnh tranh trên cùng dòng dữ liệu. Cần đo thêm nhiều sản phẩm, tải kéo dài và lưu lượng đặt đơn xen kẽ trước khi ước tính năng lực vận hành.
-
-Kết quả ngày 30/11 [8] thuộc phiên bản trước khi bổ sung ghi lượt xem. Các số đo đó chỉ có giá trị lịch sử và không được dùng làm nhóm đối chứng cho Bảng 3.4.
+Cửa hàng cần ưu tiên xác nhận đơn chính xác và theo dõi riêng độ đầy đủ của lượt xem. Các phép đo dùng dữ liệu mẫu trên máy dùng chung. Kịch bản, số liệu từng lần chạy và so sánh số tiến trình nền được lưu riêng [26]. Kết quả thăm dò 20 giây [29] không được gộp vào Bảng 3.4.
 
 ---
 
-## 3.12. Kiểm chứng các chức năng bổ sung
+## 3.12. Kết quả chức năng và đối chiếu nghiệp vụ
+
+### 3.12.1. Kết quả kiểm thử chức năng
 
 Ngày 18/12/2026, nhóm kiểm thử chạy API và worker trên môi trường cục bộ với PostgreSQL, Redis và RabbitMQ. Mỗi lượt kiểm thử tích hợp sử dụng lược đồ riêng. Trình duyệt Chromium thực hiện các thao tác mua hàng và quản trị qua giao diện. Bảng 3.5 tổng hợp kết quả theo từng loại bằng chứng [28].
 
 @table Bảng 3.5. Kết quả kiểm thử ngày 18/12/2026
 
 | Phạm vi | Nội dung đối chiếu | Kết quả |
+| --- | --- | --- |
 | Danh mục | So sánh mã sản phẩm, giá và đường dẫn ảnh với dữ liệu nguồn. Kiểm tra mã băm SHA-256 của từng ảnh. | 154 sản phẩm, 14 danh mục và 301 ảnh khớp dữ liệu mẫu. |
 | Giao diện | Kiểm tra bộ lọc trên URL, thư viện ảnh, phiên đăng nhập và cách xử lý lỗi. | 23/23 ca đạt trong 8 tệp kiểm thử. |
 | Tích hợp | Kiểm tra giao dịch, quyền truy cập, giỏ hàng, mã ưu đãi, xếp hạng và xử lý sự kiện. | 47/47 ca đạt trên các dịch vụ thử nghiệm. |
@@ -253,22 +260,40 @@ Các phép thử dùng giá và tồn kho mô phỏng. Kết quả xác nhận h
 
 ---
 
+### 3.12.2. Đối chiếu kết quả từ giỏ hàng đến sau giao hàng
+
+Để kiểm tra các màn hình có phản ánh cùng một giao dịch hay không, nhóm theo dõi một đơn mua đèn bàn Halo. Khách chọn thanh toán khi nhận hàng và áp dụng mã DAISY10. Quản trị viên tiếp nhận đơn rồi chuyển lần lượt qua các bước xác nhận, xử lý, giao hàng và đã giao. Các ảnh tại mục 3.8 được chụp ở những thời điểm khác nhau của lượt thử [27].
+
+@table Bảng 3.6. Đối chiếu đơn mua đèn bàn Halo giữa các màn hình
+
+| Thời điểm | Điều người mua nhìn thấy | Cách đối chiếu |
+| --- | --- | --- |
+| Trước khi áp mã | Giá đèn 890.000 đồng. Phí giao hàng 30.000 đồng. | Giỏ phải trả 920.000 đồng khi chưa có ưu đãi. |
+| Sau khi áp mã | Tiền giảm 89.000 đồng, tổng mới 831.000 đồng. | So sánh với giỏ ban đầu. Phí vận chuyển được giữ nguyên. |
+| Khi nhận hàng | Đơn được chuyển sang trạng thái đã giao. | Tổng quan của cửa hàng ghi nhận một đơn đã giao và đã thanh toán với giá trị 831.000 đồng. |
+| Sau khi nhận | Người mua đăng nhận xét cho đúng sản phẩm đã nhận. | Quản trị viên tìm thấy bài trong danh sách kiểm duyệt. Sau khi ẩn, bài không còn hiển thị công khai. |
+
+Ý nghĩa đối với người sử dụng
+
+Nếu người mua thắc mắc vì sao số tiền thu hộ là 831.000 đồng, nhân viên có thể giải thích dựa trên giá lúc đặt, tiền giảm và phí giao hàng. Giá hiện tại của đèn có thể đã thay đổi nên không phù hợp để tính lại số tiền của đơn cũ.
+
+Về phía quản trị, một đơn được tạo đã đủ để ghi nhận giỏ chuyển đổi. Để tính vào giá trị đơn đã giao và đã thanh toán, đơn còn phải hoàn tất giao hàng và thanh toán. Phân biệt hai thời điểm này giúp cửa hàng tránh coi mọi đơn vừa đặt là doanh thu đã thu được.
+
+---
+
 ## 3.13. Hạn chế và hướng phát triển
 
-Khôi phục yêu cầu khi đóng thẻ hoặc đổi thiết bị
+@table Bảng 3.7. Rủi ro đối với người mua và hướng khắc phục
 
-Viewer lưu khóa lũy đẳng trong sessionStorage. Nếu thẻ bị đóng sau khi máy chủ ghi đơn nhưng trước khi trả phản hồi, khách có thể mất khóa. Ở thiết bị khác, cùng nội dung mua với khóa mới có thể được hiểu là giao dịch mới.
+| Tình huống | Ảnh hưởng | Hướng xử lý đề xuất |
+| --- | --- | --- |
+| Đóng thẻ hoặc đổi thiết bị khi chưa thấy mã đơn. | Khóa trong sessionStorage có thể bị mất. Nếu đặt lại bằng khóa mới, khách có nguy cơ tạo thêm đơn. | Lưu phiên xác nhận trên máy chủ và tra cứu đơn theo tài khoản, giỏ và báo giá trước khi cho đặt lại. |
+| Sự kiện xem hàng dồn lại. | Thứ tự gợi ý có thể cập nhật muộn. Khách có thể chưa nhận được thông báo dù đơn đã tạo. | Theo dõi riêng thông báo đơn, ưu tiên xử lý giao dịch và hiển thị trạng thái đơn từ dữ liệu gốc. |
+| Cổng thanh toán phản hồi muộn hoặc gửi kết quả lặp. | Khách có thể đã bị trừ tiền nhưng đơn vẫn báo chờ. Phương thức Mock chưa kiểm chứng đối soát thật. | Xác thực kết quả từ nhà cung cấp, kiểm tra mã giao dịch và số tiền. Bổ sung trạng thái chờ đối soát và quy trình hoàn tiền. |
+| Thiếu kích thước hoặc chất liệu chuẩn hóa. | Khách phải tự so sánh mô tả và khó chọn đồ vừa không gian. | Bổ sung trường kích thước theo đơn vị thống nhất, bộ lọc theo phòng và ảnh có tỷ lệ tham chiếu. |
 
-Đề xuất tạo mã phiên xác nhận trên máy chủ, gắn với người dùng, phiên bản giỏ và báo giá. Khi khách quay lại, tra cứu đơn theo mã phiên trước khi cho phép xác nhận tiếp. Kiểm thử bằng cách ngắt kết nối sau khi ghi đơn, mở thiết bị khác rồi đối chiếu số đơn và biến động kho.
+Thứ tự ưu tiên
 
-Tồn đọng sự kiện khi tải tăng
+Trước khi tiếp nhận giao dịch thật, cửa hàng cần có cách tra cứu đơn sau khi mất kết nối và quy trình giải quyết chênh lệch thanh toán. Có thể kiểm tra bằng tình huống khách đặt trên điện thoại, đóng trình duyệt rồi đăng nhập lại trên máy tính. Kết quả cần đạt là tìm được đúng đơn đã tạo và không phát sinh thêm lần trừ kho.
 
-Hình 3.10 cho thấy một worker chưa phát kịp sự kiện ở mức tải cao nhất đã thử. Nếu các lượt xem chiếm phần lớn công việc, thông báo về đơn có nguy cơ bị chậm. Phép đo hiện tại chưa đo độ trễ riêng của thông báo đơn.
-
-Ưu tiên đo tuổi sự kiện theo loại, thời gian chờ phát và thời gian chờ xác nhận tại broker. Thử tách bộ phát sự kiện lượt xem khỏi sự kiện đơn, sau đó tăng từng mức số worker. So sánh trên cùng tải hỗn hợp và kiểm tra lại tổng lượt xem, độ trễ thông báo cùng mức sử dụng kết nối PostgreSQL.
-
-Thanh toán và đối soát
-
-Phương thức Mock cho phép kiểm tra trạng thái thành công hoặc thất bại. Mô phỏng chưa kiểm chứng tình huống ngân hàng đã trừ tiền nhưng phản hồi đến muộn, bị lặp hoặc không đến.
-
-Tích hợp môi trường thử của nhà cung cấp, xác thực thông báo giao dịch, đối chiếu mã đơn, số tiền và tiền tệ. Lưu mã giao dịch duy nhất, bổ sung trạng thái chờ đối soát và quy trình hoàn tiền. Thử gửi lặp kết quả, đảo thứ tự thông báo và kiểm tra rằng mỗi giao dịch chỉ được ghi nhận một lần.
+Với phần khám phá sản phẩm, nên thử nghiệm bộ lọc kích thước trên một nhóm hàng như bàn làm việc. Quan sát khách tìm được sản phẩm vừa không gian hay phải mở nhiều trang để tự so sánh. Đây là căn cứ để quyết định mở rộng sang nhóm hàng khác.

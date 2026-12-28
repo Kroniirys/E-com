@@ -11,4 +11,4 @@
 
 Đối chiếu migration hiện hành khi mô tả schema. Các kết quả Phase 06, simulator và ảnh giao diện được ghi theo từng lượt. Ảnh monitor Daisy dùng chế độ minh họa trạng thái lỗi với snapshot đã lưu.
 
-Kết quả tại mục 3.11 căn cứ vào [bộ số liệu k6 ngày 28/12](../minh-chung/k6-20261228/README.md). Ảnh giỏ hàng dùng tài khoản thử. Các ảnh quản trị và thanh toán cũ được giữ làm minh họa.
+Đợt thăm dò dùng [kết quả 20 giây](../minh-chung/k6-20261228/README.md). Mục 3.11 sử dụng [27 lượt chạy 60 giây](../minh-chung/mixed-v6/README.md). Mỗi cấu hình lặp ba lần. Xem [tổng hợp](../minh-chung/mixed-v6/summary.csv) và [đối chiếu CSDL](../minh-chung/mixed-v6/database-check.txt).

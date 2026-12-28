@@ -1,7 +1,9 @@
 # Kiểm tra báo cáo Daisy ngày 28/12/2026
 
-Bản PDF kết xuất từ bản Word gồm 58 trang A4, trong đó 7 trang đầu và 51 trang nội dung. Ba chương lần lượt bắt đầu tại trang 1, 4 và 24. Kết luận riêng ở trang 41. Đã đối chiếu 53 mục nội dung, 26 hình, 10 bảng và 89 liên kết nội bộ. Các số trang ở mục lục là số đã chốt theo bản PDF này.
+Bản PDF được xuất từ Word gồm 65 trang A4, trong đó có 7 trang đầu. Các chương lần lượt bắt đầu ở trang 1, 5 và 28 theo số in trên trang. Kết luận đứng riêng tại trang 48. Không có trang trắng.
 
-Bảng 3.4 dùng phép đo mới trên mã WAS và Viewer trùng với a116921. Bảng 3.5 dùng kết quả kiểm thử chức năng đã lưu ngày 18/12. Số liệu tháng 11 không dùng để suy ra hiệu năng của phiên bản 6. Xem [minh chứng](../minh-chung/k6-20261228/README.md).
-
-Bìa và phần ký tên còn chờ thông tin cá nhân. Các tệp nội dung của bản năm chương được lưu trong thư mục ban-5-chuong.
+- Đã đối chiếu 61 đề mục, 33 hình và 15 bảng với số trang trong PDF và kiểm tra 109 đích liên kết. Word dùng trường TOC cho mục lục, danh mục hình và danh mục bảng. Khi sửa bố cục trong Word, chọn toàn bộ và cập nhật trường trước khi xuất PDF.
+- Cả 29 nguồn được dẫn trong nội dung. Nguồn [1] trỏ tới bản a116921. Hai sơ đồ 2.8 và 2.9 tổng hợp 29 bảng và 34 khóa ngoại từ sáu migration.
+- Các ảnh mục 3.8.3 đến 3.8.6 dùng tài khoản thử. Ba màn hình thanh toán, quản trị đơn và giám sát ở phần trước giữ các minh họa cũ với ngữ cảnh đã ghi rõ.
+- Mục 3.11 nằm ở trang 44. Dữ liệu chi tiết được lưu trong [bộ minh chứng](../minh-chung/mixed-v6/README.md). Bảng 3.5 dựa trên đợt kiểm thử chức năng ngày 18/12. Bảng 3.6 đối chiếu giao dịch mẫu trên trình duyệt.
+- Bìa và phần ký tên còn trống để điền thông tin cá nhân.

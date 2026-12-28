@@ -1,6 +1,6 @@
 # TÀI LIỆU THAM KHẢO
 
-[1] Daisy. Kho mã dự án, revision 7e0edc6. Manifest backend và frontend, migration, hợp đồng OpenAPI và cấu hình Docker. https://github.com/Kroniirys/E-com/tree/7e0edc6
+[1] Daisy. Kho mã dự án, revision a116921. Manifest backend và frontend, migration, hợp đồng OpenAPI và cấu hình Docker. https://github.com/Kroniirys/E-com/tree/a116921
 
 [2] Daisy. Kiến trúc, mô hình dữ liệu, yêu cầu, vòng đời đơn và hợp đồng sự kiện. Thư mục docs của kho dự án, các tài liệu architecture, erd, requirements, order-payment-state-machine và events.
 
@@ -54,9 +54,9 @@
 
 [25] The Go Authors. Diagnostics. https://go.dev/doc/diagnostics
 
-[26] Francia, S. Go’s New Brand. The Go Blog, 2018. https://go.dev/blog/go-brand
+[26] Daisy. Bộ minh chứng ngày 28/12/2026 gồm 18 lượt đo xem sản phẩm và 9 lượt tải hỗn hợp trên mã a116921. Xem baocao/minh-chung/mixed-v6.
 
-[27] PostgreSQL Global Development Group. PostgreSQL 17 Press Kit. https://www.postgresql.org/about/press/presskit17/
+[27] Daisy. Ảnh trình duyệt ngày 28/12/2026, môi trường thử nghiệm cục bộ. Thư mục baocao/tai-nguyen/anh-giao-dien.
 
 [28] Daisy. Bản kiểm thử ngày 18/12/2026. Lược đồ 000006 trong was/migrations, hợp đồng was/api/openapi.yaml, ca discovery_test.go trong was/tests/integration và kết quả trình duyệt trong data/catalog/evidence.
 
@@ -78,7 +78,7 @@
 
 ## B. Cách đọc minh chứng
 
-Đối chiếu kiểm thử chức năng trong Bảng 3.5 với browser-results.json và TestDiscovery [28]. Với Bảng 3.4, đọc tệp JSON của từng mức tải để lấy phân vị, đối chiếu mức tăng lượt xem và sự kiện trong CSV, rồi so sánh điểm cuối ngày trong tệp .redis [29].
+Bảng 3.4 dùng kết quả đo lặp [26]. Đối chiếu Bảng 3.5 với TestDiscovery và browser-results.json [28]. Với Bảng 3.6, mở ảnh giỏ hàng và tổng quan cửa hàng [27] để kiểm tra giá trị đơn trước và sau ưu đãi.
 
 ## C. Liên kết bàn giao
 
