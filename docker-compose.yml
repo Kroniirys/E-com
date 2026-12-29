@@ -60,11 +60,16 @@ services:
   seed:
     <<: *backend
     command: [/app/seed]
+    volumes:
+      - ./data/catalog/normalized:/data/catalog/normalized:ro
+      - ./data/catalog/media:/data/catalog/media:ro
     environment:
       <<: *app-environment
       SEED_STORE_NAME: ${SEED_STORE_NAME:-Daisy}
       SEED_SHIPPING_FEE_VND: ${SEED_SHIPPING_FEE_VND:-30000}
       SEED_PHASE04_DATA: ${SEED_PHASE04_DATA:-false}
+      SEED_CATALOG_DATA: ${SEED_CATALOG_DATA:-true}
+      SEED_CATALOG_IMAGE_BASE: ${SEED_CATALOG_IMAGE_BASE:-http://localhost:${FRONTEND_PORT:-8081}/catalog-demo}
       SEED_DEMO_DATA: ${SEED_DEMO_DATA:-true}
       SEED_ADMIN_EMAIL: ${SEED_ADMIN_EMAIL:-admin@example.test}
       SEED_ADMIN_PASSWORD: ${SEED_ADMIN_PASSWORD:-}

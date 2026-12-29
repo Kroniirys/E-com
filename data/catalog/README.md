@@ -1,5 +1,7 @@
 # Bộ dữ liệu catalog demo
 
+Chạy `make demo` từ thư mục gốc để nạp bộ ảnh và sản phẩm cùng toàn bộ dữ liệu mẫu. Các bước dùng `importcatalog` bên dưới dành cho việc kiểm tra hoặc nhập riêng vào DB thử nghiệm.
+
 154 sản phẩm thật về nội thất và đồ gia dụng, 14 danh mục, 301 ảnh JPEG nguyên bản (~235,7 MB). Metadata/ảnh từ ABO; **giá VND và tồn kho là giả lập**. Đây là tập con offline, không phải kết nối giá/sản phẩm Amazon trực tiếp.
 
 - `raw/abo-selected.jsonl`: 154 bản ghi gốc được chọn.

@@ -1,4 +1,4 @@
-// Package catalogimport imports attributed demo data into a selected test database.
+// Package catalogimport imports attributed demo data for local seed and explicit test imports.
 package catalogimport
 
 import (
@@ -25,6 +25,9 @@ import (
 	"gorm.io/gorm"
 	"gorm.io/gorm/clause"
 )
+
+// LockID serializes catalog imports and demo seeding in PostgreSQL.
+const LockID int64 = 725019028
 
 type Image struct {
 	File      string `json:"file"`
@@ -200,7 +203,7 @@ func Run(ctx context.Context, db *gorm.DB, m Manifest, email, base string, apply
 			return err
 		}
 		if apply {
-			if err := tx.Exec("SELECT pg_advisory_xact_lock(725019028)").Error; err != nil {
+			if err := tx.Exec("SELECT pg_advisory_xact_lock(?)", LockID).Error; err != nil {
 				return err
 			}
 		}

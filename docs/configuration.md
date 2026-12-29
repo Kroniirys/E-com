@@ -50,6 +50,8 @@ Flags cấu hình dùng chung: `--env`, `--http-addr`, `--worker-http-addr`, `--
 | `worker.http_address`, `healthcheck.url` | `WORKER_HTTP_ADDR`, `HEALTHCHECK_URL` | string |
 | `seed.store_name`, `seed.shipping_fee_vnd` | `SEED_STORE_NAME`, `SEED_SHIPPING_FEE_VND` | string, integer |
 | `seed.demo_data`, `seed.phase04_data` | `SEED_DEMO_DATA`, `SEED_PHASE04_DATA` | bool |
+| `seed.catalog_data` | `SEED_CATALOG_DATA` | bool, thêm 154 sản phẩm khi bật demo |
+| `seed.catalog_image_base` | `SEED_CATALOG_IMAGE_BASE` | URL ảnh local, mặc định dùng cổng Viewer 5173 khi chạy Go hoặc FRONTEND_PORT khi dùng Compose |
 | `seed.admin_email`, `seed.admin_password` | `SEED_ADMIN_EMAIL`, `SEED_ADMIN_PASSWORD` | string |
 | `seed.customer_email`, `seed.customer_password` | `SEED_CUSTOMER_EMAIL`, `SEED_CUSTOMER_PASSWORD` | string |
 | `test.database_url` | `TEST_DATABASE_URL` | string |

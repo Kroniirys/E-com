@@ -2,6 +2,20 @@
 
 Workspace tách rõ hai phần: **WAS là backend Go**, **Viewer là frontend React**. Phase 01–06 đã triển khai và kiểm chứng Base local: tài khoản/catalog/tồn kho, mua hàng COD/mock, coupon/review/admin, cache/events/notification và monitoring. Phase06 bổ sung security fixes, benchmark và backup/restore. Hướng dẫn chạy/demo/test tại [handover](docs/handover.md); kết quả và giới hạn tại [testing](docs/testing-report.md), [benchmark](docs/benchmark-report.md).
 
+## Chạy Daisy với toàn bộ dữ liệu mẫu
+
+Từ thư mục gốc, chạy một lệnh với Docker Compose, Make và Python 3.
+
+```sh
+make demo
+```
+
+Lệnh tạo `.env` nếu chưa có, khởi động các dịch vụ, chạy migration và seed. Mở [Daisy](http://localhost:8081) theo cổng mặc định. Xem email và mật khẩu trong các biến `SEED_ADMIN_*` và `SEED_CUSTOMER_*` của `.env`.
+
+Trên DB trống có 160 sản phẩm (5 mẫu cơ bản, 154 sản phẩm có ảnh và 1 sản phẩm cho đơn mẫu), 16 danh mục và 301 ảnh. Có 158 sản phẩm ở trạng thái Active. Seed tạo cả mã BASE10, đơn đã giao và đánh giá. Chạy lại sẽ bỏ qua SKU đã có và giữ giá, tồn kho đã chỉnh sửa.
+
+Lần đầu tạo đơn mẫu cần giỏ khách demo trống và mã BASE10 cùng SKU BASE-REVIEW chưa được sử dụng. Nếu có xung đột, toàn bộ thay đổi của lần seed đó được hoàn tác. Để giữ giỏ đang dùng và chỉ nạp bộ 159 sản phẩm cùng tài khoản, chạy `SEED_PHASE04_DATA=false docker compose up -d --build` với cấu hình demo mặc định. Khi chạy Go trực tiếp, dùng `SEED_PHASE04_DATA=true make seed` sau migration với PostgreSQL local và Viewer ở cổng 5173.
+
 ## Cấu trúc
 
 ```text

@@ -2,10 +2,14 @@ GO ?= go
 -include .env
 export
 
-.PHONY: up down build run worker migrate-up seed test test-integration test-e2e test-db-up test-db-down contract viewer-dev viewer-check frontend-check was-check check format reset-test
+.PHONY: demo up down build run worker migrate-up seed test test-integration test-e2e test-db-up test-db-down contract viewer-dev viewer-check frontend-check was-check check format reset-test
 
 up:
 	docker compose up --build
+
+demo:
+	@test -f .env || python3 scripts/setup-local.py
+	SEED_DEMO_DATA=true SEED_CATALOG_DATA=true SEED_PHASE04_DATA=true docker compose up -d --build --wait
 
 down:
 	docker compose down

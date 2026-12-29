@@ -28,6 +28,7 @@ var bindings = []binding{
 	{"broker.url", "RABBITMQ_URL", "string"}, {"broker.prefix", "BROKER_PREFIX", "string"}, {"worker.http_address", "WORKER_HTTP_ADDR", "string"},
 	{"healthcheck.url", "HEALTHCHECK_URL", "string"},
 	{"seed.store_name", "SEED_STORE_NAME", "string"}, {"seed.shipping_fee_vnd", "SEED_SHIPPING_FEE_VND", "int"},
+	{"seed.catalog_data", "SEED_CATALOG_DATA", "bool"}, {"seed.catalog_image_base", "SEED_CATALOG_IMAGE_BASE", "string"},
 	{"seed.demo_data", "SEED_DEMO_DATA", "bool"}, {"seed.phase04_data", "SEED_PHASE04_DATA", "bool"},
 	{"seed.admin_email", "SEED_ADMIN_EMAIL", "string"}, {"seed.admin_password", "SEED_ADMIN_PASSWORD", "string"},
 	{"seed.customer_email", "SEED_CUSTOMER_EMAIL", "string"}, {"seed.customer_password", "SEED_CUSTOMER_PASSWORD", "string"},

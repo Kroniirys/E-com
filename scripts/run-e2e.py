@@ -40,7 +40,7 @@ scoped_url = urlunparse(parsed._replace(query=urlencode(query, doseq=True)))
 env = {**base_env, "HTTP_ADDR": "127.0.0.1:" + port, "DATABASE_URL": scoped_url,
        "APP_VERSION": version, "AUTH_JWT_SECRET": secrets.token_urlsafe(48), "REDIS_URL": redis_url,
        "RATE_LIMIT_PREFIX": "ecom:e2e:" + uuid.uuid4().hex + ":", "ALLOWED_ORIGINS": "http://127.0.0.1:5173,http://localhost:5173",
-       "SEED_STORE_NAME": "E-commerce Test", "SEED_SHIPPING_FEE_VND": "30000", "SEED_DEMO_DATA": "true",
+       "SEED_STORE_NAME": "E-commerce Test", "SEED_SHIPPING_FEE_VND": "30000", "SEED_DEMO_DATA": "true", "SEED_CATALOG_DATA": "false",
        "SEED_ADMIN_EMAIL": "admin@e2e.test", "SEED_ADMIN_PASSWORD": "E2E-admin-password-only-123",
        "SEED_CUSTOMER_EMAIL": "customer@e2e.test", "SEED_CUSTOMER_PASSWORD": "E2E-customer-password-only-123",
        "API_PROXY_TARGET": "http://127.0.0.1:" + port, "E2E_EVIDENCE_DIR": str(logdir)}

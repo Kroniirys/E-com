@@ -16,7 +16,7 @@ if target.exists() or root in target.parents:
     raise SystemExit('Use a new private env file outside the repository; existing files are never overwritten')
 v = dict(l.split('=', 1) for l in (root / '.env.example').read_text().splitlines() if '=' in l and not l.startswith('#'))
 o = a.port_offset
-v.update(APP_VERSION='phase06', POSTGRES_PASSWORD=secrets.token_hex(24), AUTH_JWT_SECRET=secrets.token_hex(32),
+v.update(APP_VERSION='phase06', SEED_CATALOG_DATA='false', POSTGRES_PASSWORD=secrets.token_hex(24), AUTH_JWT_SECRET=secrets.token_hex(32),
          RABBITMQ_PASSWORD=secrets.token_hex(24), SEED_ADMIN_PASSWORD=secrets.token_urlsafe(24), SEED_CUSTOMER_PASSWORD=secrets.token_urlsafe(24),
          POSTGRES_DB='ecom_phase06_test', BROKER_PREFIX='ecom_phase06_' + secrets.token_hex(8), RATE_LIMIT_PREFIX='ecom:p06:' + secrets.token_hex(8) + ':',
          VIEWER_PROXY_SUBNET=f'172.30.{66 + o}.0/24', FRONTEND_PROXY_IP=f'172.30.{66 + o}.10')
